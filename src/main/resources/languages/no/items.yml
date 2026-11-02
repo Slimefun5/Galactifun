@@ -1,74 +1,74 @@
 ADVANCED_PROCESSING_UNIT:
-  name: '&4Avansert prosessorenhet'
+  name: 'Avansert prosessorenhet'
   type:
   - '&7&oKomponent'
 AIR_FILTER:
-  name: '&fFilter'
+  name: 'Filter'
   type:
   - '&7&oKomponent'
 ALUMINUM_COMPOSITE:
   description:
   - '&7Du gjetter aldri hvor lang tid vi brukte'
   - '&7på å gi dette materialet et navn'
-  name: '&fAluminiumskompositt'
+  name: 'Aluminiumskompositt'
   type:
   - '&7&oKomponent'
 ALUMINUM_COMPOSITE_SHEET:
-  name: '&fAluminiumskomposittplate'
+  name: 'Aluminiumskomposittplate'
   type:
   - '&7&oKomponent'
 ASSEMBLY_TABLE:
   description:
   - '&7Brukes til å bygge mange ting'
-  name: '&fMonteringsbord'
+  name: 'Monteringsbord'
   stats:
   - '&8⇨ &e⚡ &72048 J/håndverk'
   type:
   - '&7&oMaskin'
 ATMOSPHERIC_GAS_AMMONIA:
-  name: '&fAmmoniakkgassbeholder'
+  name: 'Ammoniakkgassbeholder'
   type:
   - '&7&oRessurs'
 ATMOSPHERIC_GAS_ARGON:
-  name: '&fArgongassbeholder'
+  name: 'Argongassbeholder'
   type:
   - '&7&oRessurs'
 ATMOSPHERIC_GAS_CARBON_DIOXIDE:
-  name: '&fKarbondioksidgassbeholder'
+  name: 'Karbondioksidgassbeholder'
   type:
   - '&7&oRessurs'
 ATMOSPHERIC_GAS_HELIUM:
-  name: '&fHeliumgassbeholder'
+  name: 'Heliumgassbeholder'
   type:
   - '&7&oRessurs'
 ATMOSPHERIC_GAS_HYDROCARBONS:
-  name: '&fHydrokarbongassbeholder'
+  name: 'Hydrokarbongassbeholder'
   type:
   - '&7&oRessurs'
 ATMOSPHERIC_GAS_HYDROGEN:
-  name: '&fHydrogengassbeholder'
+  name: 'Hydrogengassbeholder'
   type:
   - '&7&oRessurs'
 ATMOSPHERIC_GAS_METHANE:
-  name: '&fMetangassbeholder'
+  name: 'Metangassbeholder'
   type:
   - '&7&oRessurs'
 ATMOSPHERIC_GAS_NITROGEN:
-  name: '&fNitrogengassbeholder'
+  name: 'Nitrogengassbeholder'
   type:
   - '&7&oRessurs'
 ATMOSPHERIC_GAS_OXYGEN:
-  name: '&fOksygengassbeholder'
+  name: 'Oksygengassbeholder'
   type:
   - '&7&oRessurs'
 ATMOSPHERIC_GAS_WATER:
-  name: '&fVanngassbeholder'
+  name: 'Vanngassbeholder'
   type:
   - '&7&oRessurs'
 ATMOSPHERIC_HARVESTER:
   description:
   - '&7Samler gasser fra atmosfæren'
-  name: '&fAtmosfærehøster'
+  name: 'Atmosfærehøster'
   stats:
   - '&8⇨ &e⚡ &764 J/s'
   - '&8⇨ &e⚡ &7128 J buffer'
@@ -78,24 +78,24 @@ AUTOMATIC_DOOR:
   description:
   - '&7Plasserer og fjerner automatisk blokkene inni'
   - '&7når du går mot eller bort fra den'
-  name: '&fAutomatisk dør'
+  name: 'Automatisk dør'
   type:
   - '&7&oMaskin'
 BLISTERING_VOLCANIC_INGOT:
-  name: '&6Glohet vulkansk barre'
+  name: 'Glohet vulkansk barre'
   type:
   - '&7&oRessurs'
 BROKEN_SOLAR_PANEL_RELIC:
   description:
   - '&7Lenapelleclos tlemmag gidlev te'
-  name: '&7Relikvie: Lenapelleclos Tgaledo'
+  name: 'Relikvie: Lenapelleclos Tgaledo'
   type:
   - '&7&oDiverse'
 CHEMICAL_REACTOR:
   description:
   - '&7Får kjemikalier til å reagere'
   - '&7og lager nye av dem'
-  name: '&fKjemisk reaktor'
+  name: 'Kjemisk reaktor'
   stats:
   - '&8⇨ &e⚡ &7256 J/s'
   - '&8⇨ &e⚡ &7512 J buffer'
@@ -104,7 +104,7 @@ CHEMICAL_REACTOR:
 CIRCUIT_PRESS:
   description:
   - '&7Lager kretser'
-  name: '&fKretspresse'
+  name: 'Kretspresse'
   stats:
   - '&8⇨ &e⚡ &7512 J buffer'
   - '&8⇨ &e⚡ &7256 J/s'
@@ -113,20 +113,20 @@ CIRCUIT_PRESS:
 COLD_RESISTANCE_UPGRADE:
   description:
   - '&8Legg til i romdrakten din for å øke kuldemotstanden'
-  name: '&7Kuldemotstandsoppgradering'
+  name: 'Kuldemotstandsoppgradering'
   type:
   - '&7&oKomponent'
 COMPUTER_RELIC:
   description:
   - '&7Reniksamatad egilnav nne ereksar eym'
   - '&7regningereb erojg nak reniksamatadetnavk'
-  name: '&fRelikvie: Niksamatadetnavk'
+  name: 'Relikvie: Niksamatadetnavk'
   type:
   - '&7&oDiverse'
 COOLING_UNIT_1:
   description:
   - '&7Kjøler passivt det omkringliggende området og reduserer varmeeksponering når den har kraft'
-  name: '&bKjøleenhet I'
+  name: 'Kjøleenhet I'
   stats:
   - '&7Effekt: Varme'
   - '&7Beskyttelse: 2'
@@ -138,7 +138,7 @@ COOLING_UNIT_1:
 COOLING_UNIT_2:
   description:
   - '&7Kjøler passivt det omkringliggende området og reduserer varmeeksponering når den har kraft'
-  name: '&bKjøleenhet II'
+  name: 'Kjøleenhet II'
   stats:
   - '&7Effekt: Varme'
   - '&7Beskyttelse: 4'
@@ -150,7 +150,7 @@ COOLING_UNIT_2:
 COOLING_UNIT_3:
   description:
   - '&7Kjøler passivt det omkringliggende området og reduserer varmeeksponering når den har kraft'
-  name: '&bKjøleenhet III'
+  name: 'Kjøleenhet III'
   stats:
   - '&7Effekt: Varme'
   - '&7Beskyttelse: 6'
@@ -163,78 +163,78 @@ DIAMOND_ANVIL:
   description:
   - '&7Komprimerer materiale så hardt'
   - '&7at det blir noe helt annet'
-  name: '&fDiamantambolt'
+  name: 'Diamantambolt'
   stats:
   - '&8⇨ &e⚡ &71024 J/s'
   - '&8⇨ &e⚡ &72048 J buffer'
   type:
   - '&7&oMaskin'
 DIAMOND_ANVIL_CELL:
-  name: '&bDiamantamboltcelle'
+  name: 'Diamantamboltcelle'
   type:
   - '&7&oKomponent'
 DIAMOND_CIRCUIT:
-  name: '&7Diamantkrets'
+  name: 'Diamantkrets'
   type:
   - '&7&oKomponent'
 DRY_ICE:
-  name: '&bTørris'
+  name: 'Tørris'
   type:
   - '&7&oRessurs'
 ELECTROLYZER:
   description:
   - '&7Bruker elektrisitet til å dele'
   - '&7kjemikalier opp i bestanddelene sine'
-  name: '&fElektrolysator'
+  name: 'Elektrolysator'
   stats:
   - '&8⇨ &e⚡ &7256 J/s'
   - '&8⇨ &e⚡ &7512 J buffer'
   type:
   - '&7&oMaskin'
 ENDER_BLOCK:
-  name: '&3Enderblokk'
+  name: 'Enderblokk'
   type:
   - '&7&oKomponent'
 ENGINE_RELIC:
   description:
   - '&7Revomerf tepiks evird aa lit'
   - '&7igrenemuukav rekurb nerotom enned'
-  name: '&fRelikvie: Rotommuukav'
+  name: 'Relikvie: Rotommuukav'
   type:
   - '&7&oDiverse'
 ENVIRONMENTAL_FORCEFIELD_GENERATOR:
   description:
   - '&7Produserer et kraftfelt som hindrer luft i'
   - '&7å slippe gjennom, men slipper gjennom entiteter'
-  name: '&fMiljøkraftfeltgenerator'
+  name: 'Miljøkraftfeltgenerator'
   type:
   - '&7&oMaskin'
 FALLEN_METEOR:
   description:
   - '&7Disse meteorene inneholder wolfram'
-  name: '&4Nedfalt meteor'
+  name: 'Nedfalt meteor'
   type:
   - '&7&oRessurs'
 FALLEN_SATELLITE_RELIC:
   description:
   - '&7Nelemmih arf den tlaf mos ttilletas ne'
-  name: '&7Relikvie: Ttilletas Tlafden'
+  name: 'Relikvie: Ttilletas Tlafden'
   type:
   - '&7&oDiverse'
 FAN_BLADE:
-  name: '&fVifteblad'
+  name: 'Vifteblad'
   type:
   - '&7&oKomponent'
 FUEL_TANK:
-  name: '&6Drivstofftank'
+  name: 'Drivstofftank'
   type:
   - '&7&oKomponent'
 FUEL_TANK_2:
-  name: '&6Drivstofftank Mk 2'
+  name: 'Drivstofftank Mk 2'
   type:
   - '&7&oKomponent'
 FUSION_PELLET:
-  name: '&fFusjonspellet'
+  name: 'Fusjonspellet'
   type:
   - '&7&oKomponent'
 FUSION_REACTOR:
@@ -242,34 +242,34 @@ FUSION_REACTOR:
   - '&7Bruker lasere til å smelte sammen Helium-3-pellets'
   - '&7og genererer en hval av energi'
   - '&7underveis i prosessen'
-  name: '&fFusjonsreaktor'
+  name: 'Fusjonsreaktor'
   stats:
   - '&8⇨ &e⚡ &765536 J/s'
   - '&8⇨ &e⚡ &765536 J buffer'
   type:
   - '&7&oGenerator'
 GLOWSTONE_CIRCUIT:
-  name: '&7Glowstonekrets'
+  name: 'Glowstonekrets'
   type:
   - '&7&oKomponent'
 GOLD_FOIL:
-  name: '&6Gullfolie'
+  name: 'Gullfolie'
   type:
   - '&7&oKomponent'
 HEAT_RESISTANCE_UPGRADE:
   description:
   - '&8Legg til i romdrakten din for å øke varmemotstanden'
-  name: '&7Varmemotstandsoppgradering'
+  name: 'Varmemotstandsoppgradering'
   type:
   - '&7&oKomponent'
 HEAVY_DUTY_SHEET:
-  name: '&fKraftig plate'
+  name: 'Kraftig plate'
   type:
   - '&7&oKomponent'
 ION_DISPERSER_1:
   description:
   - '&7Sprer passivt stråling i det omkringliggende området når den har kraft'
-  name: '&fIonespreder I'
+  name: 'Ionespreder I'
   stats:
   - '&7Effekt: Stråling'
   - '&7Beskyttelse: 2'
@@ -281,7 +281,7 @@ ION_DISPERSER_1:
 ION_DISPERSER_2:
   description:
   - '&7Sprer passivt stråling i det omkringliggende området når den har kraft'
-  name: '&fIonespreder II'
+  name: 'Ionespreder II'
   stats:
   - '&7Effekt: Stråling'
   - '&7Beskyttelse: 4'
@@ -291,7 +291,7 @@ ION_DISPERSER_2:
   type:
   - '&7&oMaskin'
 ION_ENGINE:
-  name: '&bIonemotor'
+  name: 'Ionemotor'
   type:
   - '&7&oKomponent'
 ION_ROCKET:
@@ -299,7 +299,7 @@ ION_ROCKET:
   - '&7Bruker en spesialisert motor som'
   - '&7støter ut ioner i stor fart, noe som gir'
   - '&7ekstrem drivstoffeffektivitet'
-  name: '&bIonerakett'
+  name: 'Ionerakett'
   stats:
   - '&7Drivstoffkapasitet: 500'
   - '&7Fraktkapasitet: 18'
@@ -312,29 +312,29 @@ LANDING_HATCH:
   - '&7høyeste blokken under den. Den'
   - '&7regnes som ugjennomtrengelig for luft'
   - '&7så den kan brukes til å forsegle rom'
-  name: '&fLandingsluke'
+  name: 'Landingsluke'
   type:
   - '&7&oDiverse'
 LAPIS_CIRCUIT:
-  name: '&7Lapiskrets'
+  name: 'Lapiskrets'
   type:
   - '&7&oKomponent'
 LASERITE:
-  name: '&cLaserite'
+  name: 'Laserite'
   type:
   - '&7&oRessurs'
 LASERITE_DUST:
   description:
   - '&7Jeg går tom for navn'
-  name: '&cLaserite-støv'
+  name: 'Laserite-støv'
   type:
   - '&7&oRessurs'
 LASERITE_ORE:
-  name: '&cLaserite-malm'
+  name: 'Laserite-malm'
   type:
   - '&7&oRessurs'
 LAUNCH_PAD_CORE:
-  name: '&fOppskytningsplattformkjerne'
+  name: 'Oppskytningsplattformkjerne'
   type:
   - '&7&oMultiblokk'
   usage:
@@ -343,36 +343,36 @@ LAUNCH_PAD_CORE:
 LAUNCH_PAD_FLOOR:
   description:
   - '&7Brukes til å bygge oppskytningsplattformen'
-  name: '&fOppskytningsplattformgulv'
+  name: 'Oppskytningsplattformgulv'
   type:
   - '&7&oMultiblokk'
 LIFE_SUPPORT_MODULE:
-  name: '&4Livsstøttemodul'
+  name: 'Livsstøttemodul'
   type:
   - '&7&oKomponent'
 LUNAR_GLASS:
   description:
   - '&7Av en eller annen grunn blir glass klarere'
   - '&7når man blander inn månestøv ...'
-  name: '&fMåneglass'
+  name: 'Måneglass'
   type:
   - '&7&oKomponent'
 MARS_DUST:
-  name: '&cMarsstøv'
+  name: 'Marsstøv'
   type:
   - '&7&oRessurs'
 MARS_ROCK:
-  name: '&cMarsstein'
+  name: 'Marsstein'
   type:
   - '&7&oRessurs'
 METHANE_ICE:
-  name: '&bMetanis'
+  name: 'Metanis'
   type:
   - '&7&oRessurs'
 MOON_CHEESE:
   description:
   - '&7Æsj'
-  name: '&6Måneost'
+  name: 'Måneost'
   stats:
   - '&7Gjenoppretter &b2 &7sult'
   - '&7Gjenoppretter &b2.0 &7metning'
@@ -381,25 +381,25 @@ MOON_CHEESE:
   usage:
   - '&7Plasser den for å spise'
 MOON_DUST:
-  name: '&7Månestøv'
+  name: 'Månestøv'
   type:
   - '&7&oRessurs'
 MOON_ROCK:
-  name: '&7Månestein'
+  name: 'Månestein'
   type:
   - '&7&oRessurs'
 MUNPOWDER:
   description:
   - '&7Månens krutt'
-  name: '&7Månekrutt'
+  name: 'Månekrutt'
   type:
   - '&7&oRessurs'
 NOSE_CONE:
-  name: '&fNesekjegle'
+  name: 'Nesekjegle'
   type:
   - '&7&oKomponent'
 NOZZLE:
-  name: '&fDyse'
+  name: 'Dyse'
   type:
   - '&7&oKomponent'
 OBSERVATORY:
@@ -407,26 +407,26 @@ OBSERVATORY:
   - '&7Lar deg oppdage grunnleggende informasjon om'
   - '&7en verden på avstand. Virker bare på verdener'
   - '&7nærmere enn 0.25 ly (2,365,200,000,000 km)'
-  name: '&fObservatorium'
+  name: 'Observatorium'
   type:
   - '&7&oDings'
 OXYGEN_FILLER:
   description:
   - '&7Fyller romdrakter med oksygen'
-  name: '&fOksygenfyller'
+  name: 'Oksygenfyller'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   - '&8⇨ &b⚡ &7Fart: &b1.0x'
   type:
   - '&7&oMaskin'
 OXYGEN_REGENERATOR:
-  name: '&bOksygenregenerator'
+  name: 'Oksygenregenerator'
   type:
   - '&7&oKomponent'
 OXYGEN_SEALER:
   description:
   - '&7Fyller et forseglet område med oksygen'
-  name: '&fOksygenforsegler'
+  name: 'Oksygenforsegler'
   stats:
   - '&7Rekkevidde: 1000 blokker'
   type:
@@ -435,71 +435,71 @@ PLANETARY_ANALYZER:
   description:
   - '&7Lar deg oppdage avansert informasjon'
   - '&7om planeten du er på'
-  name: '&fPlanetanalysator'
+  name: 'Planetanalysator'
   type:
   - '&7&oDings'
 RADIATION_RESISTANCE_UPGRADE:
   description:
   - '&8Legg til i romdrakten din for å øke strålingsmotstanden'
-  name: '&7Strålingsmotstandsoppgradering'
+  name: 'Strålingsmotstandsoppgradering'
   type:
   - '&7&oKomponent'
 REACTOR_RELIC:
   description:
   - '&7?Gnitnegni arf setneh nak'
   - '&7igrene ta ddort ah elluks mevh'
-  name: '&fRelikvie: Rotarenegmuukav Ksirtkele'
+  name: 'Relikvie: Rotarenegmuukav Ksirtkele'
   type:
   - '&7&oDiverse'
 REDSTONE_CIRCUIT:
-  name: '&7Redstonekrets'
+  name: 'Redstonekrets'
   type:
   - '&7&oKomponent'
 REINFORCED_CHANNEL:
-  name: '&fForsterket kanal'
+  name: 'Forsterket kanal'
   type:
   - '&7&oKomponent'
 ROCKET_ENGINE:
-  name: '&fRakettmotor'
+  name: 'Rakettmotor'
   type:
   - '&7&oKomponent'
 ROCKET_ENGINE_2:
-  name: '&fRakettmotor Mk 2'
+  name: 'Rakettmotor Mk 2'
   type:
   - '&7&oKomponent'
 ROCKET_ENGINE_3:
-  name: '&fRakettmotor Mk 3'
+  name: 'Rakettmotor Mk 3'
   type:
   - '&7&oKomponent'
 ROCKET_TIER_ONE:
-  name: '&4Kjemisk rakett nivå 1'
+  name: 'Kjemisk rakett nivå 1'
   stats:
   - '&7Drivstoffkapasitet: 10'
   - '&7Fraktkapasitet: 9'
   type:
   - '&7&oMultiblokk'
 ROCKET_TIER_THREE:
-  name: '&4Kjemisk rakett nivå 3'
+  name: 'Kjemisk rakett nivå 3'
   stats:
   - '&7Drivstoffkapasitet: 500'
   - '&7Fraktkapasitet: 36'
   type:
   - '&7&oMultiblokk'
 ROCKET_TIER_TWO:
-  name: '&4Kjemisk rakett nivå 2'
+  name: 'Kjemisk rakett nivå 2'
   stats:
   - '&7Drivstoffkapasitet: 100'
   - '&7Fraktkapasitet: 18'
   type:
   - '&7&oMultiblokk'
 SPACE_GRADE_PLATE:
-  name: '&fPlate av romkvalitet'
+  name: 'Plate av romkvalitet'
   type:
   - '&7&oKomponent'
 SPACE_HEATER_1:
   description:
   - '&7Varmer passivt det omkringliggende området og reduserer kuldeeksponering når den har kraft'
-  name: '&6Romvarmer I'
+  name: 'Romvarmer I'
   stats:
   - '&7Effekt: Kulde'
   - '&7Beskyttelse: 2'
@@ -511,7 +511,7 @@ SPACE_HEATER_1:
 SPACE_HEATER_2:
   description:
   - '&7Varmer passivt det omkringliggende området og reduserer kuldeeksponering når den har kraft'
-  name: '&6Romvarmer II'
+  name: 'Romvarmer II'
   stats:
   - '&7Effekt: Kulde'
   - '&7Beskyttelse: 4'
@@ -523,7 +523,7 @@ SPACE_HEATER_2:
 SPACE_HEATER_3:
   description:
   - '&7Varmer passivt det omkringliggende området og reduserer kuldeeksponering når den har kraft'
-  name: '&6Romvarmer III'
+  name: 'Romvarmer III'
   stats:
   - '&7Effekt: Kulde'
   - '&7Beskyttelse: 6'
@@ -535,19 +535,19 @@ SPACE_HEATER_3:
 SPACE_SUIT_BOOTS:
   description:
   - '&7Grunnleggende romdraktstøvler'
-  name: '&fRomdraktstøvler'
+  name: 'Romdraktstøvler'
   type:
   - '&7&oRustning'
 SPACE_SUIT_CHEST:
   description:
   - '&7En grunnleggende romdraktbrystplate'
-  name: '&fRomdraktbrystplate'
+  name: 'Romdraktbrystplate'
   type:
   - '&7&oRustning'
 SPACE_SUIT_HELMET:
   description:
   - '&7En grunnleggende romdrakthjelm'
-  name: '&fRomdrakthjelm'
+  name: 'Romdrakthjelm'
   type:
   - '&7&oRustning'
   usage:
@@ -555,60 +555,60 @@ SPACE_SUIT_HELMET:
 SPACE_SUIT_PANTS:
   description:
   - '&7Grunnleggende romdraktbukser'
-  name: '&fRomdraktbukser'
+  name: 'Romdraktbukser'
   type:
   - '&7&oRustning'
 SPACE_SUIT_UPGRADER:
   description:
   - '&7Legger oppgraderinger til romdrakten din'
-  name: '&fRomdraktoppgraderer'
+  name: 'Romdraktoppgraderer'
   stats:
   - '&8⇨ &e⚡ &7200 J/s'
   - '&8⇨ &b⚡ &7Fart: &b1.0x'
   type:
   - '&7&oMaskin'
 SPARK_PLUG:
-  name: '&fTennplugg'
+  name: 'Tennplugg'
   type:
   - '&7&oKomponent'
 SPARK_PLUG_2:
-  name: '&fTennplugg Mk 2'
+  name: 'Tennplugg Mk 2'
   type:
   - '&7&oKomponent'
 STARGATE_CONTROLLER:
   description:
   - '&7Brukes til å styre en stjerneport'
-  name: '&9Stjerneportkontroller'
+  name: 'Stjerneportkontroller'
   type:
   - '&7&oMultiblokk'
 STARGATE_RING:
   description:
   - '&7Brukes til å bygge en stjerneport'
-  name: '&9Stjerneportring'
+  name: 'Stjerneportring'
   type:
   - '&7&oMultiblokk'
 SULFUR_BLOCK:
-  name: '&6Svovelblokk'
+  name: 'Svovelblokk'
   type:
   - '&7&oRessurs'
 SUPER_FAN:
   description:
   - '&7Plasser denne ved siden av en blokk som trenger'
   - '&7et forseglet område for å utvide rekkevidden med 15%'
-  name: '&7Supervifte'
+  name: 'Supervifte'
   type:
   - '&7&oDiverse'
 TECHNOLOGICAL_SALVAGER:
   description:
   - '&7Berger alt som kan berges fra relikvier'
-  name: '&fTeknologisk berger'
+  name: 'Teknologisk berger'
   stats:
   - '&8⇨ &e⚡ &764 J/s'
   - '&8⇨ &e⚡ &764 J buffer'
   type:
   - '&7&oMaskin'
 TUNGSTEN_CARBIDE:
-  name: '&7Wolframkarbid'
+  name: 'Wolframkarbid'
   type:
   - '&7&oRessurs'
 TUNGSTEN_INGOT:
@@ -616,15 +616,15 @@ TUNGSTEN_INGOT:
   - '&7Et sterkt metall som fås enten ved'
   - '&7å gi marsboere forsterkede plater eller'
   - '&7ved å smelte nedfalte meteorer'
-  name: '&bWolframbarre'
+  name: 'Wolframbarre'
   type:
   - '&7&oRessurs'
 ULTRA_DUTY_SHEET:
-  name: '&fEkstra kraftig plate'
+  name: 'Ekstra kraftig plate'
   type:
   - '&7&oKomponent'
 VENTSTONE:
-  name: '&6Ventilstein'
+  name: 'Ventilstein'
   type:
   - '&7&oRessurs'
 VOLCANIC_INGOT:
@@ -632,6 +632,6 @@ VOLCANIC_INGOT:
   - '&7Smidd i dypet av det nærmeste'
   - '&7vi kjenner til helvete, er vulkanske barrer'
   - '&7en verdifull handelsvare'
-  name: '&4Vulkansk barre'
+  name: 'Vulkansk barre'
   type:
   - '&7&oRessurs'

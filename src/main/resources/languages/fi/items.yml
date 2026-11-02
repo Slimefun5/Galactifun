@@ -1,74 +1,74 @@
 ADVANCED_PROCESSING_UNIT:
-  name: '&4Kehittynyt prosessointiyksikkö'
+  name: 'Kehittynyt prosessointiyksikkö'
   type:
   - '&7&oKomponentti'
 AIR_FILTER:
-  name: '&fSuodatin'
+  name: 'Suodatin'
   type:
   - '&7&oKomponentti'
 ALUMINUM_COMPOSITE:
   description:
   - '&7Et ikinä arvaa, kuinka kauan meiltä kesti'
   - '&7nimetä tämä materiaali'
-  name: '&fAlumiinikomposiitti'
+  name: 'Alumiinikomposiitti'
   type:
   - '&7&oKomponentti'
 ALUMINUM_COMPOSITE_SHEET:
-  name: '&fAlumiinikomposiittipelti'
+  name: 'Alumiinikomposiittipelti'
   type:
   - '&7&oKomponentti'
 ASSEMBLY_TABLE:
   description:
   - '&7Käytetään monien asioiden rakentamiseen'
-  name: '&fKokoonpanopöytä'
+  name: 'Kokoonpanopöytä'
   stats:
   - '&8⇨ &e⚡ &72048 J/valmistus'
   type:
   - '&7&oKone'
 ATMOSPHERIC_GAS_AMMONIA:
-  name: '&fAmmoniakkikaasusäiliö'
+  name: 'Ammoniakkikaasusäiliö'
   type:
   - '&7&oResurssi'
 ATMOSPHERIC_GAS_ARGON:
-  name: '&fArgonkaasusäiliö'
+  name: 'Argonkaasusäiliö'
   type:
   - '&7&oResurssi'
 ATMOSPHERIC_GAS_CARBON_DIOXIDE:
-  name: '&fHiilidioksidikaasusäiliö'
+  name: 'Hiilidioksidikaasusäiliö'
   type:
   - '&7&oResurssi'
 ATMOSPHERIC_GAS_HELIUM:
-  name: '&fHeliumkaasusäiliö'
+  name: 'Heliumkaasusäiliö'
   type:
   - '&7&oResurssi'
 ATMOSPHERIC_GAS_HYDROCARBONS:
-  name: '&fHiilivetykaasusäiliö'
+  name: 'Hiilivetykaasusäiliö'
   type:
   - '&7&oResurssi'
 ATMOSPHERIC_GAS_HYDROGEN:
-  name: '&fVetykaasusäiliö'
+  name: 'Vetykaasusäiliö'
   type:
   - '&7&oResurssi'
 ATMOSPHERIC_GAS_METHANE:
-  name: '&fMetaanikaasusäiliö'
+  name: 'Metaanikaasusäiliö'
   type:
   - '&7&oResurssi'
 ATMOSPHERIC_GAS_NITROGEN:
-  name: '&fTyppikaasusäiliö'
+  name: 'Typpikaasusäiliö'
   type:
   - '&7&oResurssi'
 ATMOSPHERIC_GAS_OXYGEN:
-  name: '&fHappikaasusäiliö'
+  name: 'Happikaasusäiliö'
   type:
   - '&7&oResurssi'
 ATMOSPHERIC_GAS_WATER:
-  name: '&fVesikaasusäiliö'
+  name: 'Vesikaasusäiliö'
   type:
   - '&7&oResurssi'
 ATMOSPHERIC_HARVESTER:
   description:
   - '&7Kerää kaasuja ilmakehästä'
-  name: '&fIlmakehän kerääjä'
+  name: 'Ilmakehän kerääjä'
   stats:
   - '&8⇨ &e⚡ &764 J/s'
   - '&8⇨ &e⚡ &7128 J puskuri'
@@ -78,24 +78,24 @@ AUTOMATIC_DOOR:
   description:
   - '&7Asettaa ja poistaa automaattisesti sisällä olevat palikat'
   - '&7kun menet sen luo tai pois siltä'
-  name: '&fAutomaattinen ovi'
+  name: 'Automaattinen ovi'
   type:
   - '&7&oKone'
 BLISTERING_VOLCANIC_INGOT:
-  name: '&6Polttava vulkaaninen harkko'
+  name: 'Polttava vulkaaninen harkko'
   type:
   - '&7&oResurssi'
 BROKEN_SOLAR_PANEL_RELIC:
   description:
   - '&7Ileenapoknirua ahnav nivyh'
-  name: '&7Reliikki: Ileenapoknirua Neniänikkir'
+  name: 'Reliikki: Ileenapoknirua Neniänikkir'
   type:
   - '&7&oSekalainen'
 CHEMICAL_REACTOR:
   description:
   - '&7Saattaa kemikaalit reagoimaan'
   - '&7luoden uusia'
-  name: '&fKemiallinen reaktori'
+  name: 'Kemiallinen reaktori'
   stats:
   - '&8⇨ &e⚡ &7256 J/s'
   - '&8⇨ &e⚡ &7512 J puskuri'
@@ -104,7 +104,7 @@ CHEMICAL_REACTOR:
 CIRCUIT_PRESS:
   description:
   - '&7Luo piirejä'
-  name: '&fPiiripuristin'
+  name: 'Piiripuristin'
   stats:
   - '&8⇨ &e⚡ &7512 J puskuri'
   - '&8⇨ &e⚡ &7256 J/s'
@@ -113,20 +113,20 @@ CIRCUIT_PRESS:
 COLD_RESISTANCE_UPGRADE:
   description:
   - '&8Lisää avaruuspukuusi kasvattaaksesi kylmävastustuskykyä'
-  name: '&7Kylmävastustuskyvyn päivitys'
+  name: 'Kylmävastustuskyvyn päivitys'
   type:
   - '&7&oKomponentti'
 COMPUTER_RELIC:
   description:
   - '&7Teenokoteit tesillavat niuk nimmaepon nojlap'
   - '&7Aimleksal ädhet taviov teenokoteitittnavk'
-  name: '&fReliikki: Enokoteit Nenittnavk'
+  name: 'Reliikki: Enokoteit Nenittnavk'
   type:
   - '&7&oSekalainen'
 COOLING_UNIT_1:
   description:
   - '&7Jäähdyttää passiivisesti ympäröivää aluetta vähentäen lämmölle altistumista virran ollessa päällä'
-  name: '&bJäähdytysyksikkö I'
+  name: 'Jäähdytysyksikkö I'
   stats:
   - '&7Vaikutus: Lämpö'
   - '&7Suojaus: 2'
@@ -138,7 +138,7 @@ COOLING_UNIT_1:
 COOLING_UNIT_2:
   description:
   - '&7Jäähdyttää passiivisesti ympäröivää aluetta vähentäen lämmölle altistumista virran ollessa päällä'
-  name: '&bJäähdytysyksikkö II'
+  name: 'Jäähdytysyksikkö II'
   stats:
   - '&7Vaikutus: Lämpö'
   - '&7Suojaus: 4'
@@ -150,7 +150,7 @@ COOLING_UNIT_2:
 COOLING_UNIT_3:
   description:
   - '&7Jäähdyttää passiivisesti ympäröivää aluetta vähentäen lämmölle altistumista virran ollessa päällä'
-  name: '&bJäähdytysyksikkö III'
+  name: 'Jäähdytysyksikkö III'
   stats:
   - '&7Vaikutus: Lämpö'
   - '&7Suojaus: 6'
@@ -163,78 +163,78 @@ DIAMOND_ANVIL:
   description:
   - '&7Puristaa materiaalia niin lujaa'
   - '&7että siitä tulee jotain aivan muuta'
-  name: '&fTimanttialasin'
+  name: 'Timanttialasin'
   stats:
   - '&8⇨ &e⚡ &71024 J/s'
   - '&8⇨ &e⚡ &72048 J puskuri'
   type:
   - '&7&oKone'
 DIAMOND_ANVIL_CELL:
-  name: '&bTimanttialasinkenno'
+  name: 'Timanttialasinkenno'
   type:
   - '&7&oKomponentti'
 DIAMOND_CIRCUIT:
-  name: '&7Timanttipiiri'
+  name: 'Timanttipiiri'
   type:
   - '&7&oKomponentti'
 DRY_ICE:
-  name: '&bKuivajää'
+  name: 'Kuivajää'
   type:
   - '&7&oResurssi'
 ELECTROLYZER:
   description:
   - '&7Käyttää sähköä hajottamaan'
   - '&7kemikaalit osatekijöihinsä'
-  name: '&fElektrolyysilaite'
+  name: 'Elektrolyysilaite'
   stats:
   - '&8⇨ &e⚡ &7256 J/s'
   - '&8⇨ &e⚡ &7512 J puskuri'
   type:
   - '&7&oKone'
 ENDER_BLOCK:
-  name: '&3Enderpalikka'
+  name: 'Enderpalikka'
   type:
   - '&7&oKomponentti'
 ENGINE_RELIC:
   description:
   - '&7Niäpneete aavial neeskaattukiil'
   - '&7Aaigrene nöijhyt äättyäk irottoom ämät'
-  name: '&fReliikki: Irottoom Nöijhyt'
+  name: 'Reliikki: Irottoom Nöijhyt'
   type:
   - '&7&oSekalainen'
 ENVIRONMENTAL_FORCEFIELD_GENERATOR:
   description:
   - '&7Tuottaa voimakentän, joka estää ilman'
   - '&7läpäisyn, mutta päästää oliot lävitse'
-  name: '&fYmpäristön voimakenttägeneraattori'
+  name: 'Ympäristön voimakenttägeneraattori'
   type:
   - '&7&oKone'
 FALLEN_METEOR:
   description:
   - '&7Näissä meteoreissa on volframia'
-  name: '&4Pudonnut meteori'
+  name: 'Pudonnut meteori'
   type:
   - '&7&oResurssi'
 FALLEN_SATELLITE_RELIC:
   description:
   - '&7Atlaavait isotup akoj, ittiilletas'
-  name: '&7Reliikki: Ittiilletas Tunnodup'
+  name: 'Reliikki: Ittiilletas Tunnodup'
   type:
   - '&7&oSekalainen'
 FAN_BLADE:
-  name: '&fTuulettimen siipi'
+  name: 'Tuulettimen siipi'
   type:
   - '&7&oKomponentti'
 FUEL_TANK:
-  name: '&6Polttoainesäiliö'
+  name: 'Polttoainesäiliö'
   type:
   - '&7&oKomponentti'
 FUEL_TANK_2:
-  name: '&6Polttoainesäiliö Mk 2'
+  name: 'Polttoainesäiliö Mk 2'
   type:
   - '&7&oKomponentti'
 FUSION_PELLET:
-  name: '&fFuusiopelletti'
+  name: 'Fuusiopelletti'
   type:
   - '&7&oKomponentti'
 FUSION_REACTOR:
@@ -242,34 +242,34 @@ FUSION_REACTOR:
   - '&7Sulattaa lasereilla Helium-3-pellettejä'
   - '&7ja tuottaa valaan verran energiaa'
   - '&7prosessin aikana'
-  name: '&fFuusioreaktori'
+  name: 'Fuusioreaktori'
   stats:
   - '&8⇨ &e⚡ &765536 J/s'
   - '&8⇨ &e⚡ &765536 J puskuri'
   type:
   - '&7&oGeneraattori'
 GLOWSTONE_CIRCUIT:
-  name: '&7Hohtokivipiiri'
+  name: 'Hohtokivipiiri'
   type:
   - '&7&oKomponentti'
 GOLD_FOIL:
-  name: '&6Kultafolio'
+  name: 'Kultafolio'
   type:
   - '&7&oKomponentti'
 HEAT_RESISTANCE_UPGRADE:
   description:
   - '&8Lisää avaruuspukuusi kasvattaaksesi lämpövastustuskykyä'
-  name: '&7Lämpövastustuskyvyn päivitys'
+  name: 'Lämpövastustuskyvyn päivitys'
   type:
   - '&7&oKomponentti'
 HEAVY_DUTY_SHEET:
-  name: '&fRaskaan käytön pelti'
+  name: 'Raskaan käytön pelti'
   type:
   - '&7&oKomponentti'
 ION_DISPERSER_1:
   description:
   - '&7Hajottaa passiivisesti säteilyä ympäröivällä alueella virran ollessa päällä'
-  name: '&fIonihajottaja I'
+  name: 'Ionihajottaja I'
   stats:
   - '&7Vaikutus: Säteily'
   - '&7Suojaus: 2'
@@ -281,7 +281,7 @@ ION_DISPERSER_1:
 ION_DISPERSER_2:
   description:
   - '&7Hajottaa passiivisesti säteilyä ympäröivällä alueella virran ollessa päällä'
-  name: '&fIonihajottaja II'
+  name: 'Ionihajottaja II'
   stats:
   - '&7Vaikutus: Säteily'
   - '&7Suojaus: 4'
@@ -291,7 +291,7 @@ ION_DISPERSER_2:
   type:
   - '&7&oKone'
 ION_ENGINE:
-  name: '&bIonimoottori'
+  name: 'Ionimoottori'
   type:
   - '&7&oKomponentti'
 ION_ROCKET:
@@ -299,7 +299,7 @@ ION_ROCKET:
   - '&7Käyttää erikoismoottoria, joka'
   - '&7syöksee ioneja suurella nopeudella, mikä antaa'
   - '&7äärimmäisen polttoainetehokkuuden'
-  name: '&bIoniraketti'
+  name: 'Ioniraketti'
   stats:
   - '&7Polttoainekapasiteetti: 500'
   - '&7Rahtikapasiteetti: 18'
@@ -312,29 +312,29 @@ LANDING_HATCH:
   - '&7sen alla olevalle ylimmälle palikalle. Se'
   - '&7katsotaan ilmalle läpäisemättömäksi'
   - '&7joten sillä voi tiivistää tiloja'
-  name: '&fLaskeutumisluukku'
+  name: 'Laskeutumisluukku'
   type:
   - '&7&oSekalainen'
 LAPIS_CIRCUIT:
-  name: '&7Lapispiiri'
+  name: 'Lapispiiri'
   type:
   - '&7&oKomponentti'
 LASERITE:
-  name: '&cLaserite'
+  name: 'Laserite'
   type:
   - '&7&oResurssi'
 LASERITE_DUST:
   description:
   - '&7Nimet alkavat loppua'
-  name: '&cLaserite-pöly'
+  name: 'Laserite-pöly'
   type:
   - '&7&oResurssi'
 LASERITE_ORE:
-  name: '&cLaserite-malmi'
+  name: 'Laserite-malmi'
   type:
   - '&7&oResurssi'
 LAUNCH_PAD_CORE:
-  name: '&fLaukaisualustan ydin'
+  name: 'Laukaisualustan ydin'
   type:
   - '&7&oMultiblokki'
   usage:
@@ -343,36 +343,36 @@ LAUNCH_PAD_CORE:
 LAUNCH_PAD_FLOOR:
   description:
   - '&7Käytetään laukaisualustan rakentamiseen'
-  name: '&fLaukaisualustan lattia'
+  name: 'Laukaisualustan lattia'
   type:
   - '&7&oMultiblokki'
 LIFE_SUPPORT_MODULE:
-  name: '&4Elintukimoduuli'
+  name: 'Elintukimoduuli'
   type:
   - '&7&oKomponentti'
 LUNAR_GLASS:
   description:
   - '&7Jostain syystä kuupölyn lisääminen'
   - '&7lasiin tekee siitä kirkkaampaa...'
-  name: '&fKuulasi'
+  name: 'Kuulasi'
   type:
   - '&7&oKomponentti'
 MARS_DUST:
-  name: '&cMarsin pöly'
+  name: 'Marsin pöly'
   type:
   - '&7&oResurssi'
 MARS_ROCK:
-  name: '&cMarsin kivi'
+  name: 'Marsin kivi'
   type:
   - '&7&oResurssi'
 METHANE_ICE:
-  name: '&bMetaanijää'
+  name: 'Metaanijää'
   type:
   - '&7&oResurssi'
 MOON_CHEESE:
   description:
   - '&7Yäk'
-  name: '&6Kuujuusto'
+  name: 'Kuujuusto'
   stats:
   - '&7Palauttaa &b2 &7nälkää'
   - '&7Palauttaa &b2.0 &7kylläisyyttä'
@@ -381,25 +381,25 @@ MOON_CHEESE:
   usage:
   - '&7Aseta syötäväksi'
 MOON_DUST:
-  name: '&7Kuupöly'
+  name: 'Kuupöly'
   type:
   - '&7&oResurssi'
 MOON_ROCK:
-  name: '&7Kuukivi'
+  name: 'Kuukivi'
   type:
   - '&7&oResurssi'
 MUNPOWDER:
   description:
   - '&7Kuun ruuti'
-  name: '&7Kuuti'
+  name: 'Kuuti'
   type:
   - '&7&oResurssi'
 NOSE_CONE:
-  name: '&fKärkikapseli'
+  name: 'Kärkikapseli'
   type:
   - '&7&oKomponentti'
 NOZZLE:
-  name: '&fSuutin'
+  name: 'Suutin'
   type:
   - '&7&oKomponentti'
 OBSERVATORY:
@@ -407,26 +407,26 @@ OBSERVATORY:
   - '&7Mahdollistaa perustietojen selvittämisen'
   - '&7maailmasta etänä. Toimii vain maailmoihin'
   - '&7jotka ovat lähempänä kuin 0.25 ly (2,365,200,000,000 km)'
-  name: '&fTähtitorni'
+  name: 'Tähtitorni'
   type:
   - '&7&oGadgetti'
 OXYGEN_FILLER:
   description:
   - '&7Täyttää avaruuspuvut hapella'
-  name: '&fHappitäyttäjä'
+  name: 'Happitäyttäjä'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   - '&8⇨ &b⚡ &7Nopeus: &b1.0x'
   type:
   - '&7&oKone'
 OXYGEN_REGENERATOR:
-  name: '&bHapen uudistin'
+  name: 'Hapen uudistin'
   type:
   - '&7&oKomponentti'
 OXYGEN_SEALER:
   description:
   - '&7Täyttää tiivistetyn alueen hapella'
-  name: '&fHapen tiivistäjä'
+  name: 'Hapen tiivistäjä'
   stats:
   - '&7Kantama: 1000 palikkaa'
   type:
@@ -435,71 +435,71 @@ PLANETARY_ANALYZER:
   description:
   - '&7Mahdollistaa kehittyneiden tietojen'
   - '&7selvittämisen nykyisestä planeetasta'
-  name: '&fPlaneetta-analysaattori'
+  name: 'Planeetta-analysaattori'
   type:
   - '&7&oGadgetti'
 RADIATION_RESISTANCE_UPGRADE:
   description:
   - '&8Lisää avaruuspukuusi kasvattaaksesi säteilyvastustuskykyä'
-  name: '&7Säteilyvastustuskyvyn päivitys'
+  name: 'Säteilyvastustuskyvyn päivitys'
   type:
   - '&7&oKomponentti'
 REACTOR_RELIC:
   description:
   - '&7Ätsäjhyt ätärek iov aaigrene'
   - '&7Ätte tunoksu isilo akuk?'
-  name: '&fReliikki: Irottaarenegökhäs Nöijhyt'
+  name: 'Reliikki: Irottaarenegökhäs Nöijhyt'
   type:
   - '&7&oSekalainen'
 REDSTONE_CIRCUIT:
-  name: '&7Punakivipiiri'
+  name: 'Punakivipiiri'
   type:
   - '&7&oKomponentti'
 REINFORCED_CHANNEL:
-  name: '&fVahvistettu kanava'
+  name: 'Vahvistettu kanava'
   type:
   - '&7&oKomponentti'
 ROCKET_ENGINE:
-  name: '&fRakettimoottori'
+  name: 'Rakettimoottori'
   type:
   - '&7&oKomponentti'
 ROCKET_ENGINE_2:
-  name: '&fRakettimoottori Mk 2'
+  name: 'Rakettimoottori Mk 2'
   type:
   - '&7&oKomponentti'
 ROCKET_ENGINE_3:
-  name: '&fRakettimoottori Mk 3'
+  name: 'Rakettimoottori Mk 3'
   type:
   - '&7&oKomponentti'
 ROCKET_TIER_ONE:
-  name: '&4Kemiallinen raketti taso 1'
+  name: 'Kemiallinen raketti taso 1'
   stats:
   - '&7Polttoainekapasiteetti: 10'
   - '&7Rahtikapasiteetti: 9'
   type:
   - '&7&oMultiblokki'
 ROCKET_TIER_THREE:
-  name: '&4Kemiallinen raketti taso 3'
+  name: 'Kemiallinen raketti taso 3'
   stats:
   - '&7Polttoainekapasiteetti: 500'
   - '&7Rahtikapasiteetti: 36'
   type:
   - '&7&oMultiblokki'
 ROCKET_TIER_TWO:
-  name: '&4Kemiallinen raketti taso 2'
+  name: 'Kemiallinen raketti taso 2'
   stats:
   - '&7Polttoainekapasiteetti: 100'
   - '&7Rahtikapasiteetti: 18'
   type:
   - '&7&oMultiblokki'
 SPACE_GRADE_PLATE:
-  name: '&fAvaruusluokan levy'
+  name: 'Avaruusluokan levy'
   type:
   - '&7&oKomponentti'
 SPACE_HEATER_1:
   description:
   - '&7Lämmittää passiivisesti ympäröivää aluetta vähentäen kylmälle altistumista virran ollessa päällä'
-  name: '&6Avaruuslämmitin I'
+  name: 'Avaruuslämmitin I'
   stats:
   - '&7Vaikutus: Kylmä'
   - '&7Suojaus: 2'
@@ -511,7 +511,7 @@ SPACE_HEATER_1:
 SPACE_HEATER_2:
   description:
   - '&7Lämmittää passiivisesti ympäröivää aluetta vähentäen kylmälle altistumista virran ollessa päällä'
-  name: '&6Avaruuslämmitin II'
+  name: 'Avaruuslämmitin II'
   stats:
   - '&7Vaikutus: Kylmä'
   - '&7Suojaus: 4'
@@ -523,7 +523,7 @@ SPACE_HEATER_2:
 SPACE_HEATER_3:
   description:
   - '&7Lämmittää passiivisesti ympäröivää aluetta vähentäen kylmälle altistumista virran ollessa päällä'
-  name: '&6Avaruuslämmitin III'
+  name: 'Avaruuslämmitin III'
   stats:
   - '&7Vaikutus: Kylmä'
   - '&7Suojaus: 6'
@@ -535,19 +535,19 @@ SPACE_HEATER_3:
 SPACE_SUIT_BOOTS:
   description:
   - '&7Perustason avaruuspuvun saappaat'
-  name: '&fAvaruuspuvun saappaat'
+  name: 'Avaruuspuvun saappaat'
   type:
   - '&7&oPanssari'
 SPACE_SUIT_CHEST:
   description:
   - '&7Perustason avaruuspuvun rintapanssari'
-  name: '&fAvaruuspuvun rintapanssari'
+  name: 'Avaruuspuvun rintapanssari'
   type:
   - '&7&oPanssari'
 SPACE_SUIT_HELMET:
   description:
   - '&7Perustason avaruuspuvun kypärä'
-  name: '&fAvaruuspuvun kypärä'
+  name: 'Avaruuspuvun kypärä'
   type:
   - '&7&oPanssari'
   usage:
@@ -555,60 +555,60 @@ SPACE_SUIT_HELMET:
 SPACE_SUIT_PANTS:
   description:
   - '&7Perustason avaruuspuvun housut'
-  name: '&fAvaruuspuvun housut'
+  name: 'Avaruuspuvun housut'
   type:
   - '&7&oPanssari'
 SPACE_SUIT_UPGRADER:
   description:
   - '&7Lisää päivityksiä avaruuspukuusi'
-  name: '&fAvaruuspuvun päivittäjä'
+  name: 'Avaruuspuvun päivittäjä'
   stats:
   - '&8⇨ &e⚡ &7200 J/s'
   - '&8⇨ &b⚡ &7Nopeus: &b1.0x'
   type:
   - '&7&oKone'
 SPARK_PLUG:
-  name: '&fSytytystulppa'
+  name: 'Sytytystulppa'
   type:
   - '&7&oKomponentti'
 SPARK_PLUG_2:
-  name: '&fSytytystulppa Mk 2'
+  name: 'Sytytystulppa Mk 2'
   type:
   - '&7&oKomponentti'
 STARGATE_CONTROLLER:
   description:
   - '&7Käytetään tähtiportin ohjaamiseen'
-  name: '&9Tähtiportin ohjain'
+  name: 'Tähtiportin ohjain'
   type:
   - '&7&oMultiblokki'
 STARGATE_RING:
   description:
   - '&7Käytetään tähtiportin rakentamiseen'
-  name: '&9Tähtiportin rengas'
+  name: 'Tähtiportin rengas'
   type:
   - '&7&oMultiblokki'
 SULFUR_BLOCK:
-  name: '&6Rikkipalikka'
+  name: 'Rikkipalikka'
   type:
   - '&7&oResurssi'
 SUPER_FAN:
   description:
   - '&7Aseta tämä sellaisen palikan viereen'
   - '&7joka tarvitsee tiivistetyn alueen, kasvattaaksesi kantamaa 15%'
-  name: '&7Supertuuletin'
+  name: 'Supertuuletin'
   type:
   - '&7&oSekalainen'
 TECHNOLOGICAL_SALVAGER:
   description:
   - '&7Ottaa talteen kaiken hyödynnettävän reliikeistä'
-  name: '&fTeknologinen talteenottaja'
+  name: 'Teknologinen talteenottaja'
   stats:
   - '&8⇨ &e⚡ &764 J/s'
   - '&8⇨ &e⚡ &764 J puskuri'
   type:
   - '&7&oKone'
 TUNGSTEN_CARBIDE:
-  name: '&7Volframikarbidi'
+  name: 'Volframikarbidi'
   type:
   - '&7&oResurssi'
 TUNGSTEN_INGOT:
@@ -616,15 +616,15 @@ TUNGSTEN_INGOT:
   - '&7Vahva metalli, joka saadaan antamalla'
   - '&7marsilaisille vahvistettuja levyjä tai'
   - '&7sulattamalla pudonneita meteoreja'
-  name: '&bVolframiharkko'
+  name: 'Volframiharkko'
   type:
   - '&7&oResurssi'
 ULTRA_DUTY_SHEET:
-  name: '&fErittäin raskaan käytön pelti'
+  name: 'Erittäin raskaan käytön pelti'
   type:
   - '&7&oKomponentti'
 VENTSTONE:
-  name: '&6Purkauskivi'
+  name: 'Purkauskivi'
   type:
   - '&7&oResurssi'
 VOLCANIC_INGOT:
@@ -632,6 +632,6 @@ VOLCANIC_INGOT:
   - '&7Taottu syvyyksissä paikassa, joka on'
   - '&7lähin tuntemamme helvetti, vulkaaniset harkot'
   - '&7ovat arvokasta kauppatavaraa'
-  name: '&4Vulkaaninen harkko'
+  name: 'Vulkaaninen harkko'
   type:
   - '&7&oResurssi'

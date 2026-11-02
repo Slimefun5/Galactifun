@@ -1,74 +1,74 @@
 ADVANCED_PROCESSING_UNIT:
-  name: '&4Unit Pemroses Canggih'
+  name: 'Unit Pemroses Canggih'
   type:
   - '&7&oKomponen'
 AIR_FILTER:
-  name: '&fPenyaring'
+  name: 'Penyaring'
   type:
   - '&7&oKomponen'
 ALUMINUM_COMPOSITE:
   description:
   - '&7Anda takkan menyangka berapa lama kami butuh'
   - '&7untuk menamai bahan ini'
-  name: '&fKomposit Aluminium'
+  name: 'Komposit Aluminium'
   type:
   - '&7&oKomponen'
 ALUMINUM_COMPOSITE_SHEET:
-  name: '&fLembaran Komposit Aluminium'
+  name: 'Lembaran Komposit Aluminium'
   type:
   - '&7&oKomponen'
 ASSEMBLY_TABLE:
   description:
   - '&7Digunakan untuk membangun banyak hal'
-  name: '&fMeja Perakitan'
+  name: 'Meja Perakitan'
   stats:
   - '&8⇨ &e⚡ &72048 J/Pembuatan'
   type:
   - '&7&oMesin'
 ATMOSPHERIC_GAS_AMMONIA:
-  name: '&fTabung Gas Amonia'
+  name: 'Tabung Gas Amonia'
   type:
   - '&7&oSumber Daya'
 ATMOSPHERIC_GAS_ARGON:
-  name: '&fTabung Gas Argon'
+  name: 'Tabung Gas Argon'
   type:
   - '&7&oSumber Daya'
 ATMOSPHERIC_GAS_CARBON_DIOXIDE:
-  name: '&fTabung Gas Karbon Dioksida'
+  name: 'Tabung Gas Karbon Dioksida'
   type:
   - '&7&oSumber Daya'
 ATMOSPHERIC_GAS_HELIUM:
-  name: '&fTabung Gas Helium'
+  name: 'Tabung Gas Helium'
   type:
   - '&7&oSumber Daya'
 ATMOSPHERIC_GAS_HYDROCARBONS:
-  name: '&fTabung Gas Hidrokarbon'
+  name: 'Tabung Gas Hidrokarbon'
   type:
   - '&7&oSumber Daya'
 ATMOSPHERIC_GAS_HYDROGEN:
-  name: '&fTabung Gas Hidrogen'
+  name: 'Tabung Gas Hidrogen'
   type:
   - '&7&oSumber Daya'
 ATMOSPHERIC_GAS_METHANE:
-  name: '&fTabung Gas Metana'
+  name: 'Tabung Gas Metana'
   type:
   - '&7&oSumber Daya'
 ATMOSPHERIC_GAS_NITROGEN:
-  name: '&fTabung Gas Nitrogen'
+  name: 'Tabung Gas Nitrogen'
   type:
   - '&7&oSumber Daya'
 ATMOSPHERIC_GAS_OXYGEN:
-  name: '&fTabung Gas Oksigen'
+  name: 'Tabung Gas Oksigen'
   type:
   - '&7&oSumber Daya'
 ATMOSPHERIC_GAS_WATER:
-  name: '&fTabung Gas Air'
+  name: 'Tabung Gas Air'
   type:
   - '&7&oSumber Daya'
 ATMOSPHERIC_HARVESTER:
   description:
   - '&7Mengumpulkan gas dari atmosfer'
-  name: '&fPemanen Atmosfer'
+  name: 'Pemanen Atmosfer'
   stats:
   - '&8⇨ &e⚡ &764 J/s'
   - '&8⇨ &e⚡ &7128 J Buffer'
@@ -78,24 +78,24 @@ AUTOMATIC_DOOR:
   description:
   - '&7Otomatis memasang/melepas blok di dalamnya'
   - '&7saat Anda mendekat/menjauh darinya'
-  name: '&fPintu Otomatis'
+  name: 'Pintu Otomatis'
   type:
   - '&7&oMesin'
 BLISTERING_VOLCANIC_INGOT:
-  name: '&6Batangan Vulkanik Membara'
+  name: 'Batangan Vulkanik Membara'
   type:
   - '&7&oSumber Daya'
 BROKEN_SOLAR_PANEL_RELIC:
   description:
   - '&7Aut tagnas gnay ayrus lenap'
-  name: '&7Peninggalan: Kasur Ayrus Lenap'
+  name: 'Peninggalan: Kasur Ayrus Lenap'
   type:
   - '&7&oLainnya'
 CHEMICAL_REACTOR:
   description:
   - '&7Mereaksikan bahan kimia bersama'
   - '&7untuk membuat yang baru'
-  name: '&fReaktor Kimia'
+  name: 'Reaktor Kimia'
   stats:
   - '&8⇨ &e⚡ &7256 J/s'
   - '&8⇨ &e⚡ &7512 J Buffer'
@@ -104,7 +104,7 @@ CHEMICAL_REACTOR:
 CIRCUIT_PRESS:
   description:
   - '&7Membuat sirkuit'
-  name: '&fPres Sirkuit'
+  name: 'Pres Sirkuit'
   stats:
   - '&8⇨ &e⚡ &7512 J Buffer'
   - '&8⇨ &e⚡ &7256 J/s'
@@ -113,20 +113,20 @@ CIRCUIT_PRESS:
 COLD_RESISTANCE_UPGRADE:
   description:
   - '&8Tambahkan ke setelan antariksa Anda untuk menambah ketahanan dingin'
-  name: '&7Peningkatan Ketahanan Dingin'
+  name: 'Peningkatan Ketahanan Dingin'
   type:
   - '&7&oKomponen'
 COMPUTER_RELIC:
   description:
   - '&7Asaib retupmok adapirad tapec hibel huaj'
   - '&7nagnutihrep nakukalem tapad mutnauk retupmok'
-  name: '&fPeninggalan: Mutnauk Retupmok'
+  name: 'Peninggalan: Mutnauk Retupmok'
   type:
   - '&7&oLainnya'
 COOLING_UNIT_1:
   description:
   - '&7Secara pasif mendinginkan area sekitar, mengurangi paparan panas selama bertenaga'
-  name: '&bUnit Pendingin I'
+  name: 'Unit Pendingin I'
   stats:
   - '&7Efek: Panas'
   - '&7Perlindungan: 2'
@@ -138,7 +138,7 @@ COOLING_UNIT_1:
 COOLING_UNIT_2:
   description:
   - '&7Secara pasif mendinginkan area sekitar, mengurangi paparan panas selama bertenaga'
-  name: '&bUnit Pendingin II'
+  name: 'Unit Pendingin II'
   stats:
   - '&7Efek: Panas'
   - '&7Perlindungan: 4'
@@ -150,7 +150,7 @@ COOLING_UNIT_2:
 COOLING_UNIT_3:
   description:
   - '&7Secara pasif mendinginkan area sekitar, mengurangi paparan panas selama bertenaga'
-  name: '&bUnit Pendingin III'
+  name: 'Unit Pendingin III'
   stats:
   - '&7Efek: Panas'
   - '&7Perlindungan: 6'
@@ -163,78 +163,78 @@ DIAMOND_ANVIL:
   description:
   - '&7Menekan bahan begitu keras'
   - '&7hingga berubah menjadi sesuatu yang sama sekali lain'
-  name: '&fLandasan Tempa Berlian'
+  name: 'Landasan Tempa Berlian'
   stats:
   - '&8⇨ &e⚡ &71024 J/s'
   - '&8⇨ &e⚡ &72048 J Buffer'
   type:
   - '&7&oMesin'
 DIAMOND_ANVIL_CELL:
-  name: '&bSel Landasan Tempa Berlian'
+  name: 'Sel Landasan Tempa Berlian'
   type:
   - '&7&oKomponen'
 DIAMOND_CIRCUIT:
-  name: '&7Sirkuit Berlian'
+  name: 'Sirkuit Berlian'
   type:
   - '&7&oKomponen'
 DRY_ICE:
-  name: '&bEs Kering'
+  name: 'Es Kering'
   type:
   - '&7&oSumber Daya'
 ELECTROLYZER:
   description:
   - '&7Memakai listrik untuk memecah'
   - '&7bahan kimia menjadi unsur penyusunnya'
-  name: '&fElektroliser'
+  name: 'Elektroliser'
   stats:
   - '&8⇨ &e⚡ &7256 J/s'
   - '&8⇨ &e⚡ &7512 J Buffer'
   type:
   - '&7&oMesin'
 ENDER_BLOCK:
-  name: '&3Blok Ender'
+  name: 'Blok Ender'
   type:
   - '&7&oKomponen'
 ENGINE_RELIC:
   description:
   - '&7Naped ek ujam lapak gnorodnem'
   - '&7kutnu mukav igrene iakamem ini nisem'
-  name: '&fPeninggalan: Mukav Nisem'
+  name: 'Peninggalan: Mukav Nisem'
   type:
   - '&7&oLainnya'
 ENVIRONMENTAL_FORCEFIELD_GENERATOR:
   description:
   - '&7Menghasilkan medan gaya yang menahan udara'
   - '&7agar tak menembus, tetapi meloloskan entitas'
-  name: '&fGenerator Medan Gaya Lingkungan'
+  name: 'Generator Medan Gaya Lingkungan'
   type:
   - '&7&oMesin'
 FALLEN_METEOR:
   description:
   - '&7Meteor ini mengandung Tungsten'
-  name: '&4Meteor Jatuh'
+  name: 'Meteor Jatuh'
   type:
   - '&7&oSumber Daya'
 FALLEN_SATELLITE_RELIC:
   description:
   - '&7Tignal irad hutaj gnay tiletas'
-  name: '&7Peninggalan: Hutaj Tiletas'
+  name: 'Peninggalan: Hutaj Tiletas'
   type:
   - '&7&oLainnya'
 FAN_BLADE:
-  name: '&fBilah Kipas'
+  name: 'Bilah Kipas'
   type:
   - '&7&oKomponen'
 FUEL_TANK:
-  name: '&6Tangki Bahan Bakar'
+  name: 'Tangki Bahan Bakar'
   type:
   - '&7&oKomponen'
 FUEL_TANK_2:
-  name: '&6Tangki Bahan Bakar Mk 2'
+  name: 'Tangki Bahan Bakar Mk 2'
   type:
   - '&7&oKomponen'
 FUSION_PELLET:
-  name: '&fPelet Fusi'
+  name: 'Pelet Fusi'
   type:
   - '&7&oKomponen'
 FUSION_REACTOR:
@@ -242,34 +242,34 @@ FUSION_REACTOR:
   - '&7Memakai laser untuk melebur pelet Helium-3'
   - '&7dan menghasilkan energi sebanyak ikan paus'
   - '&7dalam prosesnya'
-  name: '&fReaktor Fusi'
+  name: 'Reaktor Fusi'
   stats:
   - '&8⇨ &e⚡ &765536 J/s'
   - '&8⇨ &e⚡ &765536 J Buffer'
   type:
   - '&7&oGenerator'
 GLOWSTONE_CIRCUIT:
-  name: '&7Sirkuit Glowstone'
+  name: 'Sirkuit Glowstone'
   type:
   - '&7&oKomponen'
 GOLD_FOIL:
-  name: '&6Kertas Emas'
+  name: 'Kertas Emas'
   type:
   - '&7&oKomponen'
 HEAT_RESISTANCE_UPGRADE:
   description:
   - '&8Tambahkan ke setelan antariksa Anda untuk menambah ketahanan panas'
-  name: '&7Peningkatan Ketahanan Panas'
+  name: 'Peningkatan Ketahanan Panas'
   type:
   - '&7&oKomponen'
 HEAVY_DUTY_SHEET:
-  name: '&fLembaran Tugas Berat'
+  name: 'Lembaran Tugas Berat'
   type:
   - '&7&oKomponen'
 ION_DISPERSER_1:
   description:
   - '&7Secara pasif menyebarkan radiasi di area sekitar selama bertenaga'
-  name: '&fPenyebar Ion I'
+  name: 'Penyebar Ion I'
   stats:
   - '&7Efek: Radiasi'
   - '&7Perlindungan: 2'
@@ -281,7 +281,7 @@ ION_DISPERSER_1:
 ION_DISPERSER_2:
   description:
   - '&7Secara pasif menyebarkan radiasi di area sekitar selama bertenaga'
-  name: '&fPenyebar Ion II'
+  name: 'Penyebar Ion II'
   stats:
   - '&7Efek: Radiasi'
   - '&7Perlindungan: 4'
@@ -291,7 +291,7 @@ ION_DISPERSER_2:
   type:
   - '&7&oMesin'
 ION_ENGINE:
-  name: '&bMesin Penggerak Ion'
+  name: 'Mesin Penggerak Ion'
   type:
   - '&7&oKomponen'
 ION_ROCKET:
@@ -299,7 +299,7 @@ ION_ROCKET:
   - '&7Memakai mesin penggerak khusus yang'
   - '&7menyemburkan ion pada kecepatan tinggi, memberikan'
   - '&7efisiensi bahan bakar yang ekstrem'
-  name: '&bRoket Ion'
+  name: 'Roket Ion'
   stats:
   - '&7Kapasitas Bahan Bakar: 500'
   - '&7Kapasitas Kargo: 18'
@@ -312,29 +312,29 @@ LANDING_HATCH:
   - '&7blok tertinggi di bawahnya. Blok ini'
   - '&7dianggap tak tertembus udara'
   - '&7sehingga bisa dipakai menyegel ruang'
-  name: '&fPalka Pendaratan'
+  name: 'Palka Pendaratan'
   type:
   - '&7&oLainnya'
 LAPIS_CIRCUIT:
-  name: '&7Sirkuit Lapis'
+  name: 'Sirkuit Lapis'
   type:
   - '&7&oKomponen'
 LASERITE:
-  name: '&cLaserite'
+  name: 'Laserite'
   type:
   - '&7&oSumber Daya'
 LASERITE_DUST:
   description:
   - '&7Aku sudah kehabisan nama'
-  name: '&cSerbuk Laserite'
+  name: 'Serbuk Laserite'
   type:
   - '&7&oSumber Daya'
 LASERITE_ORE:
-  name: '&cBijih Laserite'
+  name: 'Bijih Laserite'
   type:
   - '&7&oSumber Daya'
 LAUNCH_PAD_CORE:
-  name: '&fInti Landasan Peluncuran'
+  name: 'Inti Landasan Peluncuran'
   type:
   - '&7&oMultiblock'
   usage:
@@ -343,36 +343,36 @@ LAUNCH_PAD_CORE:
 LAUNCH_PAD_FLOOR:
   description:
   - '&7Digunakan untuk membangun Landasan Peluncuran'
-  name: '&fLantai Landasan Peluncuran'
+  name: 'Lantai Landasan Peluncuran'
   type:
   - '&7&oMultiblock'
 LIFE_SUPPORT_MODULE:
-  name: '&4Modul Penunjang Kehidupan'
+  name: 'Modul Penunjang Kehidupan'
   type:
   - '&7&oKomponen'
 LUNAR_GLASS:
   description:
   - '&7Entah kenapa menambahkan serbuk bulan ke'
   - '&7kaca membuatnya lebih bening...'
-  name: '&fKaca Bulan'
+  name: 'Kaca Bulan'
   type:
   - '&7&oKomponen'
 MARS_DUST:
-  name: '&cSerbuk Mars'
+  name: 'Serbuk Mars'
   type:
   - '&7&oSumber Daya'
 MARS_ROCK:
-  name: '&cBatu Mars'
+  name: 'Batu Mars'
   type:
   - '&7&oSumber Daya'
 METHANE_ICE:
-  name: '&bEs Metana'
+  name: 'Es Metana'
   type:
   - '&7&oSumber Daya'
 MOON_CHEESE:
   description:
   - '&7Iyuh'
-  name: '&6Keju Bulan'
+  name: 'Keju Bulan'
   stats:
   - '&7Memulihkan &b2 &7Kelaparan'
   - '&7Memulihkan &b2.0 &7Kekenyangan'
@@ -381,25 +381,25 @@ MOON_CHEESE:
   usage:
   - '&7Letakkan untuk dimakan'
 MOON_DUST:
-  name: '&7Serbuk Bulan'
+  name: 'Serbuk Bulan'
   type:
   - '&7&oSumber Daya'
 MOON_ROCK:
-  name: '&7Batu Bulan'
+  name: 'Batu Bulan'
   type:
   - '&7&oSumber Daya'
 MUNPOWDER:
   description:
   - '&7Mesiu dari bulan'
-  name: '&7Mesiun'
+  name: 'Mesiun'
   type:
   - '&7&oSumber Daya'
 NOSE_CONE:
-  name: '&fKerucut Hidung'
+  name: 'Kerucut Hidung'
   type:
   - '&7&oKomponen'
 NOZZLE:
-  name: '&fNosel'
+  name: 'Nosel'
   type:
   - '&7&oKomponen'
 OBSERVATORY:
@@ -407,26 +407,26 @@ OBSERVATORY:
   - '&7Memungkinkan Anda menemukan info dasar tentang'
   - '&7sebuah dunia dari jauh. Hanya bekerja pada dunia'
   - '&7yang lebih dekat dari 0.25 ly (2,365,200,000,000 km)'
-  name: '&fObservatorium'
+  name: 'Observatorium'
   type:
   - '&7&oGadget'
 OXYGEN_FILLER:
   description:
   - '&7Mengisi setelan antariksa dengan oksigen'
-  name: '&fPengisi Oksigen'
+  name: 'Pengisi Oksigen'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   - '&8⇨ &b⚡ &7Kecepatan: &b1.0x'
   type:
   - '&7&oMesin'
 OXYGEN_REGENERATOR:
-  name: '&bPemulih Oksigen'
+  name: 'Pemulih Oksigen'
   type:
   - '&7&oKomponen'
 OXYGEN_SEALER:
   description:
   - '&7Mengisi area tersegel dengan oksigen'
-  name: '&fPenyegel Oksigen'
+  name: 'Penyegel Oksigen'
   stats:
   - '&7Jangkauan: 1000 blok'
   type:
@@ -435,71 +435,71 @@ PLANETARY_ANALYZER:
   description:
   - '&7Memungkinkan Anda menemukan info canggih'
   - '&7tentang planet saat ini'
-  name: '&fPenganalisis Planet'
+  name: 'Penganalisis Planet'
   type:
   - '&7&oGadget'
 RADIATION_RESISTANCE_UPGRADE:
   description:
   - '&8Tambahkan ke setelan antariksa Anda untuk menambah ketahanan radiasi'
-  name: '&7Peningkatan Ketahanan Radiasi'
+  name: 'Peningkatan Ketahanan Radiasi'
   type:
   - '&7&oKomponen'
 REACTOR_RELIC:
   description:
   - '&7?Naadaitek irad'
   - '&7naklupmukid asib igrene akgnas apais'
-  name: '&fPeninggalan: Mukav Kirtsil Rotareneg'
+  name: 'Peninggalan: Mukav Kirtsil Rotareneg'
   type:
   - '&7&oLainnya'
 REDSTONE_CIRCUIT:
-  name: '&7Sirkuit Redstone'
+  name: 'Sirkuit Redstone'
   type:
   - '&7&oKomponen'
 REINFORCED_CHANNEL:
-  name: '&fSaluran Diperkuat'
+  name: 'Saluran Diperkuat'
   type:
   - '&7&oKomponen'
 ROCKET_ENGINE:
-  name: '&fMesin Penggerak Roket'
+  name: 'Mesin Penggerak Roket'
   type:
   - '&7&oKomponen'
 ROCKET_ENGINE_2:
-  name: '&fMesin Penggerak Roket Mk 2'
+  name: 'Mesin Penggerak Roket Mk 2'
   type:
   - '&7&oKomponen'
 ROCKET_ENGINE_3:
-  name: '&fMesin Penggerak Roket Mk 3'
+  name: 'Mesin Penggerak Roket Mk 3'
   type:
   - '&7&oKomponen'
 ROCKET_TIER_ONE:
-  name: '&4Roket Kimia Tingkat 1'
+  name: 'Roket Kimia Tingkat 1'
   stats:
   - '&7Kapasitas Bahan Bakar: 10'
   - '&7Kapasitas Kargo: 9'
   type:
   - '&7&oMultiblock'
 ROCKET_TIER_THREE:
-  name: '&4Roket Kimia Tingkat 3'
+  name: 'Roket Kimia Tingkat 3'
   stats:
   - '&7Kapasitas Bahan Bakar: 500'
   - '&7Kapasitas Kargo: 36'
   type:
   - '&7&oMultiblock'
 ROCKET_TIER_TWO:
-  name: '&4Roket Kimia Tingkat 2'
+  name: 'Roket Kimia Tingkat 2'
   stats:
   - '&7Kapasitas Bahan Bakar: 100'
   - '&7Kapasitas Kargo: 18'
   type:
   - '&7&oMultiblock'
 SPACE_GRADE_PLATE:
-  name: '&fPelat Kelas Antariksa'
+  name: 'Pelat Kelas Antariksa'
   type:
   - '&7&oKomponen'
 SPACE_HEATER_1:
   description:
   - '&7Secara pasif menghangatkan area sekitar, mengurangi paparan dingin selama bertenaga'
-  name: '&6Pemanas Antariksa I'
+  name: 'Pemanas Antariksa I'
   stats:
   - '&7Efek: Dingin'
   - '&7Perlindungan: 2'
@@ -511,7 +511,7 @@ SPACE_HEATER_1:
 SPACE_HEATER_2:
   description:
   - '&7Secara pasif menghangatkan area sekitar, mengurangi paparan dingin selama bertenaga'
-  name: '&6Pemanas Antariksa II'
+  name: 'Pemanas Antariksa II'
   stats:
   - '&7Efek: Dingin'
   - '&7Perlindungan: 4'
@@ -523,7 +523,7 @@ SPACE_HEATER_2:
 SPACE_HEATER_3:
   description:
   - '&7Secara pasif menghangatkan area sekitar, mengurangi paparan dingin selama bertenaga'
-  name: '&6Pemanas Antariksa III'
+  name: 'Pemanas Antariksa III'
   stats:
   - '&7Efek: Dingin'
   - '&7Perlindungan: 6'
@@ -535,19 +535,19 @@ SPACE_HEATER_3:
 SPACE_SUIT_BOOTS:
   description:
   - '&7Sepasang sepatu bot setelan antariksa dasar'
-  name: '&fSepatu Bot Setelan Antariksa'
+  name: 'Sepatu Bot Setelan Antariksa'
   type:
   - '&7&oBaju Zirah'
 SPACE_SUIT_CHEST:
   description:
   - '&7Zirah dada setelan antariksa dasar'
-  name: '&fZirah Dada Setelan Antariksa'
+  name: 'Zirah Dada Setelan Antariksa'
   type:
   - '&7&oBaju Zirah'
 SPACE_SUIT_HELMET:
   description:
   - '&7Helm setelan antariksa dasar'
-  name: '&fHelm Setelan Antariksa'
+  name: 'Helm Setelan Antariksa'
   type:
   - '&7&oBaju Zirah'
   usage:
@@ -555,60 +555,60 @@ SPACE_SUIT_HELMET:
 SPACE_SUIT_PANTS:
   description:
   - '&7Sepasang celana setelan antariksa dasar'
-  name: '&fCelana Setelan Antariksa'
+  name: 'Celana Setelan Antariksa'
   type:
   - '&7&oBaju Zirah'
 SPACE_SUIT_UPGRADER:
   description:
   - '&7Menambahkan peningkatan pada setelan antariksa Anda'
-  name: '&fPeningkat Setelan Antariksa'
+  name: 'Peningkat Setelan Antariksa'
   stats:
   - '&8⇨ &e⚡ &7200 J/s'
   - '&8⇨ &b⚡ &7Kecepatan: &b1.0x'
   type:
   - '&7&oMesin'
 SPARK_PLUG:
-  name: '&fBusi'
+  name: 'Busi'
   type:
   - '&7&oKomponen'
 SPARK_PLUG_2:
-  name: '&fBusi Mk 2'
+  name: 'Busi Mk 2'
   type:
   - '&7&oKomponen'
 STARGATE_CONTROLLER:
   description:
   - '&7Digunakan untuk mengendalikan stargate'
-  name: '&9Pengendali Stargate'
+  name: 'Pengendali Stargate'
   type:
   - '&7&oMultiblock'
 STARGATE_RING:
   description:
   - '&7Digunakan untuk membangun stargate'
-  name: '&9Cincin Stargate'
+  name: 'Cincin Stargate'
   type:
   - '&7&oMultiblock'
 SULFUR_BLOCK:
-  name: '&6Blok Belerang'
+  name: 'Blok Belerang'
   type:
   - '&7&oSumber Daya'
 SUPER_FAN:
   description:
   - '&7Letakkan ini di samping blok yang membutuhkan'
   - '&7area tersegel untuk memperluas jangkauan sebesar 15%'
-  name: '&7Kipas Super'
+  name: 'Kipas Super'
   type:
   - '&7&oLainnya'
 TECHNOLOGICAL_SALVAGER:
   description:
   - '&7Memulung apa pun yang masih berguna dari peninggalan'
-  name: '&fPemulung Teknologi'
+  name: 'Pemulung Teknologi'
   stats:
   - '&8⇨ &e⚡ &764 J/s'
   - '&8⇨ &e⚡ &764 J Buffer'
   type:
   - '&7&oMesin'
 TUNGSTEN_CARBIDE:
-  name: '&7Karbida Tungsten'
+  name: 'Karbida Tungsten'
   type:
   - '&7&oSumber Daya'
 TUNGSTEN_INGOT:
@@ -616,15 +616,15 @@ TUNGSTEN_INGOT:
   - '&7Logam kuat yang diperoleh dengan'
   - '&7memberi orang Mars pelat diperkuat atau'
   - '&7dengan melebur meteor yang jatuh'
-  name: '&bBatangan Tungsten'
+  name: 'Batangan Tungsten'
   type:
   - '&7&oSumber Daya'
 ULTRA_DUTY_SHEET:
-  name: '&fLembaran Tugas Ultra'
+  name: 'Lembaran Tugas Ultra'
   type:
   - '&7&oKomponen'
 VENTSTONE:
-  name: '&6Batu Ventilasi'
+  name: 'Batu Ventilasi'
   type:
   - '&7&oSumber Daya'
 VOLCANIC_INGOT:
@@ -632,6 +632,6 @@ VOLCANIC_INGOT:
   - '&7Ditempa di kedalaman tempat yang paling'
   - '&7mirip Neraka yang kita kenal, Batangan Vulkanik'
   - '&7adalah komoditas berharga'
-  name: '&4Batangan Vulkanik'
+  name: 'Batangan Vulkanik'
   type:
   - '&7&oSumber Daya'

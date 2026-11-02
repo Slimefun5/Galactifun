@@ -1,74 +1,74 @@
 ADVANCED_PROCESSING_UNIT:
-  name: '&4進階處理單元'
+  name: '進階處理單元'
   type:
   - '&7&o元件'
 AIR_FILTER:
-  name: '&f過濾器'
+  name: '過濾器'
   type:
   - '&7&o元件'
 ALUMINUM_COMPOSITE:
   description:
   - '&7你絕對猜不到我們花了多久'
   - '&7才替這種材料取好名字'
-  name: '&f鋁複合材料'
+  name: '鋁複合材料'
   type:
   - '&7&o元件'
 ALUMINUM_COMPOSITE_SHEET:
-  name: '&f鋁複合板'
+  name: '鋁複合板'
   type:
   - '&7&o元件'
 ASSEMBLY_TABLE:
   description:
   - '&7用於組裝許多東西'
-  name: '&f組裝台'
+  name: '組裝台'
   stats:
   - '&8⇨ &e⚡ &72048 J/合成'
   type:
   - '&7&o機器'
 ATMOSPHERIC_GAS_AMMONIA:
-  name: '&f氨氣罐'
+  name: '氨氣罐'
   type:
   - '&7&o資源'
 ATMOSPHERIC_GAS_ARGON:
-  name: '&f氬氣罐'
+  name: '氬氣罐'
   type:
   - '&7&o資源'
 ATMOSPHERIC_GAS_CARBON_DIOXIDE:
-  name: '&f二氧化碳氣罐'
+  name: '二氧化碳氣罐'
   type:
   - '&7&o資源'
 ATMOSPHERIC_GAS_HELIUM:
-  name: '&f氦氣罐'
+  name: '氦氣罐'
   type:
   - '&7&o資源'
 ATMOSPHERIC_GAS_HYDROCARBONS:
-  name: '&f碳氫化合物氣罐'
+  name: '碳氫化合物氣罐'
   type:
   - '&7&o資源'
 ATMOSPHERIC_GAS_HYDROGEN:
-  name: '&f氫氣罐'
+  name: '氫氣罐'
   type:
   - '&7&o資源'
 ATMOSPHERIC_GAS_METHANE:
-  name: '&f甲烷氣罐'
+  name: '甲烷氣罐'
   type:
   - '&7&o資源'
 ATMOSPHERIC_GAS_NITROGEN:
-  name: '&f氮氣罐'
+  name: '氮氣罐'
   type:
   - '&7&o資源'
 ATMOSPHERIC_GAS_OXYGEN:
-  name: '&f氧氣罐'
+  name: '氧氣罐'
   type:
   - '&7&o資源'
 ATMOSPHERIC_GAS_WATER:
-  name: '&f水蒸氣罐'
+  name: '水蒸氣罐'
   type:
   - '&7&o資源'
 ATMOSPHERIC_HARVESTER:
   description:
   - '&7從大氣中收集氣體'
-  name: '&f大氣採集器'
+  name: '大氣採集器'
   stats:
   - '&8⇨ &e⚡ &764 J/秒'
   - '&8⇨ &e⚡ &7128 J 緩衝'
@@ -78,24 +78,24 @@ AUTOMATIC_DOOR:
   description:
   - '&7自動放置/移除內部的方塊'
   - '&7當你靠近/遠離它時'
-  name: '&f自動門'
+  name: '自動門'
   type:
   - '&7&o機器'
 BLISTERING_VOLCANIC_INGOT:
-  name: '&6灼熱火山錠'
+  name: '灼熱火山錠'
   type:
   - '&7&o資源'
 BROKEN_SOLAR_PANEL_RELIC:
   description:
   - '&7板能陽太的老古常非塊一'
-  name: '&7遺物: 板能陽太的壞損'
+  name: '遺物: 板能陽太的壞損'
   type:
   - '&7&o雜項'
 CHEMICAL_REACTOR:
   description:
   - '&7讓化學物質互相反應'
   - '&7以生成新的物質'
-  name: '&f化學反應爐'
+  name: '化學反應爐'
   stats:
   - '&8⇨ &e⚡ &7256 J/秒'
   - '&8⇨ &e⚡ &7512 J 緩衝'
@@ -104,7 +104,7 @@ CHEMICAL_REACTOR:
 CIRCUIT_PRESS:
   description:
   - '&7製造電路'
-  name: '&f電路壓製機'
+  name: '電路壓製機'
   stats:
   - '&8⇨ &e⚡ &7512 J 緩衝'
   - '&8⇨ &e⚡ &7256 J/秒'
@@ -113,20 +113,20 @@ CIRCUIT_PRESS:
 COLD_RESISTANCE_UPGRADE:
   description:
   - '&8裝到你的太空服上以提升寒冷抗性'
-  name: '&7寒冷抗性升級'
+  name: '寒冷抗性升級'
   type:
   - '&7&o元件'
 COMPUTER_RELIC:
   description:
   - '&7多許上快腦電通普比遠度速算運的腦電子量'
   - '&7'
-  name: '&f遺物: 腦電子量'
+  name: '遺物: 腦電子量'
   type:
   - '&7&o雜項'
 COOLING_UNIT_1:
   description:
   - '&7通電時被動冷卻周圍區域，減少受熱'
-  name: '&b冷卻單元 I'
+  name: '冷卻單元 I'
   stats:
   - '&7效果: 熱'
   - '&7保護: 2'
@@ -138,7 +138,7 @@ COOLING_UNIT_1:
 COOLING_UNIT_2:
   description:
   - '&7通電時被動冷卻周圍區域，減少受熱'
-  name: '&b冷卻單元 II'
+  name: '冷卻單元 II'
   stats:
   - '&7效果: 熱'
   - '&7保護: 4'
@@ -150,7 +150,7 @@ COOLING_UNIT_2:
 COOLING_UNIT_3:
   description:
   - '&7通電時被動冷卻周圍區域，減少受熱'
-  name: '&b冷卻單元 III'
+  name: '冷卻單元 III'
   stats:
   - '&7效果: 熱'
   - '&7保護: 6'
@@ -163,78 +163,78 @@ DIAMOND_ANVIL:
   description:
   - '&7將材料壓縮到極致'
   - '&7使它徹底變成另一種東西'
-  name: '&f鑽石鐵砧'
+  name: '鑽石鐵砧'
   stats:
   - '&8⇨ &e⚡ &71024 J/秒'
   - '&8⇨ &e⚡ &72048 J 緩衝'
   type:
   - '&7&o機器'
 DIAMOND_ANVIL_CELL:
-  name: '&b鑽石砧單元'
+  name: '鑽石砧單元'
   type:
   - '&7&o元件'
 DIAMOND_CIRCUIT:
-  name: '&7鑽石電路'
+  name: '鑽石電路'
   type:
   - '&7&o元件'
 DRY_ICE:
-  name: '&b乾冰'
+  name: '乾冰'
   type:
   - '&7&o資源'
 ELECTROLYZER:
   description:
   - '&7以電力將化學物質'
   - '&7分解成組成成分'
-  name: '&f電解器'
+  name: '電解器'
   stats:
   - '&8⇨ &e⚡ &7256 J/秒'
   - '&8⇨ &e⚡ &7512 J 緩衝'
   type:
   - '&7&o機器'
 ENDER_BLOCK:
-  name: '&3終界方塊'
+  name: '終界方塊'
   type:
   - '&7&o元件'
 ENGINE_RELIC:
   description:
   - '&7進前船飛動推量能的空真用利擎引具這'
   - '&7'
-  name: '&f遺物: 擎引空真'
+  name: '遺物: 擎引空真'
   type:
   - '&7&o雜項'
 ENVIRONMENTAL_FORCEFIELD_GENERATOR:
   description:
   - '&7產生力場，阻擋空氣'
   - '&7穿過，但允許實體通行'
-  name: '&f環境力場產生器'
+  name: '環境力場產生器'
   type:
   - '&7&o機器'
 FALLEN_METEOR:
   description:
   - '&7這些隕石含有鎢'
-  name: '&4墜落的隕石'
+  name: '墜落的隕石'
   type:
   - '&7&o資源'
 FALLEN_SATELLITE_RELIC:
   description:
   - '&7星衛的降而天從顆一'
-  name: '&7遺物: 星衛的落墜'
+  name: '遺物: 星衛的落墜'
   type:
   - '&7&o雜項'
 FAN_BLADE:
-  name: '&f風扇葉片'
+  name: '風扇葉片'
   type:
   - '&7&o元件'
 FUEL_TANK:
-  name: '&6燃料槽'
+  name: '燃料槽'
   type:
   - '&7&o元件'
 FUEL_TANK_2:
-  name: '&6燃料槽 Mk 2'
+  name: '燃料槽 Mk 2'
   type:
   - '&7&o元件'
 FUSION_PELLET:
-  name: '&f核融合顆粒'
+  name: '核融合顆粒'
   type:
   - '&7&o元件'
 FUSION_REACTOR:
@@ -242,34 +242,34 @@ FUSION_REACTOR:
   - '&7以雷射融合氦-3 顆粒'
   - '&7並在過程中產生海量的能量'
   - '&7就在其中'
-  name: '&f核融合反應爐'
+  name: '核融合反應爐'
   stats:
   - '&8⇨ &e⚡ &765536 J/秒'
   - '&8⇨ &e⚡ &765536 J 緩衝'
   type:
   - '&7&o發電機'
 GLOWSTONE_CIRCUIT:
-  name: '&7螢光石電路'
+  name: '螢光石電路'
   type:
   - '&7&o元件'
 GOLD_FOIL:
-  name: '&6金箔'
+  name: '金箔'
   type:
   - '&7&o元件'
 HEAT_RESISTANCE_UPGRADE:
   description:
   - '&8裝到你的太空服上以提升熱抗性'
-  name: '&7熱抗性升級'
+  name: '熱抗性升級'
   type:
   - '&7&o元件'
 HEAVY_DUTY_SHEET:
-  name: '&f重型板材'
+  name: '重型板材'
   type:
   - '&7&o元件'
 ION_DISPERSER_1:
   description:
   - '&7通電時被動驅散周圍區域的輻射'
-  name: '&f離子驅散器 I'
+  name: '離子驅散器 I'
   stats:
   - '&7效果: 輻射'
   - '&7保護: 2'
@@ -281,7 +281,7 @@ ION_DISPERSER_1:
 ION_DISPERSER_2:
   description:
   - '&7通電時被動驅散周圍區域的輻射'
-  name: '&f離子驅散器 II'
+  name: '離子驅散器 II'
   stats:
   - '&7效果: 輻射'
   - '&7保護: 4'
@@ -291,7 +291,7 @@ ION_DISPERSER_2:
   type:
   - '&7&o機器'
 ION_ENGINE:
-  name: '&b離子引擎'
+  name: '離子引擎'
   type:
   - '&7&o元件'
 ION_ROCKET:
@@ -299,7 +299,7 @@ ION_ROCKET:
   - '&7使用特製的引擎，'
   - '&7以極高速噴出離子，帶來'
   - '&7極佳的燃料效率'
-  name: '&b離子火箭'
+  name: '離子火箭'
   stats:
   - '&7燃料容量: 500'
   - '&7貨物容量: 18'
@@ -312,29 +312,29 @@ LANDING_HATCH:
   - '&7最高的方塊上。它'
   - '&7被視為空氣無法穿透，'
   - '&7因此可以用來密封空間'
-  name: '&f降落艙門'
+  name: '降落艙門'
   type:
   - '&7&o雜項'
 LAPIS_CIRCUIT:
-  name: '&7青金石電路'
+  name: '青金石電路'
   type:
   - '&7&o元件'
 LASERITE:
-  name: '&c雷射石'
+  name: '雷射石'
   type:
   - '&7&o資源'
 LASERITE_DUST:
   description:
   - '&7我快想不出名字了'
-  name: '&c雷射石粉末'
+  name: '雷射石粉末'
   type:
   - '&7&o資源'
 LASERITE_ORE:
-  name: '&c雷射石礦'
+  name: '雷射石礦'
   type:
   - '&7&o資源'
 LAUNCH_PAD_CORE:
-  name: '&f發射平台核心'
+  name: '發射平台核心'
   type:
   - '&7&o多重方塊'
   usage:
@@ -343,36 +343,36 @@ LAUNCH_PAD_CORE:
 LAUNCH_PAD_FLOOR:
   description:
   - '&7用於建造發射平台'
-  name: '&f發射平台地板'
+  name: '發射平台地板'
   type:
   - '&7&o多重方塊'
 LIFE_SUPPORT_MODULE:
-  name: '&4維生模組'
+  name: '維生模組'
   type:
   - '&7&o元件'
 LUNAR_GLASS:
   description:
   - '&7不知為何，在玻璃裡加入月球粉末'
   - '&7反而讓它更加透明……'
-  name: '&f月光玻璃'
+  name: '月光玻璃'
   type:
   - '&7&o元件'
 MARS_DUST:
-  name: '&c火星粉末'
+  name: '火星粉末'
   type:
   - '&7&o資源'
 MARS_ROCK:
-  name: '&c火星岩石'
+  name: '火星岩石'
   type:
   - '&7&o資源'
 METHANE_ICE:
-  name: '&b甲烷冰'
+  name: '甲烷冰'
   type:
   - '&7&o資源'
 MOON_CHEESE:
   description:
   - '&7噁'
-  name: '&6月球起司'
+  name: '月球起司'
   stats:
   - '&7恢復 &b2 &7飢餓值'
   - '&7恢復 &b2.0 &7飽食度'
@@ -381,25 +381,25 @@ MOON_CHEESE:
   usage:
   - '&7放置後即可食用'
 MOON_DUST:
-  name: '&7月球粉末'
+  name: '月球粉末'
   type:
   - '&7&o資源'
 MOON_ROCK:
-  name: '&7月球岩石'
+  name: '月球岩石'
   type:
   - '&7&o資源'
 MUNPOWDER:
   description:
   - '&7來自月球的火藥'
-  name: '&7月球火藥'
+  name: '月球火藥'
   type:
   - '&7&o資源'
 NOSE_CONE:
-  name: '&f鼻錐罩'
+  name: '鼻錐罩'
   type:
   - '&7&o元件'
 NOZZLE:
-  name: '&f噴嘴'
+  name: '噴嘴'
   type:
   - '&7&o元件'
 OBSERVATORY:
@@ -407,26 +407,26 @@ OBSERVATORY:
   - '&7讓你能遠端探查世界的'
   - '&7基本資訊。僅對距離'
   - '&7小於 0.25 ly (2,365,200,000,000 km) 的世界有效'
-  name: '&f天文台'
+  name: '天文台'
   type:
   - '&7&o裝置'
 OXYGEN_FILLER:
   description:
   - '&7為太空服填充氧氣'
-  name: '&f氧氣填充器'
+  name: '氧氣填充器'
   stats:
   - '&8⇨ &e⚡ &7100 J/秒'
   - '&8⇨ &b⚡ &7速度：&b1.0x'
   type:
   - '&7&o機器'
 OXYGEN_REGENERATOR:
-  name: '&b氧氣再生器'
+  name: '氧氣再生器'
   type:
   - '&7&o元件'
 OXYGEN_SEALER:
   description:
   - '&7以氧氣填滿密封的區域'
-  name: '&f氧氣密封器'
+  name: '氧氣密封器'
   stats:
   - '&7範圍: 1000 方塊'
   type:
@@ -435,71 +435,71 @@ PLANETARY_ANALYZER:
   description:
   - '&7讓你能探查目前行星的'
   - '&7進階資訊'
-  name: '&f行星分析儀'
+  name: '行星分析儀'
   type:
   - '&7&o裝置'
 RADIATION_RESISTANCE_UPGRADE:
   description:
   - '&8裝到你的太空服上以提升輻射抗性'
-  name: '&7輻射抗性升級'
+  name: '輻射抗性升級'
   type:
   - '&7&o元件'
 REACTOR_RELIC:
   description:
   - '&7？得取中之無虛從能竟量能到想會誰'
   - '&7'
-  name: '&f遺物: 機電發空真'
+  name: '遺物: 機電發空真'
   type:
   - '&7&o雜項'
 REDSTONE_CIRCUIT:
-  name: '&7紅石電路'
+  name: '紅石電路'
   type:
   - '&7&o元件'
 REINFORCED_CHANNEL:
-  name: '&f強化導管'
+  name: '強化導管'
   type:
   - '&7&o元件'
 ROCKET_ENGINE:
-  name: '&f火箭引擎'
+  name: '火箭引擎'
   type:
   - '&7&o元件'
 ROCKET_ENGINE_2:
-  name: '&f火箭引擎 Mk 2'
+  name: '火箭引擎 Mk 2'
   type:
   - '&7&o元件'
 ROCKET_ENGINE_3:
-  name: '&f火箭引擎 Mk 3'
+  name: '火箭引擎 Mk 3'
   type:
   - '&7&o元件'
 ROCKET_TIER_ONE:
-  name: '&4化學火箭 1 階'
+  name: '化學火箭 1 階'
   stats:
   - '&7燃料容量: 10'
   - '&7貨物容量: 9'
   type:
   - '&7&o多重方塊'
 ROCKET_TIER_THREE:
-  name: '&4化學火箭 3 階'
+  name: '化學火箭 3 階'
   stats:
   - '&7燃料容量: 500'
   - '&7貨物容量: 36'
   type:
   - '&7&o多重方塊'
 ROCKET_TIER_TWO:
-  name: '&4化學火箭 2 階'
+  name: '化學火箭 2 階'
   stats:
   - '&7燃料容量: 100'
   - '&7貨物容量: 18'
   type:
   - '&7&o多重方塊'
 SPACE_GRADE_PLATE:
-  name: '&f太空級板'
+  name: '太空級板'
   type:
   - '&7&o元件'
 SPACE_HEATER_1:
   description:
   - '&7通電時被動加溫周圍區域，減少受寒'
-  name: '&6太空暖氣機 I'
+  name: '太空暖氣機 I'
   stats:
   - '&7效果: 寒冷'
   - '&7保護: 2'
@@ -511,7 +511,7 @@ SPACE_HEATER_1:
 SPACE_HEATER_2:
   description:
   - '&7通電時被動加溫周圍區域，減少受寒'
-  name: '&6太空暖氣機 II'
+  name: '太空暖氣機 II'
   stats:
   - '&7效果: 寒冷'
   - '&7保護: 4'
@@ -523,7 +523,7 @@ SPACE_HEATER_2:
 SPACE_HEATER_3:
   description:
   - '&7通電時被動加溫周圍區域，減少受寒'
-  name: '&6太空暖氣機 III'
+  name: '太空暖氣機 III'
   stats:
   - '&7效果: 寒冷'
   - '&7保護: 6'
@@ -535,19 +535,19 @@ SPACE_HEATER_3:
 SPACE_SUIT_BOOTS:
   description:
   - '&7基礎的太空服靴子'
-  name: '&f太空服靴子'
+  name: '太空服靴子'
   type:
   - '&7&o護甲'
 SPACE_SUIT_CHEST:
   description:
   - '&7基礎的太空服胸甲'
-  name: '&f太空服胸甲'
+  name: '太空服胸甲'
   type:
   - '&7&o護甲'
 SPACE_SUIT_HELMET:
   description:
   - '&7基礎的太空服頭盔'
-  name: '&f太空服頭盔'
+  name: '太空服頭盔'
   type:
   - '&7&o護甲'
   usage:
@@ -555,60 +555,60 @@ SPACE_SUIT_HELMET:
 SPACE_SUIT_PANTS:
   description:
   - '&7基礎的太空服長褲'
-  name: '&f太空服長褲'
+  name: '太空服長褲'
   type:
   - '&7&o護甲'
 SPACE_SUIT_UPGRADER:
   description:
   - '&7為你的太空服加裝升級'
-  name: '&f太空服升級器'
+  name: '太空服升級器'
   stats:
   - '&8⇨ &e⚡ &7200 J/秒'
   - '&8⇨ &b⚡ &7速度：&b1.0x'
   type:
   - '&7&o機器'
 SPARK_PLUG:
-  name: '&f火星塞'
+  name: '火星塞'
   type:
   - '&7&o元件'
 SPARK_PLUG_2:
-  name: '&f火星塞 Mk 2'
+  name: '火星塞 Mk 2'
   type:
   - '&7&o元件'
 STARGATE_CONTROLLER:
   description:
   - '&7用於控制星際之門'
-  name: '&9星際之門控制器'
+  name: '星際之門控制器'
   type:
   - '&7&o多重方塊'
 STARGATE_RING:
   description:
   - '&7用於建造星際之門'
-  name: '&9星際之門環'
+  name: '星際之門環'
   type:
   - '&7&o多重方塊'
 SULFUR_BLOCK:
-  name: '&6硫磺方塊'
+  name: '硫磺方塊'
   type:
   - '&7&o資源'
 SUPER_FAN:
   description:
   - '&7把它放在需要密封區域的'
   - '&7方塊旁邊，可將範圍延長 15%'
-  name: '&7超級風扇'
+  name: '超級風扇'
   type:
   - '&7&o雜項'
 TECHNOLOGICAL_SALVAGER:
   description:
   - '&7從遺物中回收一切可回收之物'
-  name: '&f科技回收機'
+  name: '科技回收機'
   stats:
   - '&8⇨ &e⚡ &764 J/秒'
   - '&8⇨ &e⚡ &764 J 緩衝'
   type:
   - '&7&o機器'
 TUNGSTEN_CARBIDE:
-  name: '&7碳化鎢'
+  name: '碳化鎢'
   type:
   - '&7&o資源'
 TUNGSTEN_INGOT:
@@ -616,15 +616,15 @@ TUNGSTEN_INGOT:
   - '&7一種堅固的金屬，可以藉由'
   - '&7給火星人強化板，或是'
   - '&7熔煉墜落的隕石取得'
-  name: '&b鎢錠'
+  name: '鎢錠'
   type:
   - '&7&o資源'
 ULTRA_DUTY_SHEET:
-  name: '&f超重型板材'
+  name: '超重型板材'
   type:
   - '&7&o元件'
 VENTSTONE:
-  name: '&6噴氣石'
+  name: '噴氣石'
   type:
   - '&7&o資源'
 VOLCANIC_INGOT:
@@ -632,6 +632,6 @@ VOLCANIC_INGOT:
   - '&7在我們所知最接近地獄的'
   - '&7深處鍛造而成，火山錠'
   - '&7是相當珍貴的物資'
-  name: '&4火山錠'
+  name: '火山錠'
   type:
   - '&7&o資源'

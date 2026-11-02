@@ -1,74 +1,74 @@
 ADVANCED_PROCESSING_UNIT:
-  name: '&4Gevorderde Verwerkingseenheid'
+  name: 'Gevorderde Verwerkingseenheid'
   type:
   - '&7&oKomponent'
 AIR_FILTER:
-  name: '&fFilter'
+  name: 'Filter'
   type:
   - '&7&oKomponent'
 ALUMINUM_COMPOSITE:
   description:
   - '&7Jy sal nooit raai hoe lank dit ons geneem het'
   - '&7om hierdie materiaal te noem nie'
-  name: '&fAluminiumkomposiet'
+  name: 'Aluminiumkomposiet'
   type:
   - '&7&oKomponent'
 ALUMINUM_COMPOSITE_SHEET:
-  name: '&fAluminiumkomposietvel'
+  name: 'Aluminiumkomposietvel'
   type:
   - '&7&oKomponent'
 ASSEMBLY_TABLE:
   description:
   - '&7Word gebruik om baie dinge te bou'
-  name: '&fMonteertafel'
+  name: 'Monteertafel'
   stats:
   - '&8⇨ &e⚡ &72048 J/Vervaardiging'
   type:
   - '&7&oMasjien'
 ATMOSPHERIC_GAS_AMMONIA:
-  name: '&fAmmoniakgaskanister'
+  name: 'Ammoniakgaskanister'
   type:
   - '&7&oHulpbron'
 ATMOSPHERIC_GAS_ARGON:
-  name: '&fArgongaskanister'
+  name: 'Argongaskanister'
   type:
   - '&7&oHulpbron'
 ATMOSPHERIC_GAS_CARBON_DIOXIDE:
-  name: '&fKoolstofdioksiedgaskanister'
+  name: 'Koolstofdioksiedgaskanister'
   type:
   - '&7&oHulpbron'
 ATMOSPHERIC_GAS_HELIUM:
-  name: '&fHeliumgaskanister'
+  name: 'Heliumgaskanister'
   type:
   - '&7&oHulpbron'
 ATMOSPHERIC_GAS_HYDROCARBONS:
-  name: '&fKoolwaterstofgaskanister'
+  name: 'Koolwaterstofgaskanister'
   type:
   - '&7&oHulpbron'
 ATMOSPHERIC_GAS_HYDROGEN:
-  name: '&fWaterstofgaskanister'
+  name: 'Waterstofgaskanister'
   type:
   - '&7&oHulpbron'
 ATMOSPHERIC_GAS_METHANE:
-  name: '&fMetaangaskanister'
+  name: 'Metaangaskanister'
   type:
   - '&7&oHulpbron'
 ATMOSPHERIC_GAS_NITROGEN:
-  name: '&fStikstofgaskanister'
+  name: 'Stikstofgaskanister'
   type:
   - '&7&oHulpbron'
 ATMOSPHERIC_GAS_OXYGEN:
-  name: '&fSuurstofgaskanister'
+  name: 'Suurstofgaskanister'
   type:
   - '&7&oHulpbron'
 ATMOSPHERIC_GAS_WATER:
-  name: '&fWatergaskanister'
+  name: 'Watergaskanister'
   type:
   - '&7&oHulpbron'
 ATMOSPHERIC_HARVESTER:
   description:
   - '&7Versamel gasse uit die atmosfeer'
-  name: '&fAtmosferiese Oesmasjien'
+  name: 'Atmosferiese Oesmasjien'
   stats:
   - '&8⇨ &e⚡ &764 J/s'
   - '&8⇨ &e⚡ &7128 J Buffer'
@@ -78,24 +78,24 @@ AUTOMATIC_DOOR:
   description:
   - '&7Plaas/verwyder outomaties die blokke binne-in'
   - '&7wanneer jy na/weg van dit beweeg'
-  name: '&fOutomatiese Deur'
+  name: 'Outomatiese Deur'
   type:
   - '&7&oMasjien'
 BLISTERING_VOLCANIC_INGOT:
-  name: '&6Skroeiende Vulkaniese Staaf'
+  name: 'Skroeiende Vulkaniese Staaf'
   type:
   - '&7&oHulpbron'
 BROKEN_SOLAR_PANEL_RELIC:
   description:
   - '&7Duo eiab si leenapnos eidreih'
-  name: '&7Relikwie: Leenapnos Etkeerbeg'
+  name: 'Relikwie: Leenapnos Etkeerbeg'
   type:
   - '&7&oAllerlei'
 CHEMICAL_REACTOR:
   description:
   - '&7Laat chemikalieë saam reageer'
   - '&7om nuwes te skep'
-  name: '&fChemiese Reaktor'
+  name: 'Chemiese Reaktor'
   stats:
   - '&8⇨ &e⚡ &7256 J/s'
   - '&8⇨ &e⚡ &7512 J Buffer'
@@ -104,7 +104,7 @@ CHEMICAL_REACTOR:
 CIRCUIT_PRESS:
   description:
   - '&7Skep stroombane'
-  name: '&fStroombaanpers'
+  name: 'Stroombaanpers'
   stats:
   - '&8⇨ &e⚡ &7512 J Buffer'
   - '&8⇨ &e⚡ &7256 J/s'
@@ -113,20 +113,20 @@ CIRCUIT_PRESS:
 COLD_RESISTANCE_UPGRADE:
   description:
   - '&8Voeg by jou ruimtepak om koueweerstand te verhoog'
-  name: '&7Koueweerstandsopgradering'
+  name: 'Koueweerstandsopgradering'
   type:
   - '&7&oKomponent'
 COMPUTER_RELIC:
   description:
   - '&7Sraaneker enoweg sa neod reginniv'
   - '&7eiab egninekereb nak sraanekermutnawk'
-  name: '&fRelikwie: Raanekermutnawk'
+  name: 'Relikwie: Raanekermutnawk'
   type:
   - '&7&oAllerlei'
 COOLING_UNIT_1:
   description:
   - '&7Verkoel passief die omliggende gebied en verminder hitteblootstelling terwyl dit aangedryf word'
-  name: '&bVerkoelingseenheid I'
+  name: 'Verkoelingseenheid I'
   stats:
   - '&7Effek: Hitte'
   - '&7Beskerming: 2'
@@ -138,7 +138,7 @@ COOLING_UNIT_1:
 COOLING_UNIT_2:
   description:
   - '&7Verkoel passief die omliggende gebied en verminder hitteblootstelling terwyl dit aangedryf word'
-  name: '&bVerkoelingseenheid II'
+  name: 'Verkoelingseenheid II'
   stats:
   - '&7Effek: Hitte'
   - '&7Beskerming: 4'
@@ -150,7 +150,7 @@ COOLING_UNIT_2:
 COOLING_UNIT_3:
   description:
   - '&7Verkoel passief die omliggende gebied en verminder hitteblootstelling terwyl dit aangedryf word'
-  name: '&bVerkoelingseenheid III'
+  name: 'Verkoelingseenheid III'
   stats:
   - '&7Effek: Hitte'
   - '&7Beskerming: 6'
@@ -163,78 +163,78 @@ DIAMOND_ANVIL:
   description:
   - '&7Pers materiaal so hard saam'
   - '&7dat dit iets heeltemal anders word'
-  name: '&fDiamantaambeeld'
+  name: 'Diamantaambeeld'
   stats:
   - '&8⇨ &e⚡ &71024 J/s'
   - '&8⇨ &e⚡ &72048 J Buffer'
   type:
   - '&7&oMasjien'
 DIAMOND_ANVIL_CELL:
-  name: '&bDiamantaambeeldsel'
+  name: 'Diamantaambeeldsel'
   type:
   - '&7&oKomponent'
 DIAMOND_CIRCUIT:
-  name: '&7Diamantstroombaan'
+  name: 'Diamantstroombaan'
   type:
   - '&7&oKomponent'
 DRY_ICE:
-  name: '&bDroë Ys'
+  name: 'Droë Ys'
   type:
   - '&7&oHulpbron'
 ELECTROLYZER:
   description:
   - '&7Gebruik elektrisiteit om'
   - '&7chemikalieë in hul bestanddele te verdeel'
-  name: '&fElektroliseerder'
+  name: 'Elektroliseerder'
   stats:
   - '&8⇨ &e⚡ &7256 J/s'
   - '&8⇨ &e⚡ &7512 J Buffer'
   type:
   - '&7&oMasjien'
 ENDER_BLOCK:
-  name: '&3Enderblok'
+  name: 'Enderblok'
   type:
   - '&7&oKomponent'
 ENGINE_RELIC:
   description:
   - '&7Fyrd et eotnerov piks eid mo muukav'
   - '&7eid nav eigrene eid kiurbeg nijne eidreih'
-  name: '&fRelikwie: Nijnemuukav'
+  name: 'Relikwie: Nijnemuukav'
   type:
   - '&7&oAllerlei'
 ENVIRONMENTAL_FORCEFIELD_GENERATOR:
   description:
   - '&7Produseer ''n kragveld wat lug keer om'
   - '&7deur te gaan, maar entiteite deurlaat'
-  name: '&fOmgewingskragveldgenerator'
+  name: 'Omgewingskragveldgenerator'
   type:
   - '&7&oMasjien'
 FALLEN_METEOR:
   description:
   - '&7Hierdie meteore bevat Wolfram'
-  name: '&4Gevalle Meteoor'
+  name: 'Gevalle Meteoor'
   type:
   - '&7&oHulpbron'
 FALLEN_SATELLITE_RELIC:
   description:
   - '&7Laveg gul eid tiu teh teilletas eidreih'
-  name: '&7Relikwie: Teilletas Etrotsegreen'
+  name: 'Relikwie: Teilletas Etrotsegreen'
   type:
   - '&7&oAllerlei'
 FAN_BLADE:
-  name: '&fWaaierlem'
+  name: 'Waaierlem'
   type:
   - '&7&oKomponent'
 FUEL_TANK:
-  name: '&6Brandstoftenk'
+  name: 'Brandstoftenk'
   type:
   - '&7&oKomponent'
 FUEL_TANK_2:
-  name: '&6Brandstoftenk Mk 2'
+  name: 'Brandstoftenk Mk 2'
   type:
   - '&7&oKomponent'
 FUSION_PELLET:
-  name: '&fFusiekorrel'
+  name: 'Fusiekorrel'
   type:
   - '&7&oKomponent'
 FUSION_REACTOR:
@@ -242,34 +242,34 @@ FUSION_REACTOR:
   - '&7Gebruik lasers om Helium-3-korrels saam te smelt'
   - '&7en wek sommer ''n walvis vol energie'
   - '&7in die proses op'
-  name: '&fFusiereaktor'
+  name: 'Fusiereaktor'
   stats:
   - '&8⇨ &e⚡ &765536 J/s'
   - '&8⇨ &e⚡ &765536 J Buffer'
   type:
   - '&7&oKragopwekker'
 GLOWSTONE_CIRCUIT:
-  name: '&7Gloeiklipstroombaan'
+  name: 'Gloeiklipstroombaan'
   type:
   - '&7&oKomponent'
 GOLD_FOIL:
-  name: '&6Goudfoelie'
+  name: 'Goudfoelie'
   type:
   - '&7&oKomponent'
 HEAT_RESISTANCE_UPGRADE:
   description:
   - '&8Voeg by jou ruimtepak om hitteweerstand te verhoog'
-  name: '&7Hitteweerstandsopgradering'
+  name: 'Hitteweerstandsopgradering'
   type:
   - '&7&oKomponent'
 HEAVY_DUTY_SHEET:
-  name: '&fSwaarwerkvel'
+  name: 'Swaarwerkvel'
   type:
   - '&7&oKomponent'
 ION_DISPERSER_1:
   description:
   - '&7Verstrooi passief straling in die omliggende gebied terwyl dit aangedryf word'
-  name: '&fIoonverspreider I'
+  name: 'Ioonverspreider I'
   stats:
   - '&7Effek: Straling'
   - '&7Beskerming: 2'
@@ -281,7 +281,7 @@ ION_DISPERSER_1:
 ION_DISPERSER_2:
   description:
   - '&7Verstrooi passief straling in die omliggende gebied terwyl dit aangedryf word'
-  name: '&fIoonverspreider II'
+  name: 'Ioonverspreider II'
   stats:
   - '&7Effek: Straling'
   - '&7Beskerming: 4'
@@ -291,7 +291,7 @@ ION_DISPERSER_2:
   type:
   - '&7&oMasjien'
 ION_ENGINE:
-  name: '&bIoonenjin'
+  name: 'Ioonenjin'
   type:
   - '&7&oKomponent'
 ION_ROCKET:
@@ -299,7 +299,7 @@ ION_ROCKET:
   - '&7Gebruik ''n gespesialiseerde enjin wat'
   - '&7ione teen groot spoed uitstoot en so'
   - '&7uiterste brandstofdoeltreffendheid gee'
-  name: '&bIoonvuurpyl'
+  name: 'Ioonvuurpyl'
   stats:
   - '&7Brandstofkapasiteit: 500'
   - '&7Vragkapasiteit: 18'
@@ -312,29 +312,29 @@ LANDING_HATCH:
   - '&7hoogste blok daaronder. Dit word'
   - '&7as ondeurdringbaar vir lug beskou'
   - '&7en kan dus gebruik word om ruimtes te verseël'
-  name: '&fLandingsluik'
+  name: 'Landingsluik'
   type:
   - '&7&oAllerlei'
 LAPIS_CIRCUIT:
-  name: '&7Lapisstroombaan'
+  name: 'Lapisstroombaan'
   type:
   - '&7&oKomponent'
 LASERITE:
-  name: '&cLaserite'
+  name: 'Laserite'
   type:
   - '&7&oHulpbron'
 LASERITE_DUST:
   description:
   - '&7Ek raak sonder name'
-  name: '&cLaserite-stof'
+  name: 'Laserite-stof'
   type:
   - '&7&oHulpbron'
 LASERITE_ORE:
-  name: '&cLaserite-erts'
+  name: 'Laserite-erts'
   type:
   - '&7&oHulpbron'
 LAUNCH_PAD_CORE:
-  name: '&fLanseerplatformkern'
+  name: 'Lanseerplatformkern'
   type:
   - '&7&oMultiblok'
   usage:
@@ -343,36 +343,36 @@ LAUNCH_PAD_CORE:
 LAUNCH_PAD_FLOOR:
   description:
   - '&7Word gebruik om die Lanseerplatform te bou'
-  name: '&fLanseerplatformvloer'
+  name: 'Lanseerplatformvloer'
   type:
   - '&7&oMultiblok'
 LIFE_SUPPORT_MODULE:
-  name: '&4Lewensondersteuningsmodule'
+  name: 'Lewensondersteuningsmodule'
   type:
   - '&7&oKomponent'
 LUNAR_GLASS:
   description:
   - '&7Om een of ander rede maak maanstof'
   - '&7glas helderder...'
-  name: '&fMaanglas'
+  name: 'Maanglas'
   type:
   - '&7&oKomponent'
 MARS_DUST:
-  name: '&cMarsstof'
+  name: 'Marsstof'
   type:
   - '&7&oHulpbron'
 MARS_ROCK:
-  name: '&cMarsrots'
+  name: 'Marsrots'
   type:
   - '&7&oHulpbron'
 METHANE_ICE:
-  name: '&bMetaanys'
+  name: 'Metaanys'
   type:
   - '&7&oHulpbron'
 MOON_CHEESE:
   description:
   - '&7Sies'
-  name: '&6Maankaas'
+  name: 'Maankaas'
   stats:
   - '&7Herstel &b2 &7Honger'
   - '&7Herstel &b2.0 &7Versadiging'
@@ -381,25 +381,25 @@ MOON_CHEESE:
   usage:
   - '&7Plaas om te eet'
 MOON_DUST:
-  name: '&7Maanstof'
+  name: 'Maanstof'
   type:
   - '&7&oHulpbron'
 MOON_ROCK:
-  name: '&7Maanrots'
+  name: 'Maanrots'
   type:
   - '&7&oHulpbron'
 MUNPOWDER:
   description:
   - '&7Die buskruit van die maan'
-  name: '&7Munkruit'
+  name: 'Munkruit'
   type:
   - '&7&oHulpbron'
 NOSE_CONE:
-  name: '&fNeuskeël'
+  name: 'Neuskeël'
   type:
   - '&7&oKomponent'
 NOZZLE:
-  name: '&fSpuitstuk'
+  name: 'Spuitstuk'
   type:
   - '&7&oKomponent'
 OBSERVATORY:
@@ -407,26 +407,26 @@ OBSERVATORY:
   - '&7Laat jou toe om basiese inligting oor die'
   - '&7wêreld op afstand te ontdek. Werk net op wêrelde'
   - '&7nader as 0.25 ly (2,365,200,000,000 km)'
-  name: '&fSterrewag'
+  name: 'Sterrewag'
   type:
   - '&7&oToestel'
 OXYGEN_FILLER:
   description:
   - '&7Vul ruimtepakke met suurstof'
-  name: '&fSuurstofvuller'
+  name: 'Suurstofvuller'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   - '&8⇨ &b⚡ &7Spoed: &b1.0x'
   type:
   - '&7&oMasjien'
 OXYGEN_REGENERATOR:
-  name: '&bSuurstofregenerator'
+  name: 'Suurstofregenerator'
   type:
   - '&7&oKomponent'
 OXYGEN_SEALER:
   description:
   - '&7Vul ''n verseëlde gebied met suurstof'
-  name: '&fSuurstofverseëlaar'
+  name: 'Suurstofverseëlaar'
   stats:
   - '&7Bereik: 1000 blokke'
   type:
@@ -435,71 +435,71 @@ PLANETARY_ANALYZER:
   description:
   - '&7Laat jou toe om gevorderde inligting'
   - '&7oor die huidige planeet te ontdek'
-  name: '&fPlanetêre Ontleder'
+  name: 'Planetêre Ontleder'
   type:
   - '&7&oToestel'
 RADIATION_RESISTANCE_UPGRADE:
   description:
   - '&8Voeg by jou ruimtepak om stralingsweerstand te verhoog'
-  name: '&7Stralingsweerstandsopgradering'
+  name: 'Stralingsweerstandsopgradering'
   type:
   - '&7&oKomponent'
 REACTOR_RELIC:
   description:
   - '&7?Drow nak lemasegni skin tiu'
   - '&7eigrene tad knid nok uos eiw'
-  name: '&fRelikwie: Rotarenegmuukav Eseirtkele'
+  name: 'Relikwie: Rotarenegmuukav Eseirtkele'
   type:
   - '&7&oAllerlei'
 REDSTONE_CIRCUIT:
-  name: '&7Rooiklipstroombaan'
+  name: 'Rooiklipstroombaan'
   type:
   - '&7&oKomponent'
 REINFORCED_CHANNEL:
-  name: '&fVersterkte Kanaal'
+  name: 'Versterkte Kanaal'
   type:
   - '&7&oKomponent'
 ROCKET_ENGINE:
-  name: '&fVuurpylenjin'
+  name: 'Vuurpylenjin'
   type:
   - '&7&oKomponent'
 ROCKET_ENGINE_2:
-  name: '&fVuurpylenjin Mk 2'
+  name: 'Vuurpylenjin Mk 2'
   type:
   - '&7&oKomponent'
 ROCKET_ENGINE_3:
-  name: '&fVuurpylenjin Mk 3'
+  name: 'Vuurpylenjin Mk 3'
   type:
   - '&7&oKomponent'
 ROCKET_TIER_ONE:
-  name: '&4Chemiese Vuurpyl Vlak 1'
+  name: 'Chemiese Vuurpyl Vlak 1'
   stats:
   - '&7Brandstofkapasiteit: 10'
   - '&7Vragkapasiteit: 9'
   type:
   - '&7&oMultiblok'
 ROCKET_TIER_THREE:
-  name: '&4Chemiese Vuurpyl Vlak 3'
+  name: 'Chemiese Vuurpyl Vlak 3'
   stats:
   - '&7Brandstofkapasiteit: 500'
   - '&7Vragkapasiteit: 36'
   type:
   - '&7&oMultiblok'
 ROCKET_TIER_TWO:
-  name: '&4Chemiese Vuurpyl Vlak 2'
+  name: 'Chemiese Vuurpyl Vlak 2'
   stats:
   - '&7Brandstofkapasiteit: 100'
   - '&7Vragkapasiteit: 18'
   type:
   - '&7&oMultiblok'
 SPACE_GRADE_PLATE:
-  name: '&fRuimtegraadplaat'
+  name: 'Ruimtegraadplaat'
   type:
   - '&7&oKomponent'
 SPACE_HEATER_1:
   description:
   - '&7Verwarm passief die omliggende gebied en verminder koueblootstelling terwyl dit aangedryf word'
-  name: '&6Ruimteverwarmer I'
+  name: 'Ruimteverwarmer I'
   stats:
   - '&7Effek: Koue'
   - '&7Beskerming: 2'
@@ -511,7 +511,7 @@ SPACE_HEATER_1:
 SPACE_HEATER_2:
   description:
   - '&7Verwarm passief die omliggende gebied en verminder koueblootstelling terwyl dit aangedryf word'
-  name: '&6Ruimteverwarmer II'
+  name: 'Ruimteverwarmer II'
   stats:
   - '&7Effek: Koue'
   - '&7Beskerming: 4'
@@ -523,7 +523,7 @@ SPACE_HEATER_2:
 SPACE_HEATER_3:
   description:
   - '&7Verwarm passief die omliggende gebied en verminder koueblootstelling terwyl dit aangedryf word'
-  name: '&6Ruimteverwarmer III'
+  name: 'Ruimteverwarmer III'
   stats:
   - '&7Effek: Koue'
   - '&7Beskerming: 6'
@@ -535,19 +535,19 @@ SPACE_HEATER_3:
 SPACE_SUIT_BOOTS:
   description:
   - '&7Basiese paar ruimtepakstewels'
-  name: '&fRuimtepakstewels'
+  name: 'Ruimtepakstewels'
   type:
   - '&7&oWapenrusting'
 SPACE_SUIT_CHEST:
   description:
   - '&7Basiese ruimtepakbors'
-  name: '&fRuimtepakbors'
+  name: 'Ruimtepakbors'
   type:
   - '&7&oWapenrusting'
 SPACE_SUIT_HELMET:
   description:
   - '&7Basiese ruimtepakhelm'
-  name: '&fRuimtepakhelm'
+  name: 'Ruimtepakhelm'
   type:
   - '&7&oWapenrusting'
   usage:
@@ -555,60 +555,60 @@ SPACE_SUIT_HELMET:
 SPACE_SUIT_PANTS:
   description:
   - '&7Basiese paar ruimtepakbroeke'
-  name: '&fRuimtepakbroek'
+  name: 'Ruimtepakbroek'
   type:
   - '&7&oWapenrusting'
 SPACE_SUIT_UPGRADER:
   description:
   - '&7Voeg opgraderings by jou ruimtepak'
-  name: '&fRuimtepakopgradeerder'
+  name: 'Ruimtepakopgradeerder'
   stats:
   - '&8⇨ &e⚡ &7200 J/s'
   - '&8⇨ &b⚡ &7Spoed: &b1.0x'
   type:
   - '&7&oMasjien'
 SPARK_PLUG:
-  name: '&fVonkprop'
+  name: 'Vonkprop'
   type:
   - '&7&oKomponent'
 SPARK_PLUG_2:
-  name: '&fVonkprop Mk 2'
+  name: 'Vonkprop Mk 2'
   type:
   - '&7&oKomponent'
 STARGATE_CONTROLLER:
   description:
   - '&7Word gebruik om ''n sterpoort te beheer'
-  name: '&9Sterpoortbeheerder'
+  name: 'Sterpoortbeheerder'
   type:
   - '&7&oMultiblok'
 STARGATE_RING:
   description:
   - '&7Word gebruik om ''n sterpoort te bou'
-  name: '&9Sterpoortring'
+  name: 'Sterpoortring'
   type:
   - '&7&oMultiblok'
 SULFUR_BLOCK:
-  name: '&6Swawelblok'
+  name: 'Swawelblok'
   type:
   - '&7&oHulpbron'
 SUPER_FAN:
   description:
   - '&7Plaas dit langs ''n blok wat ''n verseëlde'
   - '&7gebied benodig om die bereik met 15% te verleng'
-  name: '&7Superwaaier'
+  name: 'Superwaaier'
   type:
   - '&7&oAllerlei'
 TECHNOLOGICAL_SALVAGER:
   description:
   - '&7Berg enigiets bergbaars uit relikwieë'
-  name: '&fTegnologiese Berger'
+  name: 'Tegnologiese Berger'
   stats:
   - '&8⇨ &e⚡ &764 J/s'
   - '&8⇨ &e⚡ &764 J Buffer'
   type:
   - '&7&oMasjien'
 TUNGSTEN_CARBIDE:
-  name: '&7Wolframkarbied'
+  name: 'Wolframkarbied'
   type:
   - '&7&oHulpbron'
 TUNGSTEN_INGOT:
@@ -616,15 +616,15 @@ TUNGSTEN_INGOT:
   - '&7Sterk metaal wat verkry word deur'
   - '&7versterkte plate vir Marsbewoners te gee'
   - '&7of deur gevalle meteore te smelt'
-  name: '&bWolframstaaf'
+  name: 'Wolframstaaf'
   type:
   - '&7&oHulpbron'
 ULTRA_DUTY_SHEET:
-  name: '&fUltrawerkvel'
+  name: 'Ultrawerkvel'
   type:
   - '&7&oKomponent'
 VENTSTONE:
-  name: '&6Ventklip'
+  name: 'Ventklip'
   type:
   - '&7&oHulpbron'
 VOLCANIC_INGOT:
@@ -632,6 +632,6 @@ VOLCANIC_INGOT:
   - '&7Gesmee in die dieptes van die naaste'
   - '&7ding aan die Hel wat ons ken, is Vulkaniese Stawe'
   - '&7uiters kosbare handelsware'
-  name: '&4Vulkaniese Staaf'
+  name: 'Vulkaniese Staaf'
   type:
   - '&7&oHulpbron'

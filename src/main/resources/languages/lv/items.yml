@@ -1,74 +1,74 @@
 ADVANCED_PROCESSING_UNIT:
-  name: '&4Progresīva apstrādes vienība'
+  name: 'Progresīva apstrādes vienība'
   type:
   - '&7&oSastāvdaļa'
 AIR_FILTER:
-  name: '&fFiltrs'
+  name: 'Filtrs'
   type:
   - '&7&oSastāvdaļa'
 ALUMINUM_COMPOSITE:
   description:
   - '&7Tu nekad neuzminēsi, cik ilgi mums vajadzēja,'
   - '&7lai nosauktu šo materiālu'
-  name: '&fAlumīnija kompozīts'
+  name: 'Alumīnija kompozīts'
   type:
   - '&7&oSastāvdaļa'
 ALUMINUM_COMPOSITE_SHEET:
-  name: '&fAlumīnija kompozīta loksne'
+  name: 'Alumīnija kompozīta loksne'
   type:
   - '&7&oSastāvdaļa'
 ASSEMBLY_TABLE:
   description:
   - '&7Izmanto daudzu lietu būvēšanai'
-  name: '&fMontāžas galds'
+  name: 'Montāžas galds'
   stats:
   - '&8⇨ &e⚡ &72048 J/izgatavošana'
   type:
   - '&7&oMašīna'
 ATMOSPHERIC_GAS_AMMONIA:
-  name: '&fAmonjaka gāzes balons'
+  name: 'Amonjaka gāzes balons'
   type:
   - '&7&oResurss'
 ATMOSPHERIC_GAS_ARGON:
-  name: '&fArgona gāzes balons'
+  name: 'Argona gāzes balons'
   type:
   - '&7&oResurss'
 ATMOSPHERIC_GAS_CARBON_DIOXIDE:
-  name: '&fOgļskābās gāzes balons'
+  name: 'Ogļskābās gāzes balons'
   type:
   - '&7&oResurss'
 ATMOSPHERIC_GAS_HELIUM:
-  name: '&fHēlija gāzes balons'
+  name: 'Hēlija gāzes balons'
   type:
   - '&7&oResurss'
 ATMOSPHERIC_GAS_HYDROCARBONS:
-  name: '&fOgļūdeņražu gāzes balons'
+  name: 'Ogļūdeņražu gāzes balons'
   type:
   - '&7&oResurss'
 ATMOSPHERIC_GAS_HYDROGEN:
-  name: '&fŪdeņraža gāzes balons'
+  name: 'Ūdeņraža gāzes balons'
   type:
   - '&7&oResurss'
 ATMOSPHERIC_GAS_METHANE:
-  name: '&fMetāna gāzes balons'
+  name: 'Metāna gāzes balons'
   type:
   - '&7&oResurss'
 ATMOSPHERIC_GAS_NITROGEN:
-  name: '&fSlāpekļa gāzes balons'
+  name: 'Slāpekļa gāzes balons'
   type:
   - '&7&oResurss'
 ATMOSPHERIC_GAS_OXYGEN:
-  name: '&fSkābekļa gāzes balons'
+  name: 'Skābekļa gāzes balons'
   type:
   - '&7&oResurss'
 ATMOSPHERIC_GAS_WATER:
-  name: '&fŪdens gāzes balons'
+  name: 'Ūdens gāzes balons'
   type:
   - '&7&oResurss'
 ATMOSPHERIC_HARVESTER:
   description:
   - '&7Savāc gāzes no atmosfēras'
-  name: '&fAtmosfēras savācējs'
+  name: 'Atmosfēras savācējs'
   stats:
   - '&8⇨ &e⚡ &764 J/s'
   - '&8⇨ &e⚡ &7128 J buferis'
@@ -78,24 +78,24 @@ AUTOMATIC_DOOR:
   description:
   - '&7Automātiski novieto/noņem blokus iekšpusē,'
   - '&7kad tu tām tuvojies vai attālinies'
-  name: '&fAutomātiskās durvis'
+  name: 'Automātiskās durvis'
   type:
   - '&7&oMašīna'
 BLISTERING_VOLCANIC_INGOT:
-  name: '&6Kvēlojošs vulkāniskais lietnis'
+  name: 'Kvēlojošs vulkāniskais lietnis'
   type:
   - '&7&oResurss'
 BROKEN_SOLAR_PANEL_RELIC:
   description:
   - '&7Silenap seluas scev itol'
-  name: '&7Relikvija: Silenap Seluas Stajob'
+  name: 'Relikvija: Silenap Seluas Stajob'
   type:
   - '&7&oDažādi'
 CHEMICAL_REACTOR:
   description:
   - '&7Liek ķimikālijām reaģēt,'
   - '&7lai radītu jaunas'
-  name: '&fĶīmiskais reaktors'
+  name: 'Ķīmiskais reaktors'
   stats:
   - '&8⇨ &e⚡ &7256 J/s'
   - '&8⇨ &e⚡ &7512 J buferis'
@@ -104,7 +104,7 @@ CHEMICAL_REACTOR:
 CIRCUIT_PRESS:
   description:
   - '&7Izgatavo shēmas'
-  name: '&fShēmu prese'
+  name: 'Shēmu prese'
   stats:
   - '&8⇨ &e⚡ &7512 J buferis'
   - '&8⇨ &e⚡ &7256 J/s'
@@ -113,20 +113,20 @@ CIRCUIT_PRESS:
 COLD_RESISTANCE_UPGRADE:
   description:
   - '&8Pievieno kosmosa tērpam, lai palielinātu aukstumizturību'
-  name: '&7Aukstumizturības uzlabojums'
+  name: 'Aukstumizturības uzlabojums'
   type:
   - '&7&oSastāvdaļa'
 COMPUTER_RELIC:
   description:
   - '&7Irotad eitsarap aken karta'
   - '&7zduad sunikerpa ciev irotad utnavk'
-  name: '&fRelikvija: Srotad Utnavk'
+  name: 'Relikvija: Srotad Utnavk'
   type:
   - '&7&oDažādi'
 COOLING_UNIT_1:
   description:
   - '&7Pasīvi dzesē apkārtējo apgabalu, samazinot karstuma iedarbību, kamēr ir darbināta'
-  name: '&bDzesēšanas vienība I'
+  name: 'Dzesēšanas vienība I'
   stats:
   - '&7Efekts: Karstums'
   - '&7Aizsardzība: 2'
@@ -138,7 +138,7 @@ COOLING_UNIT_1:
 COOLING_UNIT_2:
   description:
   - '&7Pasīvi dzesē apkārtējo apgabalu, samazinot karstuma iedarbību, kamēr ir darbināta'
-  name: '&bDzesēšanas vienība II'
+  name: 'Dzesēšanas vienība II'
   stats:
   - '&7Efekts: Karstums'
   - '&7Aizsardzība: 4'
@@ -150,7 +150,7 @@ COOLING_UNIT_2:
 COOLING_UNIT_3:
   description:
   - '&7Pasīvi dzesē apkārtējo apgabalu, samazinot karstuma iedarbību, kamēr ir darbināta'
-  name: '&bDzesēšanas vienība III'
+  name: 'Dzesēšanas vienība III'
   stats:
   - '&7Efekts: Karstums'
   - '&7Aizsardzība: 6'
@@ -163,78 +163,78 @@ DIAMOND_ANVIL:
   description:
   - '&7Saspiež materiālu tik stipri,'
   - '&7ka tas kļūst par pavisam ko citu'
-  name: '&fDimanta lakta'
+  name: 'Dimanta lakta'
   stats:
   - '&8⇨ &e⚡ &71024 J/s'
   - '&8⇨ &e⚡ &72048 J buferis'
   type:
   - '&7&oMašīna'
 DIAMOND_ANVIL_CELL:
-  name: '&bDimanta laktas šūna'
+  name: 'Dimanta laktas šūna'
   type:
   - '&7&oSastāvdaļa'
 DIAMOND_CIRCUIT:
-  name: '&7Dimanta shēma'
+  name: 'Dimanta shēma'
   type:
   - '&7&oSastāvdaļa'
 DRY_ICE:
-  name: '&bSausais ledus'
+  name: 'Sausais ledus'
   type:
   - '&7&oResurss'
 ELECTROLYZER:
   description:
   - '&7Ar elektrību sadala'
   - '&7ķimikālijas to sastāvdaļās'
-  name: '&fElektrolizators'
+  name: 'Elektrolizators'
   stats:
   - '&8⇨ &e⚡ &7256 J/s'
   - '&8⇨ &e⚡ &7512 J buferis'
   type:
   - '&7&oMašīna'
 ENDER_BLOCK:
-  name: '&3Ender bloks'
+  name: 'Ender bloks'
   type:
   - '&7&oSastāvdaļa'
 ENGINE_RELIC:
   description:
   - '&7Uskeirp zu iguk utizriv ial'
   - '&7,ujigrene amuukav otnamzi sjenizd sis'
-  name: '&fRelikvija: Sjenizd Amuukav'
+  name: 'Relikvija: Sjenizd Amuukav'
   type:
   - '&7&oDažādi'
 ENVIRONMENTAL_FORCEFIELD_GENERATOR:
   description:
   - '&7Rada spēka lauku, kas neļauj gaisam'
   - '&7plūst cauri, bet laiž cauri būtnes'
-  name: '&fVides spēka lauka ģenerators'
+  name: 'Vides spēka lauka ģenerators'
   type:
   - '&7&oMašīna'
 FALLEN_METEOR:
   description:
   - '&7Šie meteori satur volframu'
-  name: '&4Nokritis meteors'
+  name: 'Nokritis meteors'
   type:
   - '&7&oResurss'
 FALLEN_SATELLITE_RELIC:
   description:
   - '&7Misebed on atirkon sak ,stiletas'
-  name: '&7Relikvija: Stiletas Sitirkon'
+  name: 'Relikvija: Stiletas Sitirkon'
   type:
   - '&7&oDažādi'
 FAN_BLADE:
-  name: '&fVentilatora lāpstiņa'
+  name: 'Ventilatora lāpstiņa'
   type:
   - '&7&oSastāvdaļa'
 FUEL_TANK:
-  name: '&6Degvielas tvertne'
+  name: 'Degvielas tvertne'
   type:
   - '&7&oSastāvdaļa'
 FUEL_TANK_2:
-  name: '&6Degvielas tvertne Mk 2'
+  name: 'Degvielas tvertne Mk 2'
   type:
   - '&7&oSastāvdaļa'
 FUSION_PELLET:
-  name: '&fKodolsintēzes granula'
+  name: 'Kodolsintēzes granula'
   type:
   - '&7&oSastāvdaļa'
 FUSION_REACTOR:
@@ -242,34 +242,34 @@ FUSION_REACTOR:
   - '&7Ar lāzeriem saplūdina hēlija-3 granulas'
   - '&7un rada milzum daudz enerģijas'
   - '&7šajā procesā'
-  name: '&fKodolsintēzes reaktors'
+  name: 'Kodolsintēzes reaktors'
   stats:
   - '&8⇨ &e⚡ &765536 J/s'
   - '&8⇨ &e⚡ &765536 J buferis'
   type:
   - '&7&oĢenerators'
 GLOWSTONE_CIRCUIT:
-  name: '&7Spīdakmens shēma'
+  name: 'Spīdakmens shēma'
   type:
   - '&7&oSastāvdaļa'
 GOLD_FOIL:
-  name: '&6Zelta folija'
+  name: 'Zelta folija'
   type:
   - '&7&oSastāvdaļa'
 HEAT_RESISTANCE_UPGRADE:
   description:
   - '&8Pievieno kosmosa tērpam, lai palielinātu karstumizturību'
-  name: '&7Karstumizturības uzlabojums'
+  name: 'Karstumizturības uzlabojums'
   type:
   - '&7&oSastāvdaļa'
 HEAVY_DUTY_SHEET:
-  name: '&fSevišķi izturīga loksne'
+  name: 'Sevišķi izturīga loksne'
   type:
   - '&7&oSastāvdaļa'
 ION_DISPERSER_1:
   description:
   - '&7Pasīvi izkliedē radiāciju apkārtējā apgabalā, kamēr ir darbināts'
-  name: '&fJonu izkliedētājs I'
+  name: 'Jonu izkliedētājs I'
   stats:
   - '&7Efekts: Radiācija'
   - '&7Aizsardzība: 2'
@@ -281,7 +281,7 @@ ION_DISPERSER_1:
 ION_DISPERSER_2:
   description:
   - '&7Pasīvi izkliedē radiāciju apkārtējā apgabalā, kamēr ir darbināts'
-  name: '&fJonu izkliedētājs II'
+  name: 'Jonu izkliedētājs II'
   stats:
   - '&7Efekts: Radiācija'
   - '&7Aizsardzība: 4'
@@ -291,7 +291,7 @@ ION_DISPERSER_2:
   type:
   - '&7&oMašīna'
 ION_ENGINE:
-  name: '&bJonu dzinējs'
+  name: 'Jonu dzinējs'
   type:
   - '&7&oSastāvdaļa'
 ION_ROCKET:
@@ -299,7 +299,7 @@ ION_ROCKET:
   - '&7Izmanto īpašu dzinēju, kas'
   - '&7izsviež jonus milzīgā ātrumā, dodot'
   - '&7ārkārtīgu degvielas ekonomiju'
-  name: '&bJonu raķete'
+  name: 'Jonu raķete'
   stats:
   - '&7Degvielas ietilpība: 500'
   - '&7Kravas ietilpība: 18'
@@ -312,29 +312,29 @@ LANDING_HATCH:
   - '&7augstākā bloka zem tā. To'
   - '&7uzskata par gaisam necaurlaidīgu,'
   - '&7tāpēc ar to var noslēgt telpas'
-  name: '&fNolaišanās lūka'
+  name: 'Nolaišanās lūka'
   type:
   - '&7&oDažādi'
 LAPIS_CIRCUIT:
-  name: '&7Lazurīta shēma'
+  name: 'Lazurīta shēma'
   type:
   - '&7&oSastāvdaļa'
 LASERITE:
-  name: '&cLaserite'
+  name: 'Laserite'
   type:
   - '&7&oResurss'
 LASERITE_DUST:
   description:
   - '&7Man beidzas nosaukumi'
-  name: '&cLaserite putekļi'
+  name: 'Laserite putekļi'
   type:
   - '&7&oResurss'
 LASERITE_ORE:
-  name: '&cLaserite rūda'
+  name: 'Laserite rūda'
   type:
   - '&7&oResurss'
 LAUNCH_PAD_CORE:
-  name: '&fPalaišanas platformas kodols'
+  name: 'Palaišanas platformas kodols'
   type:
   - '&7&oDaudzbloks'
   usage:
@@ -343,36 +343,36 @@ LAUNCH_PAD_CORE:
 LAUNCH_PAD_FLOOR:
   description:
   - '&7Izmanto palaišanas platformas būvēšanai'
-  name: '&fPalaišanas platformas grīda'
+  name: 'Palaišanas platformas grīda'
   type:
   - '&7&oDaudzbloks'
 LIFE_SUPPORT_MODULE:
-  name: '&4Dzīvības uzturēšanas modulis'
+  name: 'Dzīvības uzturēšanas modulis'
   type:
   - '&7&oSastāvdaļa'
 LUNAR_GLASS:
   description:
   - '&7Nez kāpēc mēness putekļu pievienošana'
   - '&7stiklam padara to caurspīdīgāku...'
-  name: '&fMēness stikls'
+  name: 'Mēness stikls'
   type:
   - '&7&oSastāvdaļa'
 MARS_DUST:
-  name: '&cMarsa putekļi'
+  name: 'Marsa putekļi'
   type:
   - '&7&oResurss'
 MARS_ROCK:
-  name: '&cMarsa iezis'
+  name: 'Marsa iezis'
   type:
   - '&7&oResurss'
 METHANE_ICE:
-  name: '&bMetāna ledus'
+  name: 'Metāna ledus'
   type:
   - '&7&oResurss'
 MOON_CHEESE:
   description:
   - '&7Fui'
-  name: '&6Mēness siers'
+  name: 'Mēness siers'
   stats:
   - '&7Atjauno &b2 &7badu'
   - '&7Atjauno &b2.0 &7sātīgumu'
@@ -381,25 +381,25 @@ MOON_CHEESE:
   usage:
   - '&7Novieto, lai ēstu'
 MOON_DUST:
-  name: '&7Mēness putekļi'
+  name: 'Mēness putekļi'
   type:
   - '&7&oResurss'
 MOON_ROCK:
-  name: '&7Mēness iezis'
+  name: 'Mēness iezis'
   type:
   - '&7&oResurss'
 MUNPOWDER:
   description:
   - '&7Mēness šaujampulveris'
-  name: '&7Mēnespulveris'
+  name: 'Mēnespulveris'
   type:
   - '&7&oResurss'
 NOSE_CONE:
-  name: '&fPriekšgala konuss'
+  name: 'Priekšgala konuss'
   type:
   - '&7&oSastāvdaļa'
 NOZZLE:
-  name: '&fSprausla'
+  name: 'Sprausla'
   type:
   - '&7&oSastāvdaļa'
 OBSERVATORY:
@@ -407,26 +407,26 @@ OBSERVATORY:
   - '&7Ļauj attālināti uzzināt pamata informāciju'
   - '&7par pasauli. Darbojas tikai pasaulēm,'
   - '&7kas tuvāk par 0.25 ly (2,365,200,000,000 km)'
-  name: '&fObservatorija'
+  name: 'Observatorija'
   type:
   - '&7&oIerīce'
 OXYGEN_FILLER:
   description:
   - '&7Uzpilda kosmosa tērpus ar skābekli'
-  name: '&fSkābekļa uzpildītājs'
+  name: 'Skābekļa uzpildītājs'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   - '&8⇨ &b⚡ &7Ātrums: &b1.0x'
   type:
   - '&7&oMašīna'
 OXYGEN_REGENERATOR:
-  name: '&bSkābekļa reģenerators'
+  name: 'Skābekļa reģenerators'
   type:
   - '&7&oSastāvdaļa'
 OXYGEN_SEALER:
   description:
   - '&7Piepilda noslēgtu apgabalu ar skābekli'
-  name: '&fSkābekļa hermetizētājs'
+  name: 'Skābekļa hermetizētājs'
   stats:
   - '&7Darbības rādiuss: 1000 bloki'
   type:
@@ -435,71 +435,71 @@ PLANETARY_ANALYZER:
   description:
   - '&7Ļauj uzzināt progresīvu informāciju'
   - '&7par pašreizējo planētu'
-  name: '&fPlanētu analizators'
+  name: 'Planētu analizators'
   type:
   - '&7&oIerīce'
 RADIATION_RESISTANCE_UPGRADE:
   description:
   - '&8Pievieno kosmosa tērpam, lai palielinātu radiācijas izturību'
-  name: '&7Radiācijas izturības uzlabojums'
+  name: 'Radiācijas izturības uzlabojums'
   type:
   - '&7&oSastāvdaļa'
 REACTOR_RELIC:
   description:
   - '&7?Aken on tugei rav ujigrene'
   - '&7ak ,seijamodei utub nag sak'
-  name: '&fRelikvija: Srotarenegortkele Amuukav'
+  name: 'Relikvija: Srotarenegortkele Amuukav'
   type:
   - '&7&oDažādi'
 REDSTONE_CIRCUIT:
-  name: '&7Sarkanakmens shēma'
+  name: 'Sarkanakmens shēma'
   type:
   - '&7&oSastāvdaļa'
 REINFORCED_CHANNEL:
-  name: '&fPastiprināts kanāls'
+  name: 'Pastiprināts kanāls'
   type:
   - '&7&oSastāvdaļa'
 ROCKET_ENGINE:
-  name: '&fRaķetes dzinējs'
+  name: 'Raķetes dzinējs'
   type:
   - '&7&oSastāvdaļa'
 ROCKET_ENGINE_2:
-  name: '&fRaķetes dzinējs Mk 2'
+  name: 'Raķetes dzinējs Mk 2'
   type:
   - '&7&oSastāvdaļa'
 ROCKET_ENGINE_3:
-  name: '&fRaķetes dzinējs Mk 3'
+  name: 'Raķetes dzinējs Mk 3'
   type:
   - '&7&oSastāvdaļa'
 ROCKET_TIER_ONE:
-  name: '&4Ķīmiskā raķete, 1. līmenis'
+  name: 'Ķīmiskā raķete, 1. līmenis'
   stats:
   - '&7Degvielas ietilpība: 10'
   - '&7Kravas ietilpība: 9'
   type:
   - '&7&oDaudzbloks'
 ROCKET_TIER_THREE:
-  name: '&4Ķīmiskā raķete, 3. līmenis'
+  name: 'Ķīmiskā raķete, 3. līmenis'
   stats:
   - '&7Degvielas ietilpība: 500'
   - '&7Kravas ietilpība: 36'
   type:
   - '&7&oDaudzbloks'
 ROCKET_TIER_TWO:
-  name: '&4Ķīmiskā raķete, 2. līmenis'
+  name: 'Ķīmiskā raķete, 2. līmenis'
   stats:
   - '&7Degvielas ietilpība: 100'
   - '&7Kravas ietilpība: 18'
   type:
   - '&7&oDaudzbloks'
 SPACE_GRADE_PLATE:
-  name: '&fKosmosa klases plāksne'
+  name: 'Kosmosa klases plāksne'
   type:
   - '&7&oSastāvdaļa'
 SPACE_HEATER_1:
   description:
   - '&7Pasīvi sasilda apkārtējo apgabalu, samazinot aukstuma iedarbību, kamēr ir darbināts'
-  name: '&6Kosmosa sildītājs I'
+  name: 'Kosmosa sildītājs I'
   stats:
   - '&7Efekts: Aukstums'
   - '&7Aizsardzība: 2'
@@ -511,7 +511,7 @@ SPACE_HEATER_1:
 SPACE_HEATER_2:
   description:
   - '&7Pasīvi sasilda apkārtējo apgabalu, samazinot aukstuma iedarbību, kamēr ir darbināts'
-  name: '&6Kosmosa sildītājs II'
+  name: 'Kosmosa sildītājs II'
   stats:
   - '&7Efekts: Aukstums'
   - '&7Aizsardzība: 4'
@@ -523,7 +523,7 @@ SPACE_HEATER_2:
 SPACE_HEATER_3:
   description:
   - '&7Pasīvi sasilda apkārtējo apgabalu, samazinot aukstuma iedarbību, kamēr ir darbināts'
-  name: '&6Kosmosa sildītājs III'
+  name: 'Kosmosa sildītājs III'
   stats:
   - '&7Efekts: Aukstums'
   - '&7Aizsardzība: 6'
@@ -535,19 +535,19 @@ SPACE_HEATER_3:
 SPACE_SUIT_BOOTS:
   description:
   - '&7Pamata kosmosa tērpa zābaki'
-  name: '&fKosmosa tērpa zābaki'
+  name: 'Kosmosa tērpa zābaki'
   type:
   - '&7&oBruņas'
 SPACE_SUIT_CHEST:
   description:
   - '&7Pamata kosmosa tērpa krūšu bruņas'
-  name: '&fKosmosa tērpa krūšu bruņas'
+  name: 'Kosmosa tērpa krūšu bruņas'
   type:
   - '&7&oBruņas'
 SPACE_SUIT_HELMET:
   description:
   - '&7Pamata kosmosa tērpa ķivere'
-  name: '&fKosmosa tērpa ķivere'
+  name: 'Kosmosa tērpa ķivere'
   type:
   - '&7&oBruņas'
   usage:
@@ -555,60 +555,60 @@ SPACE_SUIT_HELMET:
 SPACE_SUIT_PANTS:
   description:
   - '&7Pamata kosmosa tērpa bikses'
-  name: '&fKosmosa tērpa bikses'
+  name: 'Kosmosa tērpa bikses'
   type:
   - '&7&oBruņas'
 SPACE_SUIT_UPGRADER:
   description:
   - '&7Pievieno uzlabojumus tavam kosmosa tērpam'
-  name: '&fKosmosa tērpa uzlabotājs'
+  name: 'Kosmosa tērpa uzlabotājs'
   stats:
   - '&8⇨ &e⚡ &7200 J/s'
   - '&8⇨ &b⚡ &7Ātrums: &b1.0x'
   type:
   - '&7&oMašīna'
 SPARK_PLUG:
-  name: '&fAizdedzes svece'
+  name: 'Aizdedzes svece'
   type:
   - '&7&oSastāvdaļa'
 SPARK_PLUG_2:
-  name: '&fAizdedzes svece Mk 2'
+  name: 'Aizdedzes svece Mk 2'
   type:
   - '&7&oSastāvdaļa'
 STARGATE_CONTROLLER:
   description:
   - '&7Izmanto zvaigžņu vārtu vadīšanai'
-  name: '&9Zvaigžņu vārtu kontrolieris'
+  name: 'Zvaigžņu vārtu kontrolieris'
   type:
   - '&7&oDaudzbloks'
 STARGATE_RING:
   description:
   - '&7Izmanto zvaigžņu vārtu būvēšanai'
-  name: '&9Zvaigžņu vārtu gredzens'
+  name: 'Zvaigžņu vārtu gredzens'
   type:
   - '&7&oDaudzbloks'
 SULFUR_BLOCK:
-  name: '&6Sēra bloks'
+  name: 'Sēra bloks'
   type:
   - '&7&oResurss'
 SUPER_FAN:
   description:
   - '&7Novieto to blakus blokam, kam vajadzīgs'
   - '&7noslēgts apgabals, lai paplašinātu rādiusu par 15%'
-  name: '&7Super ventilators'
+  name: 'Super ventilators'
   type:
   - '&7&oDažādi'
 TECHNOLOGICAL_SALVAGER:
   description:
   - '&7Atgūst visu atgūstamo no relikvijām'
-  name: '&fTehnoloģiju atgūtājs'
+  name: 'Tehnoloģiju atgūtājs'
   stats:
   - '&8⇨ &e⚡ &764 J/s'
   - '&8⇨ &e⚡ &764 J buferis'
   type:
   - '&7&oMašīna'
 TUNGSTEN_CARBIDE:
-  name: '&7Volframa karbīds'
+  name: 'Volframa karbīds'
   type:
   - '&7&oResurss'
 TUNGSTEN_INGOT:
@@ -616,15 +616,15 @@ TUNGSTEN_INGOT:
   - '&7Izturīgs metāls, ko iegūst vai nu,'
   - '&7dodot marsiešiem pastiprinātas plāksnes, vai'
   - '&7kausējot nokritušus meteorus'
-  name: '&bVolframa lietnis'
+  name: 'Volframa lietnis'
   type:
   - '&7&oResurss'
 ULTRA_DUTY_SHEET:
-  name: '&fUltraizturīga loksne'
+  name: 'Ultraizturīga loksne'
   type:
   - '&7&oSastāvdaļa'
 VENTSTONE:
-  name: '&6Ventakmens'
+  name: 'Ventakmens'
   type:
   - '&7&oResurss'
 VOLCANIC_INGOT:
@@ -632,6 +632,6 @@ VOLCANIC_INGOT:
   - '&7Kalti dziļumos vistuvākajā vietā,'
   - '&7ko pazīstam kā elli, vulkāniskie lietņi'
   - '&7ir vērtīga prece'
-  name: '&4Vulkāniskais lietnis'
+  name: 'Vulkāniskais lietnis'
   type:
   - '&7&oResurss'

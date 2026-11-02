@@ -1,74 +1,74 @@
 ADVANCED_PROCESSING_UNIT:
-  name: '&4Napredna procesorska jedinica'
+  name: 'Napredna procesorska jedinica'
   type:
   - '&7&oKomponenta'
 AIR_FILTER:
-  name: '&fFiltar'
+  name: 'Filtar'
   type:
   - '&7&oKomponenta'
 ALUMINUM_COMPOSITE:
   description:
   - '&7Nikad nećeš pogoditi koliko nam je trebalo'
   - '&7da imenujemo ovaj materijal'
-  name: '&fAluminijski kompozit'
+  name: 'Aluminijski kompozit'
   type:
   - '&7&oKomponenta'
 ALUMINUM_COMPOSITE_SHEET:
-  name: '&fAluminijski kompozitni lim'
+  name: 'Aluminijski kompozitni lim'
   type:
   - '&7&oKomponenta'
 ASSEMBLY_TABLE:
   description:
   - '&7Koristi se za izradu mnogih stvari'
-  name: '&fStol za sastavljanje'
+  name: 'Stol za sastavljanje'
   stats:
   - '&8⇨ &e⚡ &72048 J/izrada'
   type:
   - '&7&oStroj'
 ATMOSPHERIC_GAS_AMMONIA:
-  name: '&fPlinski spremnik amonijaka'
+  name: 'Plinski spremnik amonijaka'
   type:
   - '&7&oResurs'
 ATMOSPHERIC_GAS_ARGON:
-  name: '&fPlinski spremnik argona'
+  name: 'Plinski spremnik argona'
   type:
   - '&7&oResurs'
 ATMOSPHERIC_GAS_CARBON_DIOXIDE:
-  name: '&fPlinski spremnik ugljikova dioksida'
+  name: 'Plinski spremnik ugljikova dioksida'
   type:
   - '&7&oResurs'
 ATMOSPHERIC_GAS_HELIUM:
-  name: '&fPlinski spremnik helija'
+  name: 'Plinski spremnik helija'
   type:
   - '&7&oResurs'
 ATMOSPHERIC_GAS_HYDROCARBONS:
-  name: '&fPlinski spremnik ugljikovodika'
+  name: 'Plinski spremnik ugljikovodika'
   type:
   - '&7&oResurs'
 ATMOSPHERIC_GAS_HYDROGEN:
-  name: '&fPlinski spremnik vodika'
+  name: 'Plinski spremnik vodika'
   type:
   - '&7&oResurs'
 ATMOSPHERIC_GAS_METHANE:
-  name: '&fPlinski spremnik metana'
+  name: 'Plinski spremnik metana'
   type:
   - '&7&oResurs'
 ATMOSPHERIC_GAS_NITROGEN:
-  name: '&fPlinski spremnik dušika'
+  name: 'Plinski spremnik dušika'
   type:
   - '&7&oResurs'
 ATMOSPHERIC_GAS_OXYGEN:
-  name: '&fPlinski spremnik kisika'
+  name: 'Plinski spremnik kisika'
   type:
   - '&7&oResurs'
 ATMOSPHERIC_GAS_WATER:
-  name: '&fPlinski spremnik vode'
+  name: 'Plinski spremnik vode'
   type:
   - '&7&oResurs'
 ATMOSPHERIC_HARVESTER:
   description:
   - '&7Sakuplja plinove iz atmosfere'
-  name: '&fAtmosferski sakupljač'
+  name: 'Atmosferski sakupljač'
   stats:
   - '&8⇨ &e⚡ &764 J/s'
   - '&8⇨ &e⚡ &7128 J spremnik'
@@ -78,24 +78,24 @@ AUTOMATIC_DOOR:
   description:
   - '&7Automatski postavlja i uklanja blokove unutra'
   - '&7kad mu priđeš ili se udaljiš'
-  name: '&fAutomatska vrata'
+  name: 'Automatska vrata'
   type:
   - '&7&oStroj'
 BLISTERING_VOLCANIC_INGOT:
-  name: '&6Užarena vulkanska poluga'
+  name: 'Užarena vulkanska poluga'
   type:
   - '&7&oResurs'
 BROKEN_SOLAR_PANEL_RELIC:
   description:
   - '&7Acolp anralos arats olrv'
-  name: '&7Relikvija: Acolp Anralos Anejlmols'
+  name: 'Relikvija: Acolp Anralos Anejlmols'
   type:
   - '&7&oRazno'
 CHEMICAL_REACTOR:
   description:
   - '&7Spaja kemikalije u reakciji'
   - '&7kako bi stvorio nove'
-  name: '&fKemijski reaktor'
+  name: 'Kemijski reaktor'
   stats:
   - '&8⇨ &e⚡ &7256 J/s'
   - '&8⇨ &e⚡ &7512 J spremnik'
@@ -104,7 +104,7 @@ CHEMICAL_REACTOR:
 CIRCUIT_PRESS:
   description:
   - '&7Stvara sklopove'
-  name: '&fPreša za sklopove'
+  name: 'Preša za sklopove'
   stats:
   - '&8⇨ &e⚡ &7512 J spremnik'
   - '&8⇨ &e⚡ &7256 J/s'
@@ -113,20 +113,20 @@ CIRCUIT_PRESS:
 COLD_RESISTANCE_UPGRADE:
   description:
   - '&8Dodaj svemirskom odijelu za veću otpornost na hladnoću'
-  name: '&7Nadogradnja otpornosti na hladnoću'
+  name: 'Nadogradnja otpornosti na hladnoću'
   type:
   - '&7&oKomponenta'
 COMPUTER_RELIC:
   description:
   - '&7Alanucar hincibo do ezrb ogonm'
   - '&7enucarzi itajlvabo ugom alanucar antnavk'
-  name: '&fRelikvija: Olanucar Ontnavk'
+  name: 'Relikvija: Olanucar Ontnavk'
   type:
   - '&7&oRazno'
 COOLING_UNIT_1:
   description:
   - '&7Pasivno hladi okolno područje i smanjuje izloženost toplini dok je napajana'
-  name: '&bRashladna jedinica I'
+  name: 'Rashladna jedinica I'
   stats:
   - '&7Učinak: Toplina'
   - '&7Zaštita: 2'
@@ -138,7 +138,7 @@ COOLING_UNIT_1:
 COOLING_UNIT_2:
   description:
   - '&7Pasivno hladi okolno područje i smanjuje izloženost toplini dok je napajana'
-  name: '&bRashladna jedinica II'
+  name: 'Rashladna jedinica II'
   stats:
   - '&7Učinak: Toplina'
   - '&7Zaštita: 4'
@@ -150,7 +150,7 @@ COOLING_UNIT_2:
 COOLING_UNIT_3:
   description:
   - '&7Pasivno hladi okolno područje i smanjuje izloženost toplini dok je napajana'
-  name: '&bRashladna jedinica III'
+  name: 'Rashladna jedinica III'
   stats:
   - '&7Učinak: Toplina'
   - '&7Zaštita: 6'
@@ -163,78 +163,78 @@ DIAMOND_ANVIL:
   description:
   - '&7Komprimira materijal tako snažno'
   - '&7da postane nešto posve drugo'
-  name: '&fDijamantni nakovanj'
+  name: 'Dijamantni nakovanj'
   stats:
   - '&8⇨ &e⚡ &71024 J/s'
   - '&8⇨ &e⚡ &72048 J spremnik'
   type:
   - '&7&oStroj'
 DIAMOND_ANVIL_CELL:
-  name: '&bĆelija s dijamantnim nakovnjem'
+  name: 'Ćelija s dijamantnim nakovnjem'
   type:
   - '&7&oKomponenta'
 DIAMOND_CIRCUIT:
-  name: '&7Dijamantni sklop'
+  name: 'Dijamantni sklop'
   type:
   - '&7&oKomponenta'
 DRY_ICE:
-  name: '&bSuhi led'
+  name: 'Suhi led'
   type:
   - '&7&oResurs'
 ELECTROLYZER:
   description:
   - '&7Strujom rastavlja'
   - '&7kemikalije na njihove sastojke'
-  name: '&fElektrolizator'
+  name: 'Elektrolizator'
   stats:
   - '&8⇨ &e⚡ &7256 J/s'
   - '&8⇨ &e⚡ &7512 J spremnik'
   type:
   - '&7&oStroj'
 ENDER_BLOCK:
-  name: '&3Ender blok'
+  name: 'Ender blok'
   type:
   - '&7&oKomponenta'
 ENGINE_RELIC:
   description:
   - '&7Dejirpan dorb oaterkop ib okak'
   - '&7amuukav ujigrene itsirok rotom javo'
-  name: '&fRelikvija: Rotom Iksmuukav'
+  name: 'Relikvija: Rotom Iksmuukav'
   type:
   - '&7&oRazno'
 ENVIRONMENTAL_FORCEFIELD_GENERATOR:
   description:
   - '&7Proizvodi silno polje koje sprječava zrak'
   - '&7da prolazi, ali propušta bića'
-  name: '&fGenerator okolišnog silnog polja'
+  name: 'Generator okolišnog silnog polja'
   type:
   - '&7&oStroj'
 FALLEN_METEOR:
   description:
   - '&7Ovi meteori sadrže volfram'
-  name: '&4Pali meteor'
+  name: 'Pali meteor'
   type:
   - '&7&oResurs'
 FALLEN_SATELLITE_RELIC:
   description:
   - '&7Aben s oap ej ijok tiletas'
-  name: '&7Relikvija: Tiletas Ilap'
+  name: 'Relikvija: Tiletas Ilap'
   type:
   - '&7&oRazno'
 FAN_BLADE:
-  name: '&fLopatica ventilatora'
+  name: 'Lopatica ventilatora'
   type:
   - '&7&oKomponenta'
 FUEL_TANK:
-  name: '&6Spremnik goriva'
+  name: 'Spremnik goriva'
   type:
   - '&7&oKomponenta'
 FUEL_TANK_2:
-  name: '&6Spremnik goriva Mk 2'
+  name: 'Spremnik goriva Mk 2'
   type:
   - '&7&oKomponenta'
 FUSION_PELLET:
-  name: '&fFuzijska peleta'
+  name: 'Fuzijska peleta'
   type:
   - '&7&oKomponenta'
 FUSION_REACTOR:
@@ -242,34 +242,34 @@ FUSION_REACTOR:
   - '&7Laserima stapa pelete helija-3'
   - '&7i pritom stvara kitovski mnogo energije'
   - '&7u tom procesu'
-  name: '&fFuzijski reaktor'
+  name: 'Fuzijski reaktor'
   stats:
   - '&8⇨ &e⚡ &765536 J/s'
   - '&8⇨ &e⚡ &765536 J spremnik'
   type:
   - '&7&oGenerator'
 GLOWSTONE_CIRCUIT:
-  name: '&7Glowstone sklop'
+  name: 'Glowstone sklop'
   type:
   - '&7&oKomponenta'
 GOLD_FOIL:
-  name: '&6Zlatna folija'
+  name: 'Zlatna folija'
   type:
   - '&7&oKomponenta'
 HEAT_RESISTANCE_UPGRADE:
   description:
   - '&8Dodaj svemirskom odijelu za veću otpornost na toplinu'
-  name: '&7Nadogradnja otpornosti na toplinu'
+  name: 'Nadogradnja otpornosti na toplinu'
   type:
   - '&7&oKomponenta'
 HEAVY_DUTY_SHEET:
-  name: '&fLim visoke izdržljivosti'
+  name: 'Lim visoke izdržljivosti'
   type:
   - '&7&oKomponenta'
 ION_DISPERSER_1:
   description:
   - '&7Pasivno raspršuje radijaciju u okolnom području dok je napajan'
-  name: '&fIonski raspršivač I'
+  name: 'Ionski raspršivač I'
   stats:
   - '&7Učinak: Radijacija'
   - '&7Zaštita: 2'
@@ -281,7 +281,7 @@ ION_DISPERSER_1:
 ION_DISPERSER_2:
   description:
   - '&7Pasivno raspršuje radijaciju u okolnom području dok je napajan'
-  name: '&fIonski raspršivač II'
+  name: 'Ionski raspršivač II'
   stats:
   - '&7Učinak: Radijacija'
   - '&7Zaštita: 4'
@@ -291,7 +291,7 @@ ION_DISPERSER_2:
   type:
   - '&7&oStroj'
 ION_ENGINE:
-  name: '&bIonski motor'
+  name: 'Ionski motor'
   type:
   - '&7&oKomponenta'
 ION_ROCKET:
@@ -299,7 +299,7 @@ ION_ROCKET:
   - '&7Koristi poseban motor koji'
   - '&7izbacuje ione velikom brzinom, dajući'
   - '&7iznimnu učinkovitost goriva'
-  name: '&bIonska raketa'
+  name: 'Ionska raketa'
   stats:
   - '&7Kapacitet goriva: 500'
   - '&7Kapacitet tereta: 18'
@@ -312,29 +312,29 @@ LANDING_HATCH:
   - '&7najviši blok ispod njega. Smatra'
   - '&7se neprobojnim za zrak'
   - '&7pa se njime mogu brtviti prostori'
-  name: '&fSletni otvor'
+  name: 'Sletni otvor'
   type:
   - '&7&oRazno'
 LAPIS_CIRCUIT:
-  name: '&7Lapis sklop'
+  name: 'Lapis sklop'
   type:
   - '&7&oKomponenta'
 LASERITE:
-  name: '&cLaserit'
+  name: 'Laserit'
   type:
   - '&7&oResurs'
 LASERITE_DUST:
   description:
   - '&7Ponestaje mi imena'
-  name: '&cLaseritni prah'
+  name: 'Laseritni prah'
   type:
   - '&7&oResurs'
 LASERITE_ORE:
-  name: '&cLaseritna ruda'
+  name: 'Laseritna ruda'
   type:
   - '&7&oResurs'
 LAUNCH_PAD_CORE:
-  name: '&fJezgra lansirne podloge'
+  name: 'Jezgra lansirne podloge'
   type:
   - '&7&oVišeblok'
   usage:
@@ -343,36 +343,36 @@ LAUNCH_PAD_CORE:
 LAUNCH_PAD_FLOOR:
   description:
   - '&7Koristi se za izgradnju lansirne podloge'
-  name: '&fPod lansirne podloge'
+  name: 'Pod lansirne podloge'
   type:
   - '&7&oVišeblok'
 LIFE_SUPPORT_MODULE:
-  name: '&4Modul za održavanje života'
+  name: 'Modul za održavanje života'
   type:
   - '&7&oKomponenta'
 LUNAR_GLASS:
   description:
   - '&7Iz nekog razloga dodavanje Mjesečeva praha'
   - '&7staklu čini ga bistrijim...'
-  name: '&fMjesečevo staklo'
+  name: 'Mjesečevo staklo'
   type:
   - '&7&oKomponenta'
 MARS_DUST:
-  name: '&cMarsovski prah'
+  name: 'Marsovski prah'
   type:
   - '&7&oResurs'
 MARS_ROCK:
-  name: '&cMarsovski kamen'
+  name: 'Marsovski kamen'
   type:
   - '&7&oResurs'
 METHANE_ICE:
-  name: '&bMetanski led'
+  name: 'Metanski led'
   type:
   - '&7&oResurs'
 MOON_CHEESE:
   description:
   - '&7Fuj'
-  name: '&6Mjesečev sir'
+  name: 'Mjesečev sir'
   stats:
   - '&7Obnavlja &b2 &7gladi'
   - '&7Obnavlja &b2.0 &7zasićenosti'
@@ -381,25 +381,25 @@ MOON_CHEESE:
   usage:
   - '&7Postavi za jelo'
 MOON_DUST:
-  name: '&7Mjesečev prah'
+  name: 'Mjesečev prah'
   type:
   - '&7&oResurs'
 MOON_ROCK:
-  name: '&7Mjesečev kamen'
+  name: 'Mjesečev kamen'
   type:
   - '&7&oResurs'
 MUNPOWDER:
   description:
   - '&7Barut Mjeseca'
-  name: '&7Mjesečev barut'
+  name: 'Mjesečev barut'
   type:
   - '&7&oResurs'
 NOSE_CONE:
-  name: '&fNosni stožac'
+  name: 'Nosni stožac'
   type:
   - '&7&oKomponenta'
 NOZZLE:
-  name: '&fMlaznica'
+  name: 'Mlaznica'
   type:
   - '&7&oKomponenta'
 OBSERVATORY:
@@ -407,26 +407,26 @@ OBSERVATORY:
   - '&7Omogućuje ti otkrivanje osnovnih podataka o'
   - '&7svijetu na daljinu. Radi samo na svjetovima'
   - '&7bližima od 0.25 ly (2,365,200,000,000 km)'
-  name: '&fZvjezdarnica'
+  name: 'Zvjezdarnica'
   type:
   - '&7&oNaprava'
 OXYGEN_FILLER:
   description:
   - '&7Puni svemirska odijela kisikom'
-  name: '&fPunjač kisika'
+  name: 'Punjač kisika'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   - '&8⇨ &b⚡ &7Brzina: &b1.0x'
   type:
   - '&7&oStroj'
 OXYGEN_REGENERATOR:
-  name: '&bRegenerator kisika'
+  name: 'Regenerator kisika'
   type:
   - '&7&oKomponenta'
 OXYGEN_SEALER:
   description:
   - '&7Puni zabrtvljeno područje kisikom'
-  name: '&fBrtvilo za kisik'
+  name: 'Brtvilo za kisik'
   stats:
   - '&7Domet: 1000 blokova'
   type:
@@ -435,71 +435,71 @@ PLANETARY_ANALYZER:
   description:
   - '&7Omogućuje ti otkrivanje naprednih podataka'
   - '&7o trenutnom planetu'
-  name: '&fPlanetarni analizator'
+  name: 'Planetarni analizator'
   type:
   - '&7&oNaprava'
 RADIATION_RESISTANCE_UPGRADE:
   description:
   - '&8Dodaj svemirskom odijelu za veću otpornost na radijaciju'
-  name: '&7Nadogradnja otpornosti na radijaciju'
+  name: 'Nadogradnja otpornosti na radijaciju'
   type:
   - '&7&oKomponenta'
 REACTOR_RELIC:
   description:
   - '&7?Agec zi in itipukirp ezom'
   - '&7ajigrene es ad oaker ib okt'
-  name: '&fRelikvija: Rotareneg Incirtkele Iksmuukav'
+  name: 'Relikvija: Rotareneg Incirtkele Iksmuukav'
   type:
   - '&7&oRazno'
 REDSTONE_CIRCUIT:
-  name: '&7Redstone sklop'
+  name: 'Redstone sklop'
   type:
   - '&7&oKomponenta'
 REINFORCED_CHANNEL:
-  name: '&fOjačani kanal'
+  name: 'Ojačani kanal'
   type:
   - '&7&oKomponenta'
 ROCKET_ENGINE:
-  name: '&fRaketni motor'
+  name: 'Raketni motor'
   type:
   - '&7&oKomponenta'
 ROCKET_ENGINE_2:
-  name: '&fRaketni motor Mk 2'
+  name: 'Raketni motor Mk 2'
   type:
   - '&7&oKomponenta'
 ROCKET_ENGINE_3:
-  name: '&fRaketni motor Mk 3'
+  name: 'Raketni motor Mk 3'
   type:
   - '&7&oKomponenta'
 ROCKET_TIER_ONE:
-  name: '&4Kemijska raketa stupnja 1'
+  name: 'Kemijska raketa stupnja 1'
   stats:
   - '&7Kapacitet goriva: 10'
   - '&7Kapacitet tereta: 9'
   type:
   - '&7&oVišeblok'
 ROCKET_TIER_THREE:
-  name: '&4Kemijska raketa stupnja 3'
+  name: 'Kemijska raketa stupnja 3'
   stats:
   - '&7Kapacitet goriva: 500'
   - '&7Kapacitet tereta: 36'
   type:
   - '&7&oVišeblok'
 ROCKET_TIER_TWO:
-  name: '&4Kemijska raketa stupnja 2'
+  name: 'Kemijska raketa stupnja 2'
   stats:
   - '&7Kapacitet goriva: 100'
   - '&7Kapacitet tereta: 18'
   type:
   - '&7&oVišeblok'
 SPACE_GRADE_PLATE:
-  name: '&fPloča svemirske klase'
+  name: 'Ploča svemirske klase'
   type:
   - '&7&oKomponenta'
 SPACE_HEATER_1:
   description:
   - '&7Pasivno grije okolno područje i smanjuje izloženost hladnoći dok je napajana'
-  name: '&6Svemirska grijalica I'
+  name: 'Svemirska grijalica I'
   stats:
   - '&7Učinak: Hladnoća'
   - '&7Zaštita: 2'
@@ -511,7 +511,7 @@ SPACE_HEATER_1:
 SPACE_HEATER_2:
   description:
   - '&7Pasivno grije okolno područje i smanjuje izloženost hladnoći dok je napajana'
-  name: '&6Svemirska grijalica II'
+  name: 'Svemirska grijalica II'
   stats:
   - '&7Učinak: Hladnoća'
   - '&7Zaštita: 4'
@@ -523,7 +523,7 @@ SPACE_HEATER_2:
 SPACE_HEATER_3:
   description:
   - '&7Pasivno grije okolno područje i smanjuje izloženost hladnoći dok je napajana'
-  name: '&6Svemirska grijalica III'
+  name: 'Svemirska grijalica III'
   stats:
   - '&7Učinak: Hladnoća'
   - '&7Zaštita: 6'
@@ -535,19 +535,19 @@ SPACE_HEATER_3:
 SPACE_SUIT_BOOTS:
   description:
   - '&7Osnovne čizme svemirskog odijela'
-  name: '&fČizme svemirskog odijela'
+  name: 'Čizme svemirskog odijela'
   type:
   - '&7&oOklop'
 SPACE_SUIT_CHEST:
   description:
   - '&7Osnovni oklop za prsa svemirskog odijela'
-  name: '&fOklop za prsa svemirskog odijela'
+  name: 'Oklop za prsa svemirskog odijela'
   type:
   - '&7&oOklop'
 SPACE_SUIT_HELMET:
   description:
   - '&7Osnovna kaciga svemirskog odijela'
-  name: '&fKaciga svemirskog odijela'
+  name: 'Kaciga svemirskog odijela'
   type:
   - '&7&oOklop'
   usage:
@@ -555,60 +555,60 @@ SPACE_SUIT_HELMET:
 SPACE_SUIT_PANTS:
   description:
   - '&7Osnovne hlače svemirskog odijela'
-  name: '&fHlače svemirskog odijela'
+  name: 'Hlače svemirskog odijela'
   type:
   - '&7&oOklop'
 SPACE_SUIT_UPGRADER:
   description:
   - '&7Dodaje nadogradnje tvojem svemirskom odijelu'
-  name: '&fNadograđivač svemirskog odijela'
+  name: 'Nadograđivač svemirskog odijela'
   stats:
   - '&8⇨ &e⚡ &7200 J/s'
   - '&8⇨ &b⚡ &7Brzina: &b1.0x'
   type:
   - '&7&oStroj'
 SPARK_PLUG:
-  name: '&fSvjećica'
+  name: 'Svjećica'
   type:
   - '&7&oKomponenta'
 SPARK_PLUG_2:
-  name: '&fSvjećica Mk 2'
+  name: 'Svjećica Mk 2'
   type:
   - '&7&oKomponenta'
 STARGATE_CONTROLLER:
   description:
   - '&7Koristi se za upravljanje zvjezdanim vratima'
-  name: '&9Kontroler zvjezdanih vrata'
+  name: 'Kontroler zvjezdanih vrata'
   type:
   - '&7&oVišeblok'
 STARGATE_RING:
   description:
   - '&7Koristi se za izgradnju zvjezdanih vrata'
-  name: '&9Prsten zvjezdanih vrata'
+  name: 'Prsten zvjezdanih vrata'
   type:
   - '&7&oVišeblok'
 SULFUR_BLOCK:
-  name: '&6Blok sumpora'
+  name: 'Blok sumpora'
   type:
   - '&7&oResurs'
 SUPER_FAN:
   description:
   - '&7Postavi ovo uz blok kojemu treba'
   - '&7zabrtvljeno područje da povećaš domet za 15%'
-  name: '&7Super ventilator'
+  name: 'Super ventilator'
   type:
   - '&7&oRazno'
 TECHNOLOGICAL_SALVAGER:
   description:
   - '&7Oporabljuje sve upotrebljivo iz relikvija'
-  name: '&fTehnološki oporabljivač'
+  name: 'Tehnološki oporabljivač'
   stats:
   - '&8⇨ &e⚡ &764 J/s'
   - '&8⇨ &e⚡ &764 J spremnik'
   type:
   - '&7&oStroj'
 TUNGSTEN_CARBIDE:
-  name: '&7Volframov karbid'
+  name: 'Volframov karbid'
   type:
   - '&7&oResurs'
 TUNGSTEN_INGOT:
@@ -616,15 +616,15 @@ TUNGSTEN_INGOT:
   - '&7Čvrst metal koji se dobiva davanjem'
   - '&7ojačanih ploča Marsovcima ili'
   - '&7taljenjem palih meteora'
-  name: '&bVolframova poluga'
+  name: 'Volframova poluga'
   type:
   - '&7&oResurs'
 ULTRA_DUTY_SHEET:
-  name: '&fLim iznimne izdržljivosti'
+  name: 'Lim iznimne izdržljivosti'
   type:
   - '&7&oKomponenta'
 VENTSTONE:
-  name: '&6Odušni kamen'
+  name: 'Odušni kamen'
   type:
   - '&7&oResurs'
 VOLCANIC_INGOT:
@@ -632,6 +632,6 @@ VOLCANIC_INGOT:
   - '&7Kovane u dubinama onoga najbližeg'
   - '&7što poznajemo kao Pakao, vulkanske poluge'
   - '&7dragocjena su roba'
-  name: '&4Vulkanska poluga'
+  name: 'Vulkanska poluga'
   type:
   - '&7&oResurs'

@@ -1,74 +1,74 @@
 ADVANCED_PROCESSING_UNIT:
-  name: '&4Unita di elaborazione avanzata'
+  name: 'Unita di elaborazione avanzata'
   type:
   - '&7&oComponente'
 AIR_FILTER:
-  name: '&fFiltro'
+  name: 'Filtro'
   type:
   - '&7&oComponente'
 ALUMINUM_COMPOSITE:
   description:
   - '&7Non indovinerai mai quanto ci abbiamo messo'
   - '&7a dare un nome a questo materiale'
-  name: '&fComposito di alluminio'
+  name: 'Composito di alluminio'
   type:
   - '&7&oComponente'
 ALUMINUM_COMPOSITE_SHEET:
-  name: '&fLastra di composito di alluminio'
+  name: 'Lastra di composito di alluminio'
   type:
   - '&7&oComponente'
 ASSEMBLY_TABLE:
   description:
   - '&7Usato per costruire molte cose'
-  name: '&fTavolo di assemblaggio'
+  name: 'Tavolo di assemblaggio'
   stats:
   - '&8⇨ &e⚡ &72048 J/Fabbricazione'
   type:
   - '&7&oMacchina'
 ATMOSPHERIC_GAS_AMMONIA:
-  name: '&fBombola di ammoniaca'
+  name: 'Bombola di ammoniaca'
   type:
   - '&7&oRisorsa'
 ATMOSPHERIC_GAS_ARGON:
-  name: '&fBombola di argon'
+  name: 'Bombola di argon'
   type:
   - '&7&oRisorsa'
 ATMOSPHERIC_GAS_CARBON_DIOXIDE:
-  name: '&fBombola di anidride carbonica'
+  name: 'Bombola di anidride carbonica'
   type:
   - '&7&oRisorsa'
 ATMOSPHERIC_GAS_HELIUM:
-  name: '&fBombola di elio'
+  name: 'Bombola di elio'
   type:
   - '&7&oRisorsa'
 ATMOSPHERIC_GAS_HYDROCARBONS:
-  name: '&fBombola di idrocarburi'
+  name: 'Bombola di idrocarburi'
   type:
   - '&7&oRisorsa'
 ATMOSPHERIC_GAS_HYDROGEN:
-  name: '&fBombola di idrogeno'
+  name: 'Bombola di idrogeno'
   type:
   - '&7&oRisorsa'
 ATMOSPHERIC_GAS_METHANE:
-  name: '&fBombola di metano'
+  name: 'Bombola di metano'
   type:
   - '&7&oRisorsa'
 ATMOSPHERIC_GAS_NITROGEN:
-  name: '&fBombola di azoto'
+  name: 'Bombola di azoto'
   type:
   - '&7&oRisorsa'
 ATMOSPHERIC_GAS_OXYGEN:
-  name: '&fBombola di ossigeno'
+  name: 'Bombola di ossigeno'
   type:
   - '&7&oRisorsa'
 ATMOSPHERIC_GAS_WATER:
-  name: '&fBombola di acqua'
+  name: 'Bombola di acqua'
   type:
   - '&7&oRisorsa'
 ATMOSPHERIC_HARVESTER:
   description:
   - '&7Raccoglie gas dall''atmosfera'
-  name: '&fRaccoglitore atmosferico'
+  name: 'Raccoglitore atmosferico'
   stats:
   - '&8⇨ &e⚡ &764 J/s'
   - '&8⇨ &e⚡ &7128 J di Buffer'
@@ -78,24 +78,24 @@ AUTOMATIC_DOOR:
   description:
   - '&7Posiziona/rimuove automaticamente i blocchi al suo interno'
   - '&7quando ti avvicini o ti allontani'
-  name: '&fPorta automatica'
+  name: 'Porta automatica'
   type:
   - '&7&oMacchina'
 BLISTERING_VOLCANIC_INGOT:
-  name: '&6Lingotto vulcanico rovente'
+  name: 'Lingotto vulcanico rovente'
   type:
   - '&7&oRisorsa'
 BROKEN_SOLAR_PANEL_RELIC:
   description:
   - '&7Oihccev otlom eralos ollennap nu'
-  name: '&7Reliquia: ''Lenap Ayanhcenlos Ayanamolop'
+  name: 'Reliquia: ''Lenap Ayanhcenlos Ayanamolop'
   type:
   - '&7&oVarie'
 CHEMICAL_REACTOR:
   description:
   - '&7Fa reagire le sostanze chimiche tra loro'
   - '&7per crearne di nuove'
-  name: '&fReattore chimico'
+  name: 'Reattore chimico'
   stats:
   - '&8⇨ &e⚡ &7256 J/s'
   - '&8⇨ &e⚡ &7512 J di Buffer'
@@ -104,7 +104,7 @@ CHEMICAL_REACTOR:
 CIRCUIT_PRESS:
   description:
   - '&7Crea circuiti'
-  name: '&fPressa per circuiti'
+  name: 'Pressa per circuiti'
   stats:
   - '&8⇨ &e⚡ &7512 J di Buffer'
   - '&8⇨ &e⚡ &7256 J/s'
@@ -113,20 +113,20 @@ CIRCUIT_PRESS:
 COLD_RESISTANCE_UPGRADE:
   description:
   - '&8Aggiungilo alla tua tuta spaziale per aumentare la resistenza al freddo'
-  name: '&7Potenziamento resistenza al freddo'
+  name: 'Potenziamento resistenza al freddo'
   type:
   - '&7&oComponente'
 COMPUTER_RELIC:
   description:
   - '&7Ilamron retupmoc ied icolev uip otlom'
   - '&7iloclac eraf onossop icitsitnauq retupmoc i'
-  name: '&fReliquia: Retuypmok Yyntnavk'
+  name: 'Reliquia: Retuypmok Yyntnavk'
   type:
   - '&7&oVarie'
 COOLING_UNIT_1:
   description:
   - '&7Raffredda passivamente l''area circostante, riducendo l''esposizione al calore mentre è alimentato'
-  name: '&bUnita di raffreddamento I'
+  name: 'Unita di raffreddamento I'
   stats:
   - '&7Effetto: Calore'
   - '&7Protezione: 2'
@@ -138,7 +138,7 @@ COOLING_UNIT_1:
 COOLING_UNIT_2:
   description:
   - '&7Raffredda passivamente l''area circostante, riducendo l''esposizione al calore mentre è alimentato'
-  name: '&bUnita di raffreddamento II'
+  name: 'Unita di raffreddamento II'
   stats:
   - '&7Effetto: Calore'
   - '&7Protezione: 4'
@@ -150,7 +150,7 @@ COOLING_UNIT_2:
 COOLING_UNIT_3:
   description:
   - '&7Raffredda passivamente l''area circostante, riducendo l''esposizione al calore mentre è alimentato'
-  name: '&bUnita di raffreddamento III'
+  name: 'Unita di raffreddamento III'
   stats:
   - '&7Effetto: Calore'
   - '&7Protezione: 6'
@@ -163,78 +163,78 @@ DIAMOND_ANVIL:
   description:
   - '&7Comprime il materiale così forte'
   - '&7che diventa tutta un''altra cosa'
-  name: '&fIncudine di diamante'
+  name: 'Incudine di diamante'
   stats:
   - '&8⇨ &e⚡ &71024 J/s'
   - '&8⇨ &e⚡ &72048 J di Buffer'
   type:
   - '&7&oMacchina'
 DIAMOND_ANVIL_CELL:
-  name: '&bCella a incudine di diamante'
+  name: 'Cella a incudine di diamante'
   type:
   - '&7&oComponente'
 DIAMOND_CIRCUIT:
-  name: '&7Circuito di diamante'
+  name: 'Circuito di diamante'
   type:
   - '&7&oComponente'
 DRY_ICE:
-  name: '&bGhiaccio secco'
+  name: 'Ghiaccio secco'
   type:
   - '&7&oRisorsa'
 ELECTROLYZER:
   description:
   - '&7Usa l''elettricità per scindere'
   - '&7le sostanze chimiche nei loro componenti'
-  name: '&fElettrolizzatore'
+  name: 'Elettrolizzatore'
   stats:
   - '&8⇨ &e⚡ &7256 J/s'
   - '&8⇨ &e⚡ &7512 J di Buffer'
   type:
   - '&7&oMacchina'
 ENDER_BLOCK:
-  name: '&3Blocco dell''Ender'
+  name: 'Blocco dell''Ender'
   type:
   - '&7&oComponente'
 ENGINE_RELIC:
   description:
   - '&7Itnava ni evan al eregnips rep'
   - '&7otouv li atturfs erotom otseuq'
-  name: '&fReliquia: ''Letagivd Yynmukav'
+  name: 'Reliquia: ''Letagivd Yynmukav'
   type:
   - '&7&oVarie'
 ENVIRONMENTAL_FORCEFIELD_GENERATOR:
   description:
   - '&7Produce un campo di forza che impedisce all''aria'
   - '&7di passare, ma lascia passare le entità'
-  name: '&fGeneratore di campo di forza ambientale'
+  name: 'Generatore di campo di forza ambientale'
   type:
   - '&7&oMacchina'
 FALLEN_METEOR:
   description:
   - '&7Questi meteoriti contengono Tungsteno'
-  name: '&4Meteora caduta'
+  name: 'Meteora caduta'
   type:
   - '&7&oRisorsa'
 FALLEN_SATELLITE_RELIC:
   description:
   - '&7Oleic lad eddac ehc etilletas nu'
-  name: '&7Reliquia: Kintups Yyhsdap'
+  name: 'Reliquia: Kintups Yyhsdap'
   type:
   - '&7&oVarie'
 FAN_BLADE:
-  name: '&fPala di ventola'
+  name: 'Pala di ventola'
   type:
   - '&7&oComponente'
 FUEL_TANK:
-  name: '&6Serbatoio del carburante'
+  name: 'Serbatoio del carburante'
   type:
   - '&7&oComponente'
 FUEL_TANK_2:
-  name: '&6Serbatoio del carburante Mk 2'
+  name: 'Serbatoio del carburante Mk 2'
   type:
   - '&7&oComponente'
 FUSION_PELLET:
-  name: '&fPellet di fusione'
+  name: 'Pellet di fusione'
   type:
   - '&7&oComponente'
 FUSION_REACTOR:
@@ -242,34 +242,34 @@ FUSION_REACTOR:
   - '&7Usa laser per fondere pellet di Elio-3'
   - '&7e generare un mare di energia'
   - '&7nel frattempo'
-  name: '&fReattore a fusione'
+  name: 'Reattore a fusione'
   stats:
   - '&8⇨ &e⚡ &765536 J/s'
   - '&8⇨ &e⚡ &765536 J di Buffer'
   type:
   - '&7&oGeneratore'
 GLOWSTONE_CIRCUIT:
-  name: '&7Circuito di glowstone'
+  name: 'Circuito di glowstone'
   type:
   - '&7&oComponente'
 GOLD_FOIL:
-  name: '&6Foglia d''oro'
+  name: 'Foglia d''oro'
   type:
   - '&7&oComponente'
 HEAT_RESISTANCE_UPGRADE:
   description:
   - '&8Aggiungilo alla tua tuta spaziale per aumentare la resistenza al calore'
-  name: '&7Potenziamento resistenza al calore'
+  name: 'Potenziamento resistenza al calore'
   type:
   - '&7&oComponente'
 HEAVY_DUTY_SHEET:
-  name: '&fLastra resistente'
+  name: 'Lastra resistente'
   type:
   - '&7&oComponente'
 ION_DISPERSER_1:
   description:
   - '&7Disperde passivamente le radiazioni nell''area circostante mentre è alimentato'
-  name: '&fDispersore di ioni I'
+  name: 'Dispersore di ioni I'
   stats:
   - '&7Effetto: Radiazione'
   - '&7Protezione: 2'
@@ -281,7 +281,7 @@ ION_DISPERSER_1:
 ION_DISPERSER_2:
   description:
   - '&7Disperde passivamente le radiazioni nell''area circostante mentre è alimentato'
-  name: '&fDispersore di ioni II'
+  name: 'Dispersore di ioni II'
   stats:
   - '&7Effetto: Radiazione'
   - '&7Protezione: 4'
@@ -291,7 +291,7 @@ ION_DISPERSER_2:
   type:
   - '&7&oMacchina'
 ION_ENGINE:
-  name: '&bMotore ionico'
+  name: 'Motore ionico'
   type:
   - '&7&oComponente'
 ION_ROCKET:
@@ -299,7 +299,7 @@ ION_ROCKET:
   - '&7Usa un motore specializzato che'
   - '&7espelle ioni a grande velocità, garantendo'
   - '&7un''efficienza estrema del carburante'
-  name: '&bRazzo ionico'
+  name: 'Razzo ionico'
   stats:
   - '&7Capacità Carburante: 500'
   - '&7Capacità Cargo: 18'
@@ -312,29 +312,29 @@ LANDING_HATCH:
   - '&7blocco più alto sotto di esso. È'
   - '&7considerato impenetrabile dall''aria'
   - '&7quindi può servire a sigillare gli spazi'
-  name: '&fPortello di atterraggio'
+  name: 'Portello di atterraggio'
   type:
   - '&7&oVarie'
 LAPIS_CIRCUIT:
-  name: '&7Circuito di lapis'
+  name: 'Circuito di lapis'
   type:
   - '&7&oComponente'
 LASERITE:
-  name: '&cLaserite'
+  name: 'Laserite'
   type:
   - '&7&oRisorsa'
 LASERITE_DUST:
   description:
   - '&7Sto finendo i nomi'
-  name: '&cPolvere di laserite'
+  name: 'Polvere di laserite'
   type:
   - '&7&oRisorsa'
 LASERITE_ORE:
-  name: '&cMinerale di laserite'
+  name: 'Minerale di laserite'
   type:
   - '&7&oRisorsa'
 LAUNCH_PAD_CORE:
-  name: '&fNucleo della rampa di lancio'
+  name: 'Nucleo della rampa di lancio'
   type:
   - '&7&oMultiblocco'
   usage:
@@ -343,36 +343,36 @@ LAUNCH_PAD_CORE:
 LAUNCH_PAD_FLOOR:
   description:
   - '&7Usato per costruire la Rampa di Lancio'
-  name: '&fPavimento della rampa di lancio'
+  name: 'Pavimento della rampa di lancio'
   type:
   - '&7&oMultiblocco'
 LIFE_SUPPORT_MODULE:
-  name: '&4Modulo di supporto vitale'
+  name: 'Modulo di supporto vitale'
   type:
   - '&7&oComponente'
 LUNAR_GLASS:
   description:
   - '&7Chissà perché aggiungere polvere lunare al'
   - '&7vetro lo rende più limpido...'
-  name: '&fVetro lunare'
+  name: 'Vetro lunare'
   type:
   - '&7&oComponente'
 MARS_DUST:
-  name: '&cPolvere marziana'
+  name: 'Polvere marziana'
   type:
   - '&7&oRisorsa'
 MARS_ROCK:
-  name: '&cRoccia marziana'
+  name: 'Roccia marziana'
   type:
   - '&7&oRisorsa'
 METHANE_ICE:
-  name: '&bGhiaccio di metano'
+  name: 'Ghiaccio di metano'
   type:
   - '&7&oRisorsa'
 MOON_CHEESE:
   description:
   - '&7Bleah'
-  name: '&6Formaggio lunare'
+  name: 'Formaggio lunare'
   stats:
   - '&7Ripristina &b2 &7Fame'
   - '&7Ripristina &b2.0 &7Saturazione'
@@ -381,25 +381,25 @@ MOON_CHEESE:
   usage:
   - '&7Posizionalo per mangiarlo'
 MOON_DUST:
-  name: '&7Polvere lunare'
+  name: 'Polvere lunare'
   type:
   - '&7&oRisorsa'
 MOON_ROCK:
-  name: '&7Roccia lunare'
+  name: 'Roccia lunare'
   type:
   - '&7&oRisorsa'
 MUNPOWDER:
   description:
   - '&7La polvere da sparo della luna'
-  name: '&7Polvere lunare da sparo'
+  name: 'Polvere lunare da sparo'
   type:
   - '&7&oRisorsa'
 NOSE_CONE:
-  name: '&fOgiva'
+  name: 'Ogiva'
   type:
   - '&7&oComponente'
 NOZZLE:
-  name: '&fUgello'
+  name: 'Ugello'
   type:
   - '&7&oComponente'
 OBSERVATORY:
@@ -407,26 +407,26 @@ OBSERVATORY:
   - '&7Ti permette di scoprire informazioni di base su'
   - '&7un mondo a distanza. Funziona solo su mondi'
   - '&7più vicini di 0.25 ly (2,365,200,000,000 km)'
-  name: '&fOsservatorio'
+  name: 'Osservatorio'
   type:
   - '&7&oGadget'
 OXYGEN_FILLER:
   description:
   - '&7Riempie le tute spaziali di ossigeno'
-  name: '&fRiempitore di ossigeno'
+  name: 'Riempitore di ossigeno'
   stats:
   - '&8⇨ &e⚡ &7100 J/s'
   - '&8⇨ &b⚡ &7Velocità: &b1.0x'
   type:
   - '&7&oMacchina'
 OXYGEN_REGENERATOR:
-  name: '&bRigeneratore di ossigeno'
+  name: 'Rigeneratore di ossigeno'
   type:
   - '&7&oComponente'
 OXYGEN_SEALER:
   description:
   - '&7Riempie di ossigeno un''area sigillata'
-  name: '&fSigillatore di ossigeno'
+  name: 'Sigillatore di ossigeno'
   stats:
   - '&7Portata: 1000 blocchi'
   type:
@@ -435,71 +435,71 @@ PLANETARY_ANALYZER:
   description:
   - '&7Ti permette di scoprire informazioni avanzate'
   - '&7sul pianeta attuale'
-  name: '&fAnalizzatore planetario'
+  name: 'Analizzatore planetario'
   type:
   - '&7&oGadget'
 RADIATION_RESISTANCE_UPGRADE:
   description:
   - '&8Aggiungilo alla tua tuta spaziale per aumentare la resistenza alle radiazioni'
-  name: '&7Potenziamento resistenza alle radiazioni'
+  name: 'Potenziamento resistenza alle radiazioni'
   type:
   - '&7&oComponente'
 REACTOR_RELIC:
   description:
   - '&7Allun lad aigrene ereilgoccar assop'
   - '&7is ehc otasnep iam ebberva ihc?'
-  name: '&fReliquia: Rotarenegortkele Yynmukav'
+  name: 'Reliquia: Rotarenegortkele Yynmukav'
   type:
   - '&7&oVarie'
 REDSTONE_CIRCUIT:
-  name: '&7Circuito di redstone'
+  name: 'Circuito di redstone'
   type:
   - '&7&oComponente'
 REINFORCED_CHANNEL:
-  name: '&fCanale rinforzato'
+  name: 'Canale rinforzato'
   type:
   - '&7&oComponente'
 ROCKET_ENGINE:
-  name: '&fMotore a razzo'
+  name: 'Motore a razzo'
   type:
   - '&7&oComponente'
 ROCKET_ENGINE_2:
-  name: '&fMotore a razzo Mk 2'
+  name: 'Motore a razzo Mk 2'
   type:
   - '&7&oComponente'
 ROCKET_ENGINE_3:
-  name: '&fMotore a razzo Mk 3'
+  name: 'Motore a razzo Mk 3'
   type:
   - '&7&oComponente'
 ROCKET_TIER_ONE:
-  name: '&4Razzo chimico livello 1'
+  name: 'Razzo chimico livello 1'
   stats:
   - '&7Capacità Carburante: 10'
   - '&7Capacità Cargo: 9'
   type:
   - '&7&oMultiblocco'
 ROCKET_TIER_THREE:
-  name: '&4Razzo chimico livello 3'
+  name: 'Razzo chimico livello 3'
   stats:
   - '&7Capacità Carburante: 500'
   - '&7Capacità Cargo: 36'
   type:
   - '&7&oMultiblocco'
 ROCKET_TIER_TWO:
-  name: '&4Razzo chimico livello 2'
+  name: 'Razzo chimico livello 2'
   stats:
   - '&7Capacità Carburante: 100'
   - '&7Capacità Cargo: 18'
   type:
   - '&7&oMultiblocco'
 SPACE_GRADE_PLATE:
-  name: '&fPiastra di grado spaziale'
+  name: 'Piastra di grado spaziale'
   type:
   - '&7&oComponente'
 SPACE_HEATER_1:
   description:
   - '&7Riscalda passivamente l''area circostante, riducendo l''esposizione al freddo mentre è alimentato'
-  name: '&6Riscaldatore spaziale I'
+  name: 'Riscaldatore spaziale I'
   stats:
   - '&7Effetto: Freddo'
   - '&7Protezione: 2'
@@ -511,7 +511,7 @@ SPACE_HEATER_1:
 SPACE_HEATER_2:
   description:
   - '&7Riscalda passivamente l''area circostante, riducendo l''esposizione al freddo mentre è alimentato'
-  name: '&6Riscaldatore spaziale II'
+  name: 'Riscaldatore spaziale II'
   stats:
   - '&7Effetto: Freddo'
   - '&7Protezione: 4'
@@ -523,7 +523,7 @@ SPACE_HEATER_2:
 SPACE_HEATER_3:
   description:
   - '&7Riscalda passivamente l''area circostante, riducendo l''esposizione al freddo mentre è alimentato'
-  name: '&6Riscaldatore spaziale III'
+  name: 'Riscaldatore spaziale III'
   stats:
   - '&7Effetto: Freddo'
   - '&7Protezione: 6'
@@ -535,19 +535,19 @@ SPACE_HEATER_3:
 SPACE_SUIT_BOOTS:
   description:
   - '&7Un paio di stivali base per tuta spaziale'
-  name: '&fStivali da tuta spaziale'
+  name: 'Stivali da tuta spaziale'
   type:
   - '&7&oArmatura'
 SPACE_SUIT_CHEST:
   description:
   - '&7Una corazza base per tuta spaziale'
-  name: '&fCorazza da tuta spaziale'
+  name: 'Corazza da tuta spaziale'
   type:
   - '&7&oArmatura'
 SPACE_SUIT_HELMET:
   description:
   - '&7Un elmo base per tuta spaziale'
-  name: '&fCasco da tuta spaziale'
+  name: 'Casco da tuta spaziale'
   type:
   - '&7&oArmatura'
   usage:
@@ -555,60 +555,60 @@ SPACE_SUIT_HELMET:
 SPACE_SUIT_PANTS:
   description:
   - '&7Un paio di gambali base per tuta spaziale'
-  name: '&fPantaloni da tuta spaziale'
+  name: 'Pantaloni da tuta spaziale'
   type:
   - '&7&oArmatura'
 SPACE_SUIT_UPGRADER:
   description:
   - '&7Aggiunge potenziamenti alla tua tuta spaziale'
-  name: '&fPotenziatore di tuta spaziale'
+  name: 'Potenziatore di tuta spaziale'
   stats:
   - '&8⇨ &e⚡ &7200 J/s'
   - '&8⇨ &b⚡ &7Velocità: &b1.0x'
   type:
   - '&7&oMacchina'
 SPARK_PLUG:
-  name: '&fCandela'
+  name: 'Candela'
   type:
   - '&7&oComponente'
 SPARK_PLUG_2:
-  name: '&fCandela Mk 2'
+  name: 'Candela Mk 2'
   type:
   - '&7&oComponente'
 STARGATE_CONTROLLER:
   description:
   - '&7Usato per controllare uno stargate'
-  name: '&9Controllore dello Stargate'
+  name: 'Controllore dello Stargate'
   type:
   - '&7&oMultiblocco'
 STARGATE_RING:
   description:
   - '&7Usato per costruire uno stargate'
-  name: '&9Anello dello Stargate'
+  name: 'Anello dello Stargate'
   type:
   - '&7&oMultiblocco'
 SULFUR_BLOCK:
-  name: '&6Blocco di zolfo'
+  name: 'Blocco di zolfo'
   type:
   - '&7&oRisorsa'
 SUPER_FAN:
   description:
   - '&7Posizionalo accanto a un blocco che necessita'
   - '&7di un''area sigillata per estendere la portata del 15%'
-  name: '&7Super ventola'
+  name: 'Super ventola'
   type:
   - '&7&oVarie'
 TECHNOLOGICAL_SALVAGER:
   description:
   - '&7Recupera tutto il recuperabile dalle reliquie'
-  name: '&fRecuperatore tecnologico'
+  name: 'Recuperatore tecnologico'
   stats:
   - '&8⇨ &e⚡ &764 J/s'
   - '&8⇨ &e⚡ &764 J di Buffer'
   type:
   - '&7&oMacchina'
 TUNGSTEN_CARBIDE:
-  name: '&7Carburo di tungsteno'
+  name: 'Carburo di tungsteno'
   type:
   - '&7&oRisorsa'
 TUNGSTEN_INGOT:
@@ -616,15 +616,15 @@ TUNGSTEN_INGOT:
   - '&7Un metallo resistente ottenuto dando ai'
   - '&7marziani piastre rinforzate oppure'
   - '&7fondendo i meteoriti caduti'
-  name: '&bLingotto di tungsteno'
+  name: 'Lingotto di tungsteno'
   type:
   - '&7&oRisorsa'
 ULTRA_DUTY_SHEET:
-  name: '&fLastra ultraresistente'
+  name: 'Lastra ultraresistente'
   type:
   - '&7&oComponente'
 VENTSTONE:
-  name: '&6Pietra di camino'
+  name: 'Pietra di camino'
   type:
   - '&7&oRisorsa'
 VOLCANIC_INGOT:
@@ -632,6 +632,6 @@ VOLCANIC_INGOT:
   - '&7Forgiati nelle profondità della cosa più vicina'
   - '&7all''Inferno che conosciamo, i Lingotti Vulcanici'
   - '&7sono una merce preziosa'
-  name: '&4Lingotto vulcanico'
+  name: 'Lingotto vulcanico'
   type:
   - '&7&oRisorsa'
