@@ -25,6 +25,10 @@ public final class SpaceSuitUpgrader extends AContainer {
         super(category, item, recipeType, recipe);
     }
 
+    /**
+     * @implNote Inputs are taken by slot: on 1.8 to 1.10 a live menu stack set to amount 0 stays in the slot, so
+     *           the suit was upgraded and kept (see core's {@code InventoryCompat#consumeSlot}).
+     */
     @Nullable
     @Override
     protected MachineRecipe findNextRecipe(BlockMenu inv) {
@@ -32,6 +36,8 @@ public final class SpaceSuitUpgrader extends AContainer {
         SpaceSuit suit = null;
         SpaceSuitUpgrade upgrade = null;
         ItemStack upgradeStack = null;
+        int suitSlot = -1;
+        int upgradeSlot = -1;
 
         for (int slot : getInputSlots()) {
             ItemStack item = inv.getItemInSlot(slot);
@@ -42,9 +48,11 @@ public final class SpaceSuitUpgrader extends AContainer {
                 if (suit == null && sfItem instanceof SpaceSuit) {
                     suit = (SpaceSuit) sfItem;
                     suitStack = item;
+                    suitSlot = slot;
                 } else if (upgrade == null && sfItem instanceof SpaceSuitUpgrade) {
                     upgrade = (SpaceSuitUpgrade) sfItem;
                     upgradeStack = item;
+                    upgradeSlot = slot;
                 }
 
                 if (suit != null && upgrade != null) {
@@ -52,8 +60,8 @@ public final class SpaceSuitUpgrader extends AContainer {
                     if (upgrade.addTo(meta, suit.maxUpgrades())) {
                         ItemStack newSuit = suitStack.clone();
                         newSuit.setItemMeta(meta);
-                        upgradeStack.setAmount(upgradeStack.getAmount() - 1);
-                        suitStack.setAmount(0);
+                        inv.consumeItem(upgradeSlot);
+                        inv.replaceExistingItem(suitSlot, null, false);
                         return new MachineRecipe(5 / getSpeed(), new ItemStack[] {upgradeStack}, new ItemStack[] {newSuit});
                     }
                 }
