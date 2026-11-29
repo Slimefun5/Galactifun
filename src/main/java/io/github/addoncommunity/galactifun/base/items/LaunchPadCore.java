@@ -35,6 +35,7 @@ import io.github.thebusybiscuit.slimefun5.api.items.SlimefunItem;
 import io.github.thebusybiscuit.slimefun5.api.items.SlimefunItemStack;
 import io.github.thebusybiscuit.slimefun5.api.recipes.RecipeType;
 import io.github.thebusybiscuit.slimefun5.core.handlers.BlockUseHandler;
+import io.github.thebusybiscuit.slimefun5.implementation.Slimefun;
 import io.github.thebusybiscuit.slimefun5.libraries.dough.items.CustomItemStack;
 import io.github.thebusybiscuit.slimefun5.libraries.dough.items.ItemUtils;
 import io.github.thebusybiscuit.slimefun5.utils.ChestMenuUtils;
@@ -108,7 +109,7 @@ public final class LaunchPadCore extends TickingMenuBlock {
                 if (item != null) {
                     item = item.asOne();
                     for (ItemStack stack : cargo) {
-                        if (ItemUtils.canStack(stack, item)) {
+                        if (canMerge(stack, item)) {
                             stack.add();
                             item = null;
                             break;
@@ -127,6 +128,15 @@ public final class LaunchPadCore extends TickingMenuBlock {
 
         container.set(Rocket.CARGO_KEY, PersistentType.ITEM_STACK_LIST, cargo);
         skull.update();
+    }
+
+    /**
+     * @implNote dough's {@link ItemUtils#canStack} ignores the Slimefun id, so a vanilla stack renamed to an id
+     *           would merge into the real cargo item and come back out as it.
+     */
+    private static boolean canMerge(@Nonnull ItemStack stored, @Nonnull ItemStack incoming) {
+        return ItemUtils.canStack(stored, incoming)
+                && Slimefun.getItemDataService().getItemData(stored).equals(Slimefun.getItemDataService().getItemData(incoming));
     }
 
     public static boolean canBreak(@Nonnull Player p, @Nonnull Block b) {
