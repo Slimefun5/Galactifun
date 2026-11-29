@@ -9,7 +9,7 @@ import io.github.thebusybiscuit.slimefun5.api.items.SlimefunItemStack;
 import io.github.thebusybiscuit.slimefun5.api.recipes.RecipeType;
 import io.github.thebusybiscuit.slimefun5.core.attributes.NotPlaceable;
 import io.github.thebusybiscuit.slimefun5.core.handlers.ItemUseHandler;
-import io.github.thebusybiscuit.slimefun5.libraries.dough.items.ItemUtils;
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.InventoryCompat;
 
 import io.github.addoncommunity.galactifun.util.MaterialCompat;
 
@@ -32,7 +32,7 @@ public final class SpaceSuitHelmet extends SpaceSuit implements NotPlaceable {
             PlayerInventory inventory = p.getInventory();
             ItemStack existing = inventory.getHelmet();
             inventory.setHelmet(e.getItem().asOne());
-            ItemUtils.consumeItem(e.getItem(), true);
+            InventoryCompat.consumeHeldItem(p, e.getHand(), 1, true);
 
             if (existing != null && !MaterialCompat.isAir(existing.getType())) {
                 for (ItemStack stack : inventory.addItem(existing).values()) {

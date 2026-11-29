@@ -11,7 +11,8 @@ import io.github.thebusybiscuit.slimefun5.api.items.SlimefunItemStack;
 import io.github.thebusybiscuit.slimefun5.api.recipes.RecipeType;
 import io.github.thebusybiscuit.slimefun5.core.handlers.BlockPlaceHandler;
 import io.github.thebusybiscuit.slimefun5.implementation.items.SimpleSlimefunItem;
-import io.github.thebusybiscuit.slimefun5.libraries.dough.items.ItemUtils;
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.HandCompat;
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.InventoryCompat;
 
 public final class MoonCheese extends SimpleSlimefunItem<BlockPlaceHandler> {
 
@@ -29,7 +30,7 @@ public final class MoonCheese extends SimpleSlimefunItem<BlockPlaceHandler> {
                 Player p = e.getPlayer();
                 p.setFoodLevel(Math.min(p.getFoodLevel() + 2, 20));
                 p.setSaturation(p.getSaturation() + 2);
-                ItemUtils.consumeItem(e.getItemInHand(), false);
+                InventoryCompat.consumeHeldItem(p, HandCompat.getHand(e), 1, false);
             }
         };
     }

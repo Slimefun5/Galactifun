@@ -50,6 +50,7 @@ import org.bukkit.event.player.PlayerJoinEvent;
 import org.bukkit.event.player.PlayerPortalEvent;
 import org.bukkit.event.player.PlayerTeleportEvent;
 import org.bukkit.event.world.PortalCreateEvent;
+import org.bukkit.inventory.EquipmentSlot;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.metadata.MetadataValue;
 
@@ -73,9 +74,9 @@ import io.github.thebusybiscuit.slimefun5.api.events.WaypointCreateEvent;
 import io.github.thebusybiscuit.slimefun5.api.geo.GEOResource;
 import io.github.thebusybiscuit.slimefun5.api.items.SlimefunItemStack;
 import io.github.thebusybiscuit.slimefun5.core.handlers.BlockBreakHandler;
-import io.github.thebusybiscuit.slimefun5.libraries.dough.items.ItemUtils;
 import io.github.thebusybiscuit.slimefun5.libraries.paperlib.PaperLib;
 import io.github.thebusybiscuit.slimefun5.utils.ChatUtils;
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.InventoryCompat;
 import io.github.thebusybiscuit.slimefun5.utils.tags.SlimefunTag;
 
 public final class WorldManager implements Listener {
@@ -404,10 +405,7 @@ public final class WorldManager implements Listener {
         if (world != null && world != BaseUniverse.EARTH) {
             e.setCancelled(true);
             if (p.getGameMode() != GameMode.CREATIVE) {
-                ItemStack item = p.getInventory().getItemInHand();
-                if (item != null) {
-                    ItemUtils.consumeItem(item, true);
-                }
+                InventoryCompat.consumeHeldItem(p, EquipmentSlot.HAND, 1, true);
             }
             ProtectionManager manager = Galactifun.protectionManager();
             Block clicked = e.getBlockClicked();
