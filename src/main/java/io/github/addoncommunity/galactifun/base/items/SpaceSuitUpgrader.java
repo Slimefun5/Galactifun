@@ -60,9 +60,11 @@ public final class SpaceSuitUpgrader extends AContainer {
                     if (upgrade.addTo(meta, suit.maxUpgrades())) {
                         ItemStack newSuit = suitStack.clone();
                         newSuit.setItemMeta(meta);
+                        ItemStack consumedUpgrade = upgradeStack.clone();
+                        consumedUpgrade.setAmount(1);
                         inv.consumeItem(upgradeSlot);
                         inv.replaceExistingItem(suitSlot, null, false);
-                        return new MachineRecipe(5 / getSpeed(), new ItemStack[] {upgradeStack}, new ItemStack[] {newSuit});
+                        return new MachineRecipe(5 / getSpeed(), new ItemStack[] {consumedUpgrade}, new ItemStack[] {newSuit});
                     }
                 }
             }
